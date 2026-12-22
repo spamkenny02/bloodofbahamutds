@@ -24,3 +24,7 @@ Les contrôles Alpha 01 et 02 passent. La sonde Alpha 03 démarre dans melonDS 1
 ## Alpha 04
 
 Les essais automatiques Alpha 01 à 04 passent. melonDS 1.1 affiche l’invite DTX relocalisée et les deux premières répliques de l’introduction dans la même partie. La ROM sans édition reproduit la base JP. Le patch reproduit la ROM testée. Voir [ALPHA_04.md](ALPHA_04.md) pour les tailles, empreintes et limites.
+
+## Alpha 05
+
+Les tests Alpha 01 à 05 passent. Les 36 glyphes sont distincts et non vides dans les trois NFTR, avec conservation des anciens bitmaps, métriques et correspondances. La reconstruction et le patch décodé donnent la même image. Dans melonDS 1.1, le panneau des 36 caractères est visible dans la saisie et l’introduction avec la police principale, puis la réplique japonaise suivante apparaît. Sur la ROM issue du patch distribué, les deux invites de nom et la première réplique française sont affichées. Les polices 2 et 3 ne sont pas encore observées dans leurs usages réels. Voir [ALPHA_05.md](ALPHA_05.md) pour les empreintes, largeurs et limites.

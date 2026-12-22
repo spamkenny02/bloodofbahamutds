@@ -1,0 +1,677 @@
+[
+  {
+    "id": 1,
+    "octets_jp": 75312,
+    "octets_fr": 76608,
+    "codes_jp": 1893,
+    "codes_fr": 1929,
+    "caracteres": [
+      {
+        "caractere": "\u00c9",
+        "code": "825a",
+        "index": 1893,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00e0",
+        "code": "825b",
+        "index": 1894,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00e9",
+        "code": "825c",
+        "index": 1895,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00e2",
+        "code": "8259",
+        "index": 1896,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00e4",
+        "code": "825d",
+        "index": 1897,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00e6",
+        "code": "825e",
+        "index": 1898,
+        "largeur_px": 11
+      },
+      {
+        "caractere": "\u00e7",
+        "code": "825f",
+        "index": 1899,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00e8",
+        "code": "827a",
+        "index": 1900,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00ea",
+        "code": "827b",
+        "index": 1901,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00eb",
+        "code": "827c",
+        "index": 1902,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00ee",
+        "code": "827d",
+        "index": 1903,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00ef",
+        "code": "827e",
+        "index": 1904,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00f4",
+        "code": "8280",
+        "index": 1905,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00f6",
+        "code": "829b",
+        "index": 1906,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u0153",
+        "code": "829c",
+        "index": 1907,
+        "largeur_px": 11
+      },
+      {
+        "caractere": "\u00f9",
+        "code": "829d",
+        "index": 1908,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00fb",
+        "code": "829e",
+        "index": 1909,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00fc",
+        "code": "82f2",
+        "index": 1910,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00ff",
+        "code": "82f3",
+        "index": 1911,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00c0",
+        "code": "82f4",
+        "index": 1912,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00c2",
+        "code": "82f5",
+        "index": 1913,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00c4",
+        "code": "82f6",
+        "index": 1914,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00c6",
+        "code": "82f7",
+        "index": 1915,
+        "largeur_px": 11
+      },
+      {
+        "caractere": "\u00c7",
+        "code": "82f8",
+        "index": 1916,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00c8",
+        "code": "82f9",
+        "index": 1917,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00ca",
+        "code": "82fa",
+        "index": 1918,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00cb",
+        "code": "82fb",
+        "index": 1919,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00ce",
+        "code": "82fc",
+        "index": 1920,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00cf",
+        "code": "8397",
+        "index": 1921,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00d4",
+        "code": "8398",
+        "index": 1922,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00d6",
+        "code": "8399",
+        "index": 1923,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u0152",
+        "code": "839a",
+        "index": 1924,
+        "largeur_px": 11
+      },
+      {
+        "caractere": "\u00d9",
+        "code": "839b",
+        "index": 1925,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00db",
+        "code": "839c",
+        "index": 1926,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00dc",
+        "code": "839d",
+        "index": 1927,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u0178",
+        "code": "839e",
+        "index": 1928,
+        "largeur_px": 7
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "octets_jp": 4416,
+    "octets_fr": 6528,
+    "codes_jp": 73,
+    "codes_fr": 109,
+    "caracteres": [
+      {
+        "caractere": "\u00c9",
+        "code": "825a",
+        "index": 73,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00e0",
+        "code": "825b",
+        "index": 74,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00e9",
+        "code": "825c",
+        "index": 75,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00e2",
+        "code": "8259",
+        "index": 76,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00e4",
+        "code": "825d",
+        "index": 77,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00e6",
+        "code": "825e",
+        "index": 78,
+        "largeur_px": 11
+      },
+      {
+        "caractere": "\u00e7",
+        "code": "825f",
+        "index": 79,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00e8",
+        "code": "827a",
+        "index": 80,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00ea",
+        "code": "827b",
+        "index": 81,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00eb",
+        "code": "827c",
+        "index": 82,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00ee",
+        "code": "827d",
+        "index": 83,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00ef",
+        "code": "827e",
+        "index": 84,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00f4",
+        "code": "8280",
+        "index": 85,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00f6",
+        "code": "829b",
+        "index": 86,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u0153",
+        "code": "829c",
+        "index": 87,
+        "largeur_px": 11
+      },
+      {
+        "caractere": "\u00f9",
+        "code": "829d",
+        "index": 88,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00fb",
+        "code": "829e",
+        "index": 89,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00fc",
+        "code": "82f2",
+        "index": 90,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00ff",
+        "code": "82f3",
+        "index": 91,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00c0",
+        "code": "82f4",
+        "index": 92,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00c2",
+        "code": "82f5",
+        "index": 93,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00c4",
+        "code": "82f6",
+        "index": 94,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00c6",
+        "code": "82f7",
+        "index": 95,
+        "largeur_px": 11
+      },
+      {
+        "caractere": "\u00c7",
+        "code": "82f8",
+        "index": 96,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00c8",
+        "code": "82f9",
+        "index": 97,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00ca",
+        "code": "82fa",
+        "index": 98,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00cb",
+        "code": "82fb",
+        "index": 99,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00ce",
+        "code": "82fc",
+        "index": 100,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00cf",
+        "code": "8397",
+        "index": 101,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00d4",
+        "code": "8398",
+        "index": 102,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00d6",
+        "code": "8399",
+        "index": 103,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u0152",
+        "code": "839a",
+        "index": 104,
+        "largeur_px": 11
+      },
+      {
+        "caractere": "\u00d9",
+        "code": "839b",
+        "index": 105,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00db",
+        "code": "839c",
+        "index": 106,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00dc",
+        "code": "839d",
+        "index": 107,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u0178",
+        "code": "839e",
+        "index": 108,
+        "largeur_px": 7
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "octets_jp": 3168,
+    "octets_fr": 4672,
+    "codes_jp": 73,
+    "codes_fr": 109,
+    "caracteres": [
+      {
+        "caractere": "\u00c9",
+        "code": "825a",
+        "index": 73,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00e0",
+        "code": "825b",
+        "index": 74,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00e9",
+        "code": "825c",
+        "index": 75,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00e2",
+        "code": "8259",
+        "index": 76,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00e4",
+        "code": "825d",
+        "index": 77,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00e6",
+        "code": "825e",
+        "index": 78,
+        "largeur_px": 11
+      },
+      {
+        "caractere": "\u00e7",
+        "code": "825f",
+        "index": 79,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00e8",
+        "code": "827a",
+        "index": 80,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00ea",
+        "code": "827b",
+        "index": 81,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00eb",
+        "code": "827c",
+        "index": 82,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00ee",
+        "code": "827d",
+        "index": 83,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00ef",
+        "code": "827e",
+        "index": 84,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00f4",
+        "code": "8280",
+        "index": 85,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00f6",
+        "code": "829b",
+        "index": 86,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u0153",
+        "code": "829c",
+        "index": 87,
+        "largeur_px": 11
+      },
+      {
+        "caractere": "\u00f9",
+        "code": "829d",
+        "index": 88,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00fb",
+        "code": "829e",
+        "index": 89,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00fc",
+        "code": "82f2",
+        "index": 90,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00ff",
+        "code": "82f3",
+        "index": 91,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00c0",
+        "code": "82f4",
+        "index": 92,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00c2",
+        "code": "82f5",
+        "index": 93,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00c4",
+        "code": "82f6",
+        "index": 94,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00c6",
+        "code": "82f7",
+        "index": 95,
+        "largeur_px": 11
+      },
+      {
+        "caractere": "\u00c7",
+        "code": "82f8",
+        "index": 96,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00c8",
+        "code": "82f9",
+        "index": 97,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00ca",
+        "code": "82fa",
+        "index": 98,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00cb",
+        "code": "82fb",
+        "index": 99,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00ce",
+        "code": "82fc",
+        "index": 100,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00cf",
+        "code": "8397",
+        "index": 101,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00d4",
+        "code": "8398",
+        "index": 102,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00d6",
+        "code": "8399",
+        "index": 103,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u0152",
+        "code": "839a",
+        "index": 104,
+        "largeur_px": 11
+      },
+      {
+        "caractere": "\u00d9",
+        "code": "839b",
+        "index": 105,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00db",
+        "code": "839c",
+        "index": 106,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u00dc",
+        "code": "839d",
+        "index": 107,
+        "largeur_px": 7
+      },
+      {
+        "caractere": "\u0178",
+        "code": "839e",
+        "index": 108,
+        "largeur_px": 7
+      }
+    ]
+  }
+]

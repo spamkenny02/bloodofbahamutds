@@ -4,20 +4,23 @@ from collections import defaultdict
 import json
 from pathlib import Path
 import re
+import unicodedata
 
 import bahamut as b
 from event_script import cross_reference
 from event_text import FF_CODE, parse_bank, rewrite_archive
+import french_font
 
 BREAK = b"\xff\x21"
 TOKEN = re.compile(r"(<(?:FF[\dA-F]{2}|[\dA-F]{2})>|\n)", re.ASCII | re.IGNORECASE)
+LEGACY = {char: value[0] for char, value in b.GLYPHS.items()}
 PUNCT = {"’": "’", "«": "“", "»": "”", "…": "…"}
 
 
-def encode(text, allow_single_controls):
+def encode(text, allow_single_controls, glyphs=LEGACY):
     encoded = bytearray()
     accented = False
-    for part in TOKEN.split(text.replace("\r\n", "\n")):
+    for part in TOKEN.split(unicodedata.normalize("NFC", text.replace("\r\n", "\n"))):
         if part == "\n":
             encoded.extend(BREAK)
             continue
@@ -29,15 +32,15 @@ def encode(text, allow_single_controls):
             encoded.extend(token)
             continue
         for char in part:
-            if char in b.GLYPHS:
-                encoded.extend(b.GLYPHS[char][0].to_bytes(2, "big"))
+            if char in glyphs:
+                encoded.extend(glyphs[char].to_bytes(2, "big"))
                 accented = True
                 continue
             if char in "<>":
                 raise ValueError("Syntaxe de marqueur incorrecte")
             if char in PUNCT:
                 fullwidth = PUNCT[char]
-            elif char == " ":
+            elif char in " \u00a0\u202f":
                 fullwidth = "　"
             elif "!" <= char <= "~":
                 fullwidth = chr(ord(char) + 0xfee0)
@@ -89,12 +92,18 @@ def build(rom, document, output):
         raise ValueError("La reconstruction exige la base japonaise identifiée")
     if not isinstance(document, dict) or document.get("schema") != 1 or not isinstance(document.get("edits"), list):
         raise ValueError("Le manifeste exige schema=1 et une liste edits")
+    profile = document.get("font", "fr-legacy")
+    if profile not in ("fr-legacy", "fr-complete"):
+        raise ValueError(f"Profil de police inconnu: {profile}")
+    glyphs = french_font.CODES if profile == "fr-complete" else LEGACY
+    original_font = rom.file(b.FONT)
+    build_font = french_font.package if profile == "fr-complete" else b.font_package
+    patched_font = None
     index = edit_index(rom)
     by_dtx = defaultdict(dict)
     by_bank = defaultdict(dict)
     seen = set()
     changed = []
-    needs_font = False
     for row in document["edits"]:
         if not isinstance(row, dict) or not isinstance(row.get("id"), str) or not isinstance(row.get("fr"), str):
             raise ValueError("Une édition exige les champs texte id et fr")
@@ -107,7 +116,7 @@ def build(rom, document, output):
             raise ValueError(f"Texte source divergent: {identifier}")
         find = (FF_CODE if path == b.EVENT else b.CONTROL).findall
         try:
-            raw, accented = encode(row["fr"], allow_single_controls=path != b.EVENT)
+            raw, accented = encode(row["fr"], allow_single_controls=path != b.EVENT, glyphs=glyphs)
         except ValueError as exc:
             raise ValueError(f"{identifier}: {exc}") from exc
         original_controls = [code for code in find(original) if code != BREAK]
@@ -121,11 +130,25 @@ def build(rom, document, output):
             by_bank[key][field] = raw
         else:
             by_dtx[path][address] = raw
-        needs_font |= accented
-        changed.append(dict(id=identifier, octets_jp=len(original), octets_fr=len(raw)))
+        if accented and patched_font is None:
+            patched_font = build_font(original_font)
+        changed.append((identifier, original, raw, row.get("limite_px"), row.get("nftr", 1)))
     replacements = {path: rewrite_dtx(rom.file(path), slots) for path, slots in sorted(by_dtx.items())}
-    if needs_font:
-        replacements[b.FONT] = b.font_package(rom.file(b.FONT))
+    if patched_font is not None:
+        replacements[b.FONT] = patched_font
+    available = {key: font for key, _, font in b.dpk(patched_font or original_font)}
+    rendered = []
+    for identifier, original, raw, limit, font_id in changed:
+        if type(font_id) is not int or font_id not in available:
+            raise ValueError(f"{identifier}: identifiant NFTR inconnu")
+        lines = french_font.measure(available[font_id], raw, conservative=profile == "fr-complete")
+        if limit is not None:
+            if type(limit) is not int or limit <= 0:
+                raise ValueError(f"{identifier}: limite_px doit être un entier positif")
+            if None in lines or max(lines) > limit:
+                raise ValueError(f"{identifier}: largeurs {lines} impossibles sous la limite {limit} px")
+        rendered.append(dict(id=identifier, octets_jp=len(original), octets_fr=len(raw),
+                             nftr=font_id, largeurs_px=lines, limite_px=limit))
     if by_bank:
         event = rewrite_archive(rom.file(b.EVENT), by_bank)
         cross_reference(rom, text_archive=event)
@@ -134,7 +157,7 @@ def build(rom, document, output):
     result = b.Rom(output)
     return dict(sha256=b.sha(result.data), crc32=result.inventory()["crc32"],
                 ressources=[dict(fichier=name, ancien=len(rom.file(name)), nouveau=len(payload))
-                             for name, payload in replacements.items()], editions=changed)
+                             for name, payload in replacements.items()], editions=rendered)
 
 
 def main():

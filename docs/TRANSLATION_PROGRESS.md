@@ -1,8 +1,8 @@
-# Progression · Alpha 04
+# Progression · Alpha 05
 
 | Périmètre mesuré | Extrait | FR expérimental | Réinséré | Observé en jeu |
 | --- | ---: | ---: | ---: | ---: |
-| Slots DTX dans 16 tables | 4 364 | 1 | 1 | 1 |
+| Slots DTX dans 16 tables | 4 364 | 2 | 2 | 2 |
 | Champs de 1 245 fiches d’événements | 2 490 | 1 | 1 | 1 |
 | Champs de crédits JP non vides | 280 | 0 | 0 | 0 |
 
