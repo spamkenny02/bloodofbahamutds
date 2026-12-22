@@ -235,21 +235,28 @@ def add_glyphs(nftr):
             raise ValueError("Glyph code already exists")
         struct.pack_into("<H", target_map, address, index)
 
-    new_offsets = [16]
-    for block in (finf, image, widths, *maps):
-        new_offsets.append(new_offsets[-1] + len(block))
-    mapping = dict(zip((off + 8 for off, _ in blocks), (off + 8 for off in new_offsets)))
+    return rebuild_nftr(nftr, blocks, [finf, image, widths, *maps])
+
+
+def rebuild_nftr(nftr, before, edited):
+    """Relocate FINF and CMAP offsets after changing block lengths."""
+    positions = {}
+    cursor = 16
+    for (old, _), block in zip(before, edited, strict=True):
+        positions[old + 8] = cursor + 8
+        cursor += len(block)
+    info = edited[0]
     for off in (16, 20, 24):
-        set_u32(finf, off, mapping[u32(finf, off)])
-    for block in maps:
-        nxt = u32(block, 16)
-        if nxt:
-            set_u32(block, 16, mapping[nxt])
-    body = b"".join([finf, image, widths, *maps])
+        set_u32(info, off, positions[u32(info, off)])
+    for block in edited:
+        if block[:4] == b"PAMC":
+            nxt = u32(block, 16)
+            if nxt:
+                set_u32(block, 16, positions[nxt])
     header = bytearray(nftr[:16])
-    set_u32(header, 8, 16 + len(body))
-    struct.pack_into("<H", header, 14, len(blocks))
-    return bytes(header) + body
+    set_u32(header, 8, cursor)
+    struct.pack_into("<H", header, 14, len(edited))
+    return bytes(header) + b"".join(edited)
 
 
 def font_package(data):

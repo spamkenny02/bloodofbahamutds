@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 05
+
+Ajout des 36 caractères français aux trois NFTR avec conservation des glyphes existants. Mesure des largeurs, limites optionnelles, normalisation NFC et espaces insécables. Deux invites de nom et une réplique d’introduction observées dans melonDS. Patch xdelta3 décodé et comparé à la reconstruction.
+
 ## Alpha 04
 
 Réinsertion par manifeste JSON, agrandissement d’un DTX et d’une banque événementielle vérifié dans la même partie. Préservation des alias de chaînes DTX. Générateur xdelta3 avec décodage de contrôle.

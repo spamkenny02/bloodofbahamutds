@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "font": "fr-complete",
+  "edits": [
+    {
+      "id": "data/text/txt_menu.dtx/1826198a/0",
+      "fr": "Écris ton nom ici.\nIl sert à te reconnaître\nen multijoueur.\n(Nom de joueur.)",
+      "limite_px": 195
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18261994/0",
+      "fr": "Écris le nom du héros.\nTu pourras le modifier,\nainsi que ceux des alliés.",
+      "limite_px": 195
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/2/1",
+      "fr": "<FF11>Jadis, les continents\nse sont effacés.<FF1F>",
+      "limite_px": 200
+    }
+  ]
+}

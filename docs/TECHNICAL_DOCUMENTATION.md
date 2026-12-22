@@ -46,3 +46,7 @@ La documentation technique couvre les formats vérifiés dans cette première mi
 ## Mise à jour Alpha 02
 
 Voir [EVENT_TEXT.md](EVENT_TEXT.md) pour l’analyse de l’archive entière. Les chiffres d’échantillonnage ci-dessus décrivent l’état historique de l’Alpha 01.
+
+## Mises à jour Alpha 04 et 05
+
+La réinsertion par manifeste et la relocalisation sont documentées dans [ALPHA_04.md](ALPHA_04.md). Les trois polices, les 36 glyphes français et les limites en pixels sont documentés dans [ALPHA_05.md](ALPHA_05.md). Les descriptions précédentes restent le compte rendu historique de la première mission.

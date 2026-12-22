@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "font": "fr-complete",
+  "edits": [
+    {
+      "id": "data/text/txt_menu.dtx/1826198a/0",
+      "fr": "à â ä æ ç é è ê ë\nî ï ô ö œ ù û ü ÿ\nÀ Â Ä Æ Ç É È Ê Ë\nÎ Ï Ô Ö Œ Ù Û Ü Ÿ",
+      "limite_px": 155
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/2/1",
+      "fr": "<FF11>à â ä æ ç é è ê ë\nî ï ô ö œ ù û ü ÿ\nÀ Â Ä Æ Ç É È Ê Ë\nÎ Ï Ô Ö Œ Ù Û Ü Ÿ<FF1F>",
+      "limite_px": 155
+    }
+  ]
+}
