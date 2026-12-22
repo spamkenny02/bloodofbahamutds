@@ -17,3 +17,7 @@ Confirmer les termes en contexte avant leur application systématique.
 | 獲得経験値 / 攻撃力 / 魔力 / 防御力 | Gained EXP / Attack / Magic / Defense | Exp. gagnée / Attaque / Magie / Défense | Statistiques. |
 | 属性 / 近距離 / 遠距離 / 行動速度 / 耐性 | Attribute / Melee / Ranged / Speed / Resist | Élément / Corps à corps / À distance / Vitesse / Résistance | Caractéristiques de combat. |
 | 武器 / 防具 / アクセサリ / 秘薬 | Weapon / Armor / Accessory / Panacea | Arme / Armure / Accessoire / Remède | Catégories d’équipement et objet de soin. |
+
+| ミッションを選択 / 開始 / ポーズ / 解除 / ギブアップ | Select mission / Start / Pause / Back / Give up | Choix de mission / Lancer / Pause / Reprendre / Abandon | Parcours de mission. |
+| ひとりで挑む / 仲間を募集する | Solo / Multiplayer | Jouer en solo / Chercher des alliés | Sélection du mode. |
+| 戦闘内容 / 戦利品 / 獲得経験値 | Battle report / Spoils / Gained EXP | Bilan du combat / Butin obtenu / Expérience gagnée | Écran de résultat. |
