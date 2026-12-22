@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 09
+
+Six textes de tutoriel sur les commandes de déplacement et d’attaque, cumulés aux entrées précédentes. Les contrôles sont conservés et quatre textes respectent le plafond de 200 px.
+
 ## Alpha 08
 
 Cinq champs de l’introduction traduits dans une reconstruction cumulative de 51 entrées. Contrôles vérifiés, quatre limites de largeur appliquées à 200 px et expansion dynamique non mesurable signalée pour la réplique de Gigant.

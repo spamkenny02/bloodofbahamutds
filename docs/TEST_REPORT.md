@@ -40,3 +40,7 @@ Le test confirme les 20 nouvelles sources de mission dans le manifeste cumulatif
 ## Alpha 08
 
 Le test confirme les cinq sources JP narratives, les quatre limites de 200 px, les contrôles et la reconstruction déterministe des 51 entrées cumulées. La réplique FF12 n’est pas mesurable par les métriques seules et n’a pas reçu de limite inventée. Le patch décodé correspond au build. L’observation en melonDS des cinq nouveaux champs reste à faire. Voir [ALPHA_08.md](ALPHA_08.md).
+
+## Alpha 09
+
+Le contrôle Alpha 09 vérifie les six empreintes source du tutoriel et les quatre plafonds de 200 px. La reconstruction des 57 entrées est déterministe. Le patch a été décodé et comparé au build. Les nouveaux écrans restent à tester en émulation. Voir [ALPHA_09.md](ALPHA_09.md).
