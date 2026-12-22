@@ -1,0 +1,79 @@
+{
+  "member": "Blood of Bahamut (Japan) [T-En by Aaron Tokunaga-Chmielowiec v1.07].nds",
+  "size": 67108864,
+  "code": "CYJJ",
+  "revision": 0,
+  "sha256": "ff5c9f1e02ad7da3b8ba7b320e28edd267c761ff073c60b39c0269851d5ceda5",
+  "sha1": "7d77c4f200d2942c78386896ab4855c543a19783",
+  "md5": "f951a883d307ea7e0a12aff54971a7a9",
+  "crc32": "6DF95DE4",
+  "sections": {
+    "ARM9": {
+      "start": 16384,
+      "entry": 33556480,
+      "ram": 33554432,
+      "size": 268052,
+      "sha256": "6f866132b0f655db4d1506dbb424ef1a36cd7e4b506fd208c07277c8907652eb"
+    },
+    "ARM7": {
+      "start": 647168,
+      "entry": 37224448,
+      "ram": 37224448,
+      "size": 159528,
+      "sha256": "7079f4f319e402982280740b6a3005827b066f9de6d289d4380c4a343607faed"
+    },
+    "FNT": {
+      "start": 806912,
+      "size": 3308,
+      "sha256": "1756d1ca9a37d02099f08c08f6e4871eb813e658f54243db53164f9b6270fc9d"
+    },
+    "FAT": {
+      "start": 810496,
+      "size": 1248,
+      "sha256": "b330d990a55c59a7fea96d3eef50af2fbc28fbfa814b2a5e16c68c9dd0b9b3ae"
+    },
+    "OV9": {
+      "start": 284672,
+      "size": 96,
+      "sha256": "9e09f242451a38c32222ea190e70632fdc66db77f0aede0efac145e1aa569e54",
+      "entries": [
+        {
+          "overlay_id": 0,
+          "ram": 34021472,
+          "ram_size": 346112,
+          "bss_size": 1728,
+          "static_start": 34363704,
+          "static_end": 34363708,
+          "file_id": 0,
+          "flags": 16983244
+        },
+        {
+          "overlay_id": 1,
+          "ram": 34021472,
+          "ram_size": 267424,
+          "bss_size": 384,
+          "static_start": 34281064,
+          "static_end": 34281068,
+          "file_id": 1,
+          "flags": 16930204
+        },
+        {
+          "overlay_id": 2,
+          "ram": 34369312,
+          "ram_size": 3424,
+          "bss_size": 0,
+          "static_start": 34372728,
+          "static_end": 34372732,
+          "file_id": 2,
+          "flags": 16779604
+        }
+      ]
+    },
+    "OV7": {
+      "start": 0,
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "entries": []
+    }
+  }
+}

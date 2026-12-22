@@ -1,0 +1,277 @@
+{
+  "graphismes": [
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27aca",
+      "modifie": true,
+      "jp": {
+        "offset": 144,
+        "taille": 5808,
+        "signature": "NARC",
+        "taille_declaree": 5804
+      },
+      "en": {
+        "offset": 144,
+        "taille": 5908,
+        "signature": "NARC",
+        "taille_declaree": 5908
+      }
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27ad4",
+      "modifie": true,
+      "jp": {
+        "offset": 5952,
+        "taille": 5824,
+        "signature": "NARC",
+        "taille_declaree": 5820
+      },
+      "en": {
+        "offset": 6052,
+        "taille": 5924,
+        "signature": "NARC",
+        "taille_declaree": 5924
+      }
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27ade",
+      "modifie": true,
+      "jp": {
+        "offset": 11776,
+        "taille": 5136,
+        "signature": "NARC",
+        "taille_declaree": 5132
+      },
+      "en": {
+        "offset": 11976,
+        "taille": 5132,
+        "signature": "NARC",
+        "taille_declaree": 5132
+      }
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27ae8",
+      "modifie": false,
+      "jp": {
+        "offset": 16912,
+        "taille": 1488,
+        "signature": "NARC",
+        "taille_declaree": 1476
+      },
+      "en": {
+        "offset": 17108,
+        "taille": 1488,
+        "signature": "NARC",
+        "taille_declaree": 1476
+      }
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27b2e",
+      "modifie": true,
+      "jp": {
+        "offset": 18400,
+        "taille": 50160,
+        "signature": "NARC",
+        "taille_declaree": 50148
+      },
+      "en": {
+        "offset": 18596,
+        "taille": 50148,
+        "signature": "NARC",
+        "taille_declaree": 50148
+      }
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27b38",
+      "modifie": true,
+      "jp": {
+        "offset": 68560,
+        "taille": 50160,
+        "signature": "NARC",
+        "taille_declaree": 50148
+      },
+      "en": {
+        "offset": 68744,
+        "taille": 50148,
+        "signature": "NARC",
+        "taille_declaree": 50148
+      }
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27b42",
+      "modifie": true,
+      "jp": {
+        "offset": 118720,
+        "taille": 50160,
+        "signature": "NARC",
+        "taille_declaree": 50148
+      },
+      "en": {
+        "offset": 118892,
+        "taille": 50148,
+        "signature": "NARC",
+        "taille_declaree": 50148
+      }
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27b4c",
+      "modifie": true,
+      "jp": {
+        "offset": 168880,
+        "taille": 50160,
+        "signature": "NARC",
+        "taille_declaree": 50148
+      },
+      "en": {
+        "offset": 169040,
+        "taille": 50148,
+        "signature": "NARC",
+        "taille_declaree": 50148
+      }
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27b56",
+      "modifie": true,
+      "jp": {
+        "offset": 219040,
+        "taille": 50160,
+        "signature": "NARC",
+        "taille_declaree": 50148
+      },
+      "en": {
+        "offset": 219188,
+        "taille": 50148,
+        "signature": "NARC",
+        "taille_declaree": 50148
+      }
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27b60",
+      "modifie": true,
+      "jp": {
+        "offset": 269200,
+        "taille": 50160,
+        "signature": "NARC",
+        "taille_declaree": 50148
+      },
+      "en": {
+        "offset": 269336,
+        "taille": 50148,
+        "signature": "NARC",
+        "taille_declaree": 50148
+      }
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27b6a",
+      "modifie": true,
+      "jp": {
+        "offset": 319360,
+        "taille": 50160,
+        "signature": "NARC",
+        "taille_declaree": 50148
+      },
+      "en": {
+        "offset": 319484,
+        "taille": 50148,
+        "signature": "NARC",
+        "taille_declaree": 50148
+      }
+    },
+    {
+      "fichier": "data/ui/ui_nam/ui_nam_narc.dpk",
+      "cle": "0af924a1",
+      "modifie": true,
+      "jp": {
+        "offset": 16,
+        "taille": 5392,
+        "signature": "NARC",
+        "taille_declaree": 5392
+      },
+      "en": {
+        "offset": 16,
+        "taille": 5392,
+        "signature": "NARC",
+        "taille_declaree": 5392
+      }
+    },
+    {
+      "fichier": "data/ui/ui_nam/ui_nam_ncg.dpk",
+      "cle": "0af79e01",
+      "modifie": false,
+      "jp": {
+        "offset": 32,
+        "taille": 38112,
+        "signature": "LZ10",
+        "signature_decompressee": "RGCN",
+        "taille_decompressee": 49216,
+        "octets_lus": 38102,
+        "sha256_decompresse": "0b002ac9fbcd758d301790e861f7002b058b9542f7c80acb675c7578627797ac"
+      },
+      "en": {
+        "offset": 32,
+        "taille": 38112,
+        "signature": "LZ10",
+        "signature_decompressee": "RGCN",
+        "taille_decompressee": 49216,
+        "octets_lus": 38102,
+        "sha256_decompresse": "0b002ac9fbcd758d301790e861f7002b058b9542f7c80acb675c7578627797ac"
+      }
+    },
+    {
+      "fichier": "data/ui/ui_nam/ui_nam_ncg.dpk",
+      "cle": "0af79e02",
+      "modifie": true,
+      "jp": {
+        "offset": 38144,
+        "taille": 26112,
+        "signature": "LZ10",
+        "signature_decompressee": "RGCN",
+        "taille_decompressee": 65600,
+        "octets_lus": 26110,
+        "sha256_decompresse": "b68e25e70512bd5d8b7211d83c02f698c920e9010a9f92cdc10e26379e60c71d"
+      },
+      "en": {
+        "offset": 38144,
+        "taille": 26057,
+        "signature": "LZ10",
+        "signature_decompressee": "RGCN",
+        "taille_decompressee": 65600,
+        "octets_lus": 26057,
+        "sha256_decompresse": "064360410e1b60e47d1133f96c7ff9b65251034cc43c521dc5053a12f1cbf595"
+      }
+    }
+  ],
+  "banniere": {
+    "offset_rom_jp": 812032,
+    "identique_a_nitrofs": true,
+    "identique_en": true,
+    "version": 1,
+    "champs_utf16le": 6,
+    "titres_distincts": 1
+  },
+  "ressources_credits": [
+    {
+      "fichier": "data/credit/credit.bsc",
+      "taille": 52,
+      "identique": true
+    },
+    {
+      "fichier": "data/ui/credit/credit.dcg",
+      "taille": 1681410,
+      "identique": true
+    }
+  ],
+  "credits_fiches": 394,
+  "credits_champs_jp_non_vides": 280,
+  "credits_champs_en_non_vides": 281
+}

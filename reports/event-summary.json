@@ -1,0 +1,43 @@
+{
+  "membres": 257,
+  "membres_vides": 7,
+  "messages": 1245,
+  "champs": 2490,
+  "champs_identiques": 1164,
+  "champs_en_vides_avec_remplissage": 2,
+  "champs_avec_suite_japonaise_en": 182,
+  "codes_jp": {
+    "ff11": 298,
+    "ff12": 17,
+    "ff16": 181,
+    "ff17": 33,
+    "ff1f": 451,
+    "ff20": 92,
+    "ff21": 1159,
+    "ff30": 5118,
+    "ff51": 8,
+    "ff53": 234,
+    "ff54": 158,
+    "ff55": 150,
+    "ff56": 88,
+    "ff57": 116,
+    "ff58": 98,
+    "ff59": 1
+  },
+  "par_slot": {
+    "0": {
+      "champs": 1245,
+      "identiques": 1154,
+      "suite_japonaise_en": 182,
+      "suite_codes_differente": 0,
+      "token_inconnu_en": 0
+    },
+    "1": {
+      "champs": 1245,
+      "identiques": 10,
+      "suite_japonaise_en": 0,
+      "suite_codes_differente": 270,
+      "token_inconnu_en": 0
+    }
+  }
+}

@@ -1,0 +1,26 @@
+# Rapport de tests
+
+| Vérification | Résultat observé |
+| --- | --- |
+| ROM japonaise, melonDS 1.1 | Démarrage, écran titre, ouverture du dialogue japonais via NEW GAME. |
+| ROM FR, essais intermédiaires | Démarrage et affichage du dialogue. Le passage au latin pleine chasse a rétabli les quatre lignes. Les premiers glyphes accentués étaient invisibles. |
+| ROM FR finale, melonDS 1.1 | Écran titre, puis fenêtre de saisie sur l’écran inférieur avec É, à et les deux é visibles sur quatre lignes. L’écran supérieur affiche le décor. Aucun blocage constaté jusqu’à cette fenêtre. |
+| Comparaison de la ROM produite | Deux ressources modifiées. ARM9, ARM7, tables d’overlays, données des overlays et FNT identiques. Les 1 893 bitmaps de la NFTR principale sont préservés et trois bitmaps sont ajoutés. |
+| Patch xdelta3 3.0.11 | Encodage et décodage exécutés. La sortie décodée et la reconstruction Python ont le même SHA-256 que l’image observée dans melonDS. |
+| Validation supplémentaire | Dialogues de combat, tutoriels, chargements, sauvegardes, DeSmuME, matériel et multijoueur en attente. |
+
+ROM FR testée, CRC32 `73911170`, SHA-256 `01a6ce60d319982bb30f70050f8403be2979484cf140d8ed08e4818f0adaa9ee`. Patch de 774 octets, SHA-256 `6da4d575d2ead82bba0d1fe0e4f979a923d745d04cf1b6ecd96812d8247e45f9`.
+
+[Publication officielle de melonDS 1.1](https://melonds.kuribo64.net/comments.php?id=240&last=)
+
+## Alpha 02
+
+Les tests de lecture et de reconstruction des tables et blocs de texte ont été exécutés sur 514 banques JP/EN. Le prototype Alpha 01 passe les contrôles de non-régression. Aucun nouveau parcours en émulation pour cette extraction en lecture seule.
+
+## Alpha 03
+
+Les contrôles Alpha 01 et 02 passent. La sonde Alpha 03 démarre dans melonDS 1.1, affiche l’introduction française et enchaîne sur le message japonais suivant. Le décodage xdelta3 reproduit la ROM de test octet pour octet. Voir le [rapport Alpha 03](ALPHA_03.md) pour les limites et empreintes.
+
+## Alpha 04
+
+Les essais automatiques Alpha 01 à 04 passent. melonDS 1.1 affiche l’invite DTX relocalisée et les deux premières répliques de l’introduction dans la même partie. La ROM sans édition reproduit la base JP. Le patch reproduit la ROM testée. Voir [ALPHA_04.md](ALPHA_04.md) pour les tailles, empreintes et limites.

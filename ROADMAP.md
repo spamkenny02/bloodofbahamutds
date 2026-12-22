@@ -1,0 +1,13 @@
+# Feuille de route
+
+| Jalon | Critère de passage |
+| --- | --- |
+| Alpha 02 | Extraction et alignement JP/EN des 257 membres. Critère atteint, avec vérification octet pour octet. |
+| Alpha 03 | Lien script–texte vérifié pour les 1 245 messages. Crédit et ressources graphiques cartographiés. Première sonde d’événement agrandi observée en jeu. |
+| Alpha 04 | Aller-retour sans édition identique, insertion DTX et événements par lots. Agrandissement vérifié sur une nouvelle partie, alias DTX validés automatiquement. La reprise sur une sauvegarde interne demeure à tester. |
+| Alpha 05 | Étendre les glyphes aux caractères français demandés. Mesurer les largeurs sur les écrans de saisie, de dialogue et de combat. Vérifier les deux autres NFTR dans leurs usages réels. |
+| Alpha 06–20 | Traduire par lots après validation de la chaîne. Tenir le glossaire et exécuter des tests sur histoire, interface, tutoriels, progression et combats. |
+| Alpha 30–40 | Inclure crédits, images, contenus optionnels et multijoueur. Rapprocher les scripts et ressources de l’inventaire et faire relire l’audit d’extraction. |
+| Bêta, RC puis 1.0 | Relire la traduction depuis le japonais, tester de bout en bout dans melonDS et DeSmuME, puis produire un patch vérifié pour la base japonaise identifiée. |
+
+Chaque jalon donne lieu à un rapport, une vérification automatique et un tag. Un patch d’essai accompagne les jalons avec une modification vérifiée en émulation.
