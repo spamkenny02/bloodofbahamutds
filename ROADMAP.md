@@ -6,7 +6,7 @@
 | Alpha 03 | Lien script–texte vérifié pour les 1 245 messages. Crédit et ressources graphiques cartographiés. Première sonde d’événement agrandi observée en jeu. |
 | Alpha 04 | Aller-retour sans édition identique, insertion DTX et événements par lots. Agrandissement vérifié sur une nouvelle partie, alias DTX validés automatiquement. La reprise sur une sauvegarde interne demeure à tester. |
 | Alpha 05 | 36 caractères ajoutés aux trois NFTR et observés avec la police principale. Largeurs calculées pour les essais de saisie et de dialogue. Restent les mesures en combat et la vérification des deux autres NFTR dans leurs usages réels. |
-| Alpha 06–20 | Alpha 06 ajoute 23 libellés d’interface cumulés aux trois textes précédents. Sources vérifiées par octets et largeurs mesurées. Observation des écrans correspondants à faire. Continuer les lots et tester histoire, interface, tutoriels, progression et combats. |
+| Alpha 06–20 | Alpha 06 ajoute 23 libellés d’interface et Alpha 07 ajoute 20 textes du parcours de mission. Sources vérifiées par octets, codes conservés et largeurs calculées. Observation des écrans en jeu à poursuivre, puis continuer les lots pour histoire, tutoriels, progression et combats. |
 | Alpha 30–40 | Inclure crédits, images, contenus optionnels et multijoueur. Rapprocher les scripts et ressources de l’inventaire et faire relire l’audit d’extraction. |
 | Bêta, RC puis 1.0 | Relire la traduction depuis le japonais, tester de bout en bout dans melonDS et DeSmuME, puis produire un patch vérifié pour la base japonaise identifiée. |
 

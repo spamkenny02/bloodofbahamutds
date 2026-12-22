@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 07
+
+Vingt textes supplémentaires pour le parcours des missions, cumulés aux 26 entrées précédentes. Sauts de ligne explicites pour les consignes longues, préservation des codes de confirmation et contrôle des empreintes source. Les écrans restent à valider en jeu.
+
 ## Alpha 06
 
 Premier lot d’interface avec 23 libellés de menu, statistiques et équipement. Les octets japonais sources sont contrôlés dans le manifeste. Largeurs calculées et patch xdelta reproductible. Observation de ces écrans en jeu encore en attente.
