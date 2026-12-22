@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 08
+
+Cinq champs de l’introduction traduits dans une reconstruction cumulative de 51 entrées. Contrôles vérifiés, quatre limites de largeur appliquées à 200 px et expansion dynamique non mesurable signalée pour la réplique de Gigant.
+
 ## Alpha 07
 
 Vingt textes supplémentaires pour le parcours des missions, cumulés aux 26 entrées précédentes. Sauts de ligne explicites pour les consignes longues, préservation des codes de confirmation et contrôle des empreintes source. Les écrans restent à valider en jeu.

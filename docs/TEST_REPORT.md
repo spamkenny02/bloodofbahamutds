@@ -32,3 +32,11 @@ Les tests Alpha 01 à 05 passent. Les 36 glyphes sont distincts et non vides dan
 ## Alpha 06
 
 Le manifeste cumulatif contient trois entrées conservées et 23 nouveaux libellés d’interface. Le test confirme les 23 empreintes source, les trois ressources modifiées, l’extension des trois NFTR et la reconstruction déterministe des 26 entrées. L’encodage et les largeurs sont mesurables. Le patch a été décodé et comparé à la ROM reconstruite. Les écrans des nouveaux libellés n’ont pas encore été observés en émulation. Voir [ALPHA_06.md](ALPHA_06.md).
+
+## Alpha 07
+
+Le test confirme les 20 nouvelles sources de mission dans le manifeste cumulatif à 46 entrées et vérifie une reconstruction déterministe. Le patch xdelta3 a été décodé et comparé à l’image produite. Les écrans ajoutés n’ont pas encore été parcourus en émulation. Voir [ALPHA_07.md](ALPHA_07.md).
+
+## Alpha 08
+
+Le test confirme les cinq sources JP narratives, les quatre limites de 200 px, les contrôles et la reconstruction déterministe des 51 entrées cumulées. La réplique FF12 n’est pas mesurable par les métriques seules et n’a pas reçu de limite inventée. Le patch décodé correspond au build. L’observation en melonDS des cinq nouveaux champs reste à faire. Voir [ALPHA_08.md](ALPHA_08.md).
