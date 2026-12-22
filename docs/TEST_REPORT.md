@@ -16,3 +16,7 @@ ROM FR testée, CRC32 `73911170`, SHA-256 `01a6ce60d319982bb30f70050f8403be29794
 ## Alpha 02
 
 Les tests de lecture et de reconstruction des tables et blocs de texte ont été exécutés sur 514 banques JP/EN. Le prototype Alpha 01 passe les contrôles de non-régression. Aucun nouveau parcours en émulation pour cette extraction en lecture seule.
+
+## Alpha 03
+
+Les contrôles Alpha 01 et 02 passent. La sonde Alpha 03 démarre dans melonDS 1.1, affiche l’introduction française et enchaîne sur le message japonais suivant. Le décodage xdelta3 reproduit la ROM de test octet pour octet. Voir le [rapport Alpha 03](ALPHA_03.md) pour les limites et empreintes.

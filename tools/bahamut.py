@@ -271,13 +271,20 @@ def build_test(rom, output, translation):
         for char in line) for line in lines)
     menu = Dtx(rom.file(MENU)).replace_in_slot(TEST_SLOT, text)
     font = font_package(rom.file(FONT))
+    write_resources(rom, output, {MENU: menu, FONT: font})
+
+
+def write_resources(rom, output, replacements):
+    """Add enlarged files to the aligned, unreferenced tail of the JP image."""
+    if sha(rom.data) != JP:
+        raise ValueError("Reconstruction requires the identified Japanese base")
     result = bytearray(rom.data)
-    for name, payload in ((MENU, menu), (FONT, font)):
+    for name, payload in replacements.items():
         fid = rom.ids[name]
         start, end = rom.ranges[fid]
         if len(payload) > end - start:
             # Append in the verified uniform tail. All original file offsets stay fixed.
-            start = align(u32(rom.data, 0x80), 0x200)
+            start = align(max(u32(result, 0x80), max(end for _, end in rom.ranges)), 0x200)
             tail = rom.data[start:]
             if not tail or len(tail) < len(payload) or tail != tail[:1] * len(tail):
                 raise ValueError("ROM tail not available")
@@ -346,6 +353,14 @@ def main():
         json_out(args.output / "event-text.json", rows)
         json_out(args.output / "event-layout.json", maps)
         json_out(args.output / "event-summary.json", summary)
+        from event_script import cross_reference
+        references, script_layout = cross_reference(jp)
+        json_out(args.output / "event-script-refs.json", references)
+        json_out(args.output / "event-script-layout.json", script_layout)
+        from resource_audit import inventory as audit_resources
+        credits, resources = audit_resources(jp, en)
+        json_out(args.output / "credits.json", credits)
+        json_out(args.output / "resource-audit.json", resources)
 
 
 if __name__ == "__main__":

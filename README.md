@@ -1,8 +1,10 @@
-# Blood of Bahamut FR · Alpha 02
+# Blood of Bahamut FR · Alpha 03
 
 Prototype technique pour la cartouche japonaise CYJJ, révision 00, CRC32 **1306A2ED**. Le patch affiche un dialogue expérimental en français sur l’écran de saisie du nom. Le démarrage et le rendu de **É**, **à** et **é** ont été observés dans melonDS 1.1.
 
 L’Alpha 02 extrait 4 364 slots DTX et 2 490 champs événementiels alignés JP/EN. Voir le [rapport événementiel](docs/EVENT_TEXT.md).
+
+**Pour tester l’introduction française**, appliquer le patch Alpha 03 en suivant le [rapport Alpha 03](docs/ALPHA_03.md). Les lignes de commande historiques Alpha 01 figurent ci-dessous.
 
 ## Appliquer le patch Alpha 01
 
@@ -31,6 +33,6 @@ python tests/check.py jp.nds en.nds build/fr-reconstruit.nds
 xdelta3 -e -A -B 67108864 -s jp.nds build/fr-reconstruit.nds build/fr-alpha-01.xdelta
 ```
 
-Les catalogues bilingues DTX et des événements sont générés localement, avec leur cartographie et leur bilan. Le dépôt contient les outils, les rapports de cartographie et le patch de test. Les ROM et les exports de contenu restent dans l’espace de travail local.
+Les catalogues DTX, événements et crédits sont générés localement, avec les références script–texte et l’inventaire graphique. Le dépôt contient les outils, les rapports de cartographie et le patch de test. Les ROM et les exports de contenu restent dans l’espace de travail local.
 
 [Rapport technique](docs/TECHNICAL_DOCUMENTATION.md) · [Validation](docs/TEST_REPORT.md) · [Feuille de route](ROADMAP.md)
