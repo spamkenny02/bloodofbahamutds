@@ -153,6 +153,12 @@ def decode(raw):
     return raw.decode("cp932", "backslashreplace")
 
 
+def dtx_id(path, dtx, slot):
+    keys = dtx.refs.get(slot, [])
+    suffix = f"{keys[0][0]:08x}/{keys[0][1]}" if len(keys) == 1 else f"slot/{slot}"
+    return f"{path}/{suffix}"
+
+
 def catalog(jp, en):
     for path in sorted(jp.ids):
         if not path.endswith(".dtx"):
@@ -162,8 +168,7 @@ def catalog(jp, en):
         for slot in range(src.slots):
             raw = src.raw(slot)
             keys = src.refs.get(slot, [])
-            suffix = f"{keys[0][0]:08x}/{keys[0][1]}" if len(keys) == 1 else f"slot/{slot}"
-            yield dict(id=f"{path}/{suffix}", fichier=path, slot=slot,
+            yield dict(id=dtx_id(path, src, slot), fichier=path, slot=slot,
                        offset_fichier=src.pool + src.offsets[slot],
                        offset_pointeur_fichier=src.table + 4 * slot,
                        cles=keys, jp=decode(raw), en=decode(ref.raw(slot)) if same_table else None,
@@ -278,6 +283,10 @@ def write_resources(rom, output, replacements):
     """Add enlarged files to the aligned, unreferenced tail of the JP image."""
     if sha(rom.data) != JP:
         raise ValueError("Reconstruction requires the identified Japanese base")
+    if not replacements:
+        with output.open("xb") as stream:
+            stream.write(rom.data)
+        return
     result = bytearray(rom.data)
     for name, payload in replacements.items():
         fid = rom.ids[name]

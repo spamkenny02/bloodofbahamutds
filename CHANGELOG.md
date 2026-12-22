@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 04
+
+Réinsertion par manifeste JSON, agrandissement d’un DTX et d’une banque événementielle vérifié dans la même partie. Préservation des alias de chaînes DTX. Générateur xdelta3 avec décodage de contrôle.
+
 ## Alpha 03
 
 Références script–texte, extraction des crédits et inventaire des archives graphiques. Prototype d’un dialogue événementiel agrandi et vérifié dans melonDS, avec patch xdelta3.

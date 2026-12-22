@@ -4,7 +4,7 @@ from dataclasses import dataclass
 import re
 import struct
 
-from bahamut import EVENT, dpk
+from bahamut import EVENT, align, dpk, set_u32
 
 COMMAND = struct.Struct("<III")
 MESSAGE = struct.Struct("<IIIII")
@@ -108,6 +108,52 @@ def parse_bank(data):
         field_b = Field(pointer + 4, pool + second, *spans[second])
         messages.append(Message(identifier, (meta1, meta2), (field_a, field_b)))
     return TextBank(index_end, pool, padding, tuple(messages))
+
+
+def rewrite_bank(data, changes):
+    if not changes:
+        return data
+    bank = parse_bank(data)
+    fields = {(message.identifier, slot): field
+              for message in bank.messages for slot, field in enumerate(message.fields)}
+    if not changes.keys() <= fields.keys():
+        raise ValueError("Identifiant de champ événementiel inconnu")
+    header = bytearray(data[:bank.pool_start])
+    pool = bytearray()
+    remapped = {}
+    for key, field in sorted(fields.items(), key=lambda item: (item[1].start, item[1].pointer)):
+        raw = changes.get(key, field.raw)
+        if b"\0" in raw:
+            raise ValueError("Nul interdit dans un champ événementiel")
+        version = (field.start, raw)
+        if version not in remapped:
+            remapped[version] = len(pool)
+            pool.extend(raw + END + b"\0" * field.extra_zeros)
+        set_u32(header, field.pointer, remapped[version])
+    total = len(header) + len(pool)
+    result = bytes(header + pool) + FILL * (align(total, 16) - total)
+    verified = {(message.identifier, slot): field.raw
+                for message in parse_bank(result).messages for slot, field in enumerate(message.fields)}
+    if verified != {key: changes.get(key, field.raw) for key, field in fields.items()}:
+        raise ValueError("La banque événementielle reconstruite diverge")
+    return result
+
+
+def rewrite_archive(archive, changes):
+    if not changes:
+        return archive
+    members = list(dpk(archive))
+    if not changes.keys() <= {key for key, _, _ in members}:
+        raise ValueError("Clé DPK inconnue")
+    header = bytearray(archive[:members[0][1]])
+    output = bytearray()
+    for i, (key, offset, old) in enumerate(members):
+        payload = rewrite_bank(old, changes[key]) if key in changes else old
+        struct.pack_into("<III", header, 4 + 12 * i, key, len(header) + len(output), len(payload))
+        output.extend(payload)
+        end = members[i + 1][1] if i + 1 < len(members) else len(archive)
+        output.extend(archive[offset + len(old):end])
+    return bytes(header + output)
 
 
 def decode_field(raw):

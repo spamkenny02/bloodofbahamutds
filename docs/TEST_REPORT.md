@@ -20,3 +20,7 @@ Les tests de lecture et de reconstruction des tables et blocs de texte ont été
 ## Alpha 03
 
 Les contrôles Alpha 01 et 02 passent. La sonde Alpha 03 démarre dans melonDS 1.1, affiche l’introduction française et enchaîne sur le message japonais suivant. Le décodage xdelta3 reproduit la ROM de test octet pour octet. Voir le [rapport Alpha 03](ALPHA_03.md) pour les limites et empreintes.
+
+## Alpha 04
+
+Les essais automatiques Alpha 01 à 04 passent. melonDS 1.1 affiche l’invite DTX relocalisée et les deux premières répliques de l’introduction dans la même partie. La ROM sans édition reproduit la base JP. Le patch reproduit la ROM testée. Voir [ALPHA_04.md](ALPHA_04.md) pour les tailles, empreintes et limites.

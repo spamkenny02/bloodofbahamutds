@@ -27,12 +27,13 @@ def parse_script(data):
     return counts, offsets
 
 
-def cross_reference(rom):
+def cross_reference(rom, text_archive=None):
     archive_base, _ = rom.ranges[rom.ids[SCRIPT]]
     scripts = {key: (start, data) for key, start, data in dpk(rom.file(SCRIPT))}
     results = []
     banks = []
-    for key, text_start, text in dpk(rom.file(EVENT)):
+    archive = rom.file(EVENT) if text_archive is None else text_archive
+    for key, text_start, text in dpk(archive):
         script_start, script = scripts.pop(key)
         bank = parse_bank(text)
         counts, offsets = parse_script(script)

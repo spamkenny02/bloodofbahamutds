@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "edits": [
+    {
+      "id": "data/text/txt_menu.dtx/1826198a/0",
+      "fr": "Écris ton nom ici.\nIl sert à savoir\nqui tu es en multi.\n(Nom de joueur.)"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/2/1",
+      "fr": "<FF11>Jadis, les continents\nse sont effacés.<FF1F>"
+    }
+  ]
+}

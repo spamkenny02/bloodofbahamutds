@@ -1,4 +1,4 @@
-# Progression · Alpha 03
+# Progression · Alpha 04
 
 | Périmètre mesuré | Extrait | FR expérimental | Réinséré | Observé en jeu |
 | --- | ---: | ---: | ---: | ---: |

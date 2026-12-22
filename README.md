@@ -1,38 +1,32 @@
-# Blood of Bahamut FR · Alpha 03
+# Blood of Bahamut FR · Alpha 04
 
-Prototype technique pour la cartouche japonaise CYJJ, révision 00, CRC32 **1306A2ED**. Le patch affiche un dialogue expérimental en français sur l’écran de saisie du nom. Le démarrage et le rendu de **É**, **à** et **é** ont été observés dans melonDS 1.1.
+Projet de localisation française pour Nintendo DS. L’Alpha 04 réinsère des textes de menus et de dialogues depuis un manifeste JSON. Le patch de test traduit la première invite de saisie du nom et une réplique de l’introduction. Les deux textes ont été vérifiés dans melonDS 1.1.
 
-L’Alpha 02 extrait 4 364 slots DTX et 2 490 champs événementiels alignés JP/EN. Voir le [rapport événementiel](docs/EVENT_TEXT.md).
+## Appliquer le patch
 
-**Pour tester l’introduction française**, appliquer le patch Alpha 03 en suivant le [rapport Alpha 03](docs/ALPHA_03.md). Les lignes de commande historiques Alpha 01 figurent ci-dessous.
-
-## Appliquer le patch Alpha 01
-
-Décompresser l’archive japonaise et vérifier le SHA-256 du fichier NDS. La sortie attendue pèse 67 108 864 octets.
+Décompresser l’image japonaise de 64 Mio, **CYJJ, révision 00**, CRC32 **1306A2ED**, puis utiliser xdelta3. Les commandes ci-dessous partent de la racine du dossier.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 jp.nds
-xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-01.xdelta build/fr-alpha-01.nds
-Get-FileHash -Algorithm SHA256 build/fr-alpha-01.nds
+xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-04.xdelta build/fr-alpha-04.nds
+Get-FileHash -Algorithm SHA256 build/fr-alpha-04.nds
 ```
 
-- Entrée JP attendue `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`
-- Sortie FR attendue `01a6ce60d319982bb30f70050f8403be2979484cf140d8ed08e4818f0adaa9ee`
+- SHA-256 JP attendu `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`
+- SHA-256 FR attendu `b209757e64efa4f6f7aba0bb09ec70c660945c0d36cc82a7ab0d919fdf95782e`
 
-Dans melonDS, ouvrir la sortie puis toucher **NEW GAME** sur l’écran inférieur. Employer une sortie et une sauvegarde de test distinctes.
+Ouvrir la ROM de test et lancer **NEW GAME**, puis confirmer les noms par défaut. Le texte français apparaît dans l’invite de nom du joueur, puis dans l’introduction. Toucher l’indicateur de suite pour lire la réplique japonaise suivante.
 
-## Reproduire l’analyse et la reconstruction
+## Extraire et reconstruire
 
-Les outils Python utilisent la bibliothèque standard. Python 3.11 ou ultérieur est requis pour lancer aussi la vérification. Les commandes acceptent directement les ZIP d’origine à la place des deux fichiers NDS. L’extraction crée un nouveau répertoire et la construction refuse d’écraser sa sortie.
+Python 3.11 ou ultérieur. Les outils Python utilisent la bibliothèque standard. Ils acceptent aussi les ZIP JP et EN v1.07, sauf xdelta3 utilisé directement, qui attend une image NDS décompressée.
 
 ```powershell
 python tools/bahamut.py survey jp.nds en.nds extracted/local
-python tools/bahamut.py extract jp.nds extracted/nitrofs-jp
-python tools/bahamut.py build-test jp.nds translations/essai.txt build/fr-reconstruit.nds
-python tests/check.py jp.nds en.nds build/fr-reconstruit.nds
-xdelta3 -e -A -B 67108864 -s jp.nds build/fr-reconstruit.nds build/fr-alpha-01.xdelta
+python tools/build_localization.py jp.nds translations/alpha-04.json build/fr-reconstruit.nds
+python tests/check_alpha04.py jp.nds build/fr-reconstruit.nds
+python tools/build_patch.py jp.nds build/fr-reconstruit.nds build/fr-alpha-04.xdelta
 ```
 
-Les catalogues DTX, événements et crédits sont générés localement, avec les références script–texte et l’inventaire graphique. Le dépôt contient les outils, les rapports de cartographie et le patch de test. Les ROM et les exports de contenu restent dans l’espace de travail local.
+`build_patch.py` accepte `--xdelta` pour indiquer le chemin de l’exécutable xdelta3. L’option `extract` de `bahamut.py` extrait individuellement les fichiers NitroFS. Les catalogues complets sont générés avec les images locales.
 
-[Rapport technique](docs/TECHNICAL_DOCUMENTATION.md) · [Validation](docs/TEST_REPORT.md) · [Feuille de route](ROADMAP.md)
+[Manifeste, limites et résultats](docs/ALPHA_04.md) · [Formats des événements](docs/EVENT_TEXT.md) · [Feuille de route](ROADMAP.md)
