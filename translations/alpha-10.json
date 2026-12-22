@@ -1,0 +1,356 @@
+{
+  "schema": 1,
+  "font": "fr-complete",
+  "edits": [
+    {
+      "id": "data/text/txt_menu.dtx/1826198a/0",
+      "fr": "Écris ton nom ici.\nIl sert à te reconnaître\nen multijoueur.\n(Nom de joueur.)",
+      "limite_px": 195,
+      "brut_hex": "82a082c882bd82cc96bc914f82f093fc97cd82b582c482ad82be82b382a28142ff2182b182cc96bc914f82cd8140837d838b83608376838c834382cc8e9e82c9ff218376838c83438384815b82cc94bb95ca82c98e6782ed82ea82dc82b78142ff218169834c83838389834e835e815b82cc96bc914f82c582cd82a082e882dc82b982f1816a"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18261994/0",
+      "fr": "Écris le nom du héros.\nTu pourras le modifier,\nainsi que ceux des alliés.",
+      "limite_px": 195,
+      "brut_hex": "8ee5906c8cf682cc96bc914f82f093fc97cd82b582c482ad82be82b382a28142ff218ee5906c8cf682e292878ad482cc96bc914f82cd81408351815b8380928682c9ff2195cf8d5882b782e982b182c682aa82c582ab82dc82b78142"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/2/1",
+      "fr": "<FF11>Jadis, les continents\nse sont effacés.<FF1F>",
+      "limite_px": 200,
+      "brut_hex": "ff11977982a990cc82c991e597a482f08eb882c182bd90a28a458142ff1f",
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf4a/0",
+      "fr": "Oui",
+      "brut_hex": "82cd82a2"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf54/0",
+      "fr": "Non",
+      "brut_hex": "82a282a282a6"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf68/0",
+      "fr": "Choisir",
+      "brut_hex": "914991f0"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf6d/0",
+      "fr": "Valider",
+      "brut_hex": "8c8892e8"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf72/0",
+      "fr": "Retour",
+      "brut_hex": "82e082c782e9"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf7c/0",
+      "fr": "Détails",
+      "brut_hex": "8fda8dd7"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cfae/0",
+      "fr": "Difficulté",
+      "brut_hex": "93ef88d59378"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cfb8/0",
+      "fr": "Conditions de victoire",
+      "brut_hex": "8f9f97988ff08c8f"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cfc2/0",
+      "fr": "Temps limite",
+      "brut_hex": "90a78cc08e9e8ad4"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cfd6/0",
+      "fr": "Conditions d’obtention",
+      "brut_hex": "8ee693be8ff08c8f"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cff4/0",
+      "fr": "Exp. gagnée",
+      "brut_hex": "8a6c93be8c6f8cb1926c"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d008/0",
+      "fr": "Attaque",
+      "brut_hex": "8d558c8297cd"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d012/0",
+      "fr": "Magie",
+      "brut_hex": "968297cd"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d01c/0",
+      "fr": "Élément",
+      "brut_hex": "91ae90ab"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d026/0",
+      "fr": "Corps à corps",
+      "brut_hex": "8bdf8b9797a3"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d030/0",
+      "fr": "À distance",
+      "brut_hex": "89938b9797a3"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d04e/0",
+      "fr": "Défense",
+      "brut_hex": "96688ce497cd"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d058/0",
+      "fr": "Vitesse",
+      "brut_hex": "8d7393ae91ac9378"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d062/0",
+      "fr": "Résistance",
+      "brut_hex": "91cf90ab"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d06c/0",
+      "fr": "Arme",
+      "brut_hex": "95908aed"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d076/0",
+      "fr": "Armure",
+      "brut_hex": "96688bef"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d080/0",
+      "fr": "Accessoire",
+      "brut_hex": "8341834e835a8354838a"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d08a/0",
+      "fr": "Remède",
+      "brut_hex": "94e996f2"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d10c/0",
+      "fr": "Choisis une catégorie.",
+      "brut_hex": "834a83658353838a815b82f0914991f082b582c482ad82be82b382a28142"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18241d74/0",
+      "fr": "Appuie sur START\npour lancer la mission.",
+      "brut_hex": "8a4a8e6e837b835e839382c5837e836283568387839382f08e6e82df82dc82b78142"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18241d7e/0",
+      "fr": "La mission va commencer.<FF21>Confirmer ?",
+      "brut_hex": "837e836283568387839382f08a4a8e6e82b582dc82b78142ff2182e682eb82b582a282c582b782a98148"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824929a/0",
+      "fr": "Choisis une mission.",
+      "brut_hex": "837e836283568387839382f0914991f082b582c482ad82be82b382a28142"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182492a4/0",
+      "fr": "Multijoueur",
+      "brut_hex": "837d838b8360"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182492ae/0",
+      "fr": "Solo",
+      "brut_hex": "83568393834f838b"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182492b8/0",
+      "fr": "Jouer en solo",
+      "brut_hex": "82d082c682e882c592a782de816983568393834f838b816a"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182492c2/0",
+      "fr": "Chercher des alliés (multijoueur)",
+      "brut_hex": "92878ad482f095e58f5782b782e98169837d838b8360816a"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182492cc/0",
+      "fr": "Quitter",
+      "brut_hex": "82e282df82e9"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9aa/0",
+      "fr": "Choix de mission",
+      "brut_hex": "837e8362835683878393914991f0"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9ab/0",
+      "fr": "Choisis la mission à relever.",
+      "brut_hex": "92a790ed82b782e9837e836283568387839382f0914991f082b582dc82b78142"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825f22a/0",
+      "fr": "Abandon",
+      "brut_hex": "834d8375834183628376"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825f234/0",
+      "fr": "Abandonner cette mission.<FF21>Confirmer ?",
+      "brut_hex": "82b182cc837e836283568387839382f082a082ab82e782df82dc82b78142ff2182e682eb82b582a282c582b782a98148"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825f23e/0",
+      "fr": "Pause",
+      "brut_hex": "837c815b8359"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825f24d/0",
+      "fr": "Reprendre",
+      "brut_hex": "89f08f9c"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825f266/0",
+      "fr": "Vous abandonnez la mission.",
+      "brut_hex": "837e836283568387839382f082a082ab82e782df82dc82b78142"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825f270/0",
+      "fr": "Jeu mis en pause.",
+      "brut_hex": "8351815b838082f088ea8e9e92e28e7e82b582dc82b78142"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182444ac/0",
+      "fr": "Vérifie l’expérience gagnée.",
+      "brut_hex": "8a6c93be8c6f8cb1926c82f08a6d944682b582c482ad82be82b382a28142"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182444b6/0",
+      "fr": "Vérifie le bilan du combat.",
+      "brut_hex": "90ed93ac93e0976582f08a6d944682b582c482ad82be82b382a28142"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182444c0/0",
+      "fr": "Vérifie le butin obtenu.",
+      "brut_hex": "90ed9798956982f08a6d944682b582c482ad82be82b382a28142"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/3/1",
+      "fr": "<FF11>Les peuples vivaient sur\nles <FF1F><FF16>géants<FF1F><FF11> endormis,\noù ils bâtirent des royaumes.<FF1F>",
+      "brut_hex": "ff11906c815882cd814096b082e882b5ff1fff168b908f62ff1fff1182c98d9182f08c9a82c4ff2195e982e782b582c482a282bd8142ff1f",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/5/1",
+      "fr": "<FF11>Les géants s’éveillèrent.<FF1F>",
+      "brut_hex": "ff118b908f6282cd814096da8a6f82df82bd8142ff1f",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/6/1",
+      "fr": "<FF11>La guerre embrasa le monde.\nLes peuples fuirent,\nlaissant leurs royaumes.<FF1F>",
+      "brut_hex": "ff1190a28a4582cd918882a282cc898a82c990f582dc82e8ff21906c815882cd81408d9182f08ecc82c4814093a682b08b8e82c182bd8142ff1f",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/7/1",
+      "fr": "<FF11>Certains défièrent le destin\net continuèrent\nd’affronter les géants.<FF1F>",
+      "brut_hex": "ff1181f081f182b582a982b5814082bb82cc895e96bd82c98d5282a2ff218b908f6282c992a782dd91b182af82e98ed282bd82bf82aa82a282bd8142ff1f",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/8/1",
+      "fr": "<FF12>Gigant<FF1F>, calme-toi !",
+      "brut_hex": "ff12834d834b83938367ff1f82e6814092c182dc82ea82c18149",
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/151/1",
+      "fr": "<FF17>Déplacement<FF1F>",
+      "brut_hex": "ff178179814088da93ae82cc82b582a982bd8140817aff1f",
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/152/1",
+      "fr": "<FF16>Croix directionnelle<FF11> : bouge.\nOu garde le <FF16>stylet<FF11> posé\nsur l’écran, <FF16>sans le lever<FF1F>,\n<FF11>dans la direction voulue.",
+      "brut_hex": "ff168f5c8e9a837b835e8393ff1182c58140834c83838389834e835e815b82cc88da93ae8142ff2182dc82bd8140ff16835e8362836083798393ff1182c582e0ff21835e836283608358834e838a815b839382f0ff16835e8362836082b591b182af82ea82ceff1fff21ff1182bb82cc95fb8cfc82c988da93ae82c582ab82e98142",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/153/1",
+      "fr": "<FF17>Attaque<FF1F>",
+      "brut_hex": "ff17817981408d558c8282cc82b582a982bd8140817aff1f",
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/154/1",
+      "fr": "<FF11>Toutes les attaques\ns’effectuent avec le <FF16>stylet<FF11>.<FF21>Touche le point voulu<FF21>pour l’attaquer.",
+      "brut_hex": "ff118d558c8282cd82b782d782c48140ff16835e8362836083798393ff1182c58142ff218d558c8282b582bd82a2837c83438393836782f0835e8362836082b782ea82ceff2182bb82b182c98d558c8282b782e98142",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/155/1",
+      "fr": "<FF11>Selon la distance à la cible,\nl’attaque à distance ou\nau corps à corps est choisie\n<FF16>automatiquement<FF1F><FF11>.",
+      "brut_hex": "ff1182c882a88140835e815b83518362836782c682cc8b9797a382c9899e82b682c4ff2189938b9797a38d558c82814082c681408bdf90da8d558c82814082aa8140ff21ff168ea993ae934982c990d882e891d682ed82e9ff1fff118142",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/156/1",
+      "fr": "<FF11>Un géant se tourne\nvers le personnage<FF21>qui l’attaque.",
+      "brut_hex": "ff118b908f6282cd81408d558c8282b382ea82bd918a8ee882c991ce82b582c4ff218cfc82a982c182c482ad82e98142",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/4/1",
+      "fr": "<FF11>Mais…<FF1F>",
+      "brut_hex": "ff1182be82aa81f081f1ff1f",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/157/1",
+      "fr": "<FF17>Esquive rapide<FF1F>",
+      "brut_hex": "ff17817981408bd98b7d89f194f081498140817aff1f",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/158/1",
+      "fr": "<FF16>L<FF11> (ou R) pour esquiver.\nOu <FF16>frotte l’écran\nd’un aller-retour<FF11>\navec le stylet.",
+      "brut_hex": "ff16826b837b835e8393ff11816982dc82bd82cd8271837b835e8393816a82a9ff21835e836283608358834e838a815b839382f0ff1682b182b782e982e682a482c9ff21899d959c82b582c48358838983438368ff1182b382b982e991808dec82c5ff218bd98b7d89f194f082aa82c582ab82e98142",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/159/1",
+      "fr": "<FF11>Quand le géant <FF16>accoste<FF11>,\nc’est le moment ! Monte\nsur lui pour frapper\nses points faibles !",
+      "brut_hex": "ff118b908f6282cc906791cc82aaff1690da8addff1182b582bd82e783608383839383588149ff218b908f6282c98cfc82a982c182c4906982dd8140906791cc82c98fe682e88d9e82f182c5ff218ee3935f82f092bc90da924082af8149",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/160/1",
+      "fr": "<FF11>Ses <FF16>cœurs<FF11> brillants sont\nses points faibles.\nCertains sont cachés\nsous une armure.",
+      "brut_hex": "ff118b908f6282cd81408b5082adff1683528341ff1182aa8ee3935f8142ff2182bd82be82b5814091958d6282c982e682c182c4894282b382ea82c482a282e9ff218352834182e082a082e98142",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/161/1",
+      "fr": "<FF11>Plus tu es près du géant,\nplus tu lui fais de dégâts.\n<FF16>Approche-toi<FF11> pour\nmieux le vaincre !",
+      "brut_hex": "ff118b908f6282c9975e82a682e9835f8381815b835782cdff218bdf82c382af82ce8bdf82c382ad82d982c7814088d097cd82aa919d82b78142ff21ff1690cf8bc9934982c990da8bdf82b582c482a282adff1182b182c682aaff218b908f628d5597aa82cc91e582ab82c8837c83438393836782c682c882e98142",
+      "limite_px": 200,
+      "limite_lignes": 4
+    }
+  ]
+}

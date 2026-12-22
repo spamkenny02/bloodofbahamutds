@@ -1,0 +1,73 @@
+"""Check cumulative retention, exact edits, preserved data and line-limit rejection."""
+import copy
+import json
+from pathlib import Path
+import sys
+import tempfile
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
+import bahamut as b
+import french_font as f
+from build_localization import build, edit_index, encode
+from event_script import cross_reference
+
+
+def check(jp_path, result_path):
+    root = Path(__file__).resolve().parents[1]
+    jp, result = b.Rom(Path(jp_path)), b.Rom(Path(result_path))
+    doc = json.loads((root/'translations/alpha-10.json').read_text(encoding='utf-8-sig'))
+    previous = json.loads((root/'translations/alpha-09.json').read_text(encoding='utf-8-sig'))
+    edits = {r['id']: r for r in doc['edits']}
+    assert len(edits) == len(doc['edits']) == 63
+    assert {r['id'] for r in previous['edits']} <= edits.keys()
+    source, target = edit_index(jp), edit_index(result)
+    assert source.keys() == target.keys()
+    assert sum(r['id'].startswith(b.EVENT) for r in doc['edits']) == 18
+    for identifier, (_, _, raw) in source.items():
+        if identifier in edits:
+            row = edits[identifier]
+            assert row['brut_hex'] == raw.hex()
+            expected, _ = encode(row['fr'], not identifier.startswith(b.EVENT), f.CODES)
+            assert target[identifier][2] == expected
+        else:
+            assert target[identifier][2] == raw
+    assert {a['path'] for a, z in zip(jp.map(), result.map())
+            if a['sha256'] != z['sha256']} == {b.FONT, b.MENU, b.EVENT}
+    for section in ('ARM9', 'ARM7', 'OV9', 'OV7', 'FNT'):
+        assert jp.inventory()['sections'][section] == result.inventory()['sections'][section]
+    assert len(cross_reference(result)[0]) == 1245
+    with tempfile.TemporaryDirectory() as tmp:
+        folder = Path(tmp)
+        report = build(jp, doc, folder/'repeat.nds')
+        assert (folder/'repeat.nds').read_bytes() == result.data
+        for row in report['editions']:
+            if row['id'].startswith(b.EVENT):
+                assert row['limite_lignes'] == 4
+                assert len(row['largeurs_px']) <= 4
+        invalid = copy.deepcopy(doc)
+        invalid['edits'][2]['fr'] = '<FF11>Un\ndeux\ntrois\nquatre\ncinq<FF1F>'
+        rejected = folder/'rejected.nds'
+        try:
+            build(jp, invalid, rejected)
+        except ValueError as exc:
+            assert 'lignes dépassent' in str(exc)
+            assert not rejected.exists()
+        else:
+            raise AssertionError('A five-line dialogue was accepted')
+        for bad in (0, -1, True, '4'):
+            invalid = copy.deepcopy(doc)
+            invalid['edits'][2]['limite_lignes'] = bad
+            try:
+                build(jp, invalid, rejected)
+            except ValueError as exc:
+                assert 'entier positif' in str(exc)
+                assert not rejected.exists()
+            else:
+                raise AssertionError('Invalid line limit was accepted')
+    print('OK: 63 edits exacts, anciens champs préservés, 4 lignes maximum, rejets vérifiés')
+
+
+if __name__ == '__main__':
+    if len(sys.argv) != 3:
+        raise SystemExit('usage: check_alpha10.py JP.nds FR.nds')
+    check(*sys.argv[1:])

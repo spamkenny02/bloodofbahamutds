@@ -11,3 +11,6 @@
 | Bêta, RC puis 1.0 | Relire la traduction depuis le japonais, tester de bout en bout dans melonDS et DeSmuME, puis produire un patch vérifié pour la base japonaise identifiée. |
 
 Chaque jalon donne lieu à un rapport, une vérification automatique et un tag. Un patch d’essai accompagne les jalons avec une modification vérifiée en émulation.
+
+
+Alpha 10 complète le premier tutoriel et contrôle la hauteur. Priorité suivante : observer les 18 champs événementiels et un cycle sauvegarde/chargement avant de multiplier les nouveaux lots.

@@ -132,23 +132,29 @@ def build(rom, document, output):
             by_dtx[path][address] = raw
         if accented and patched_font is None:
             patched_font = build_font(original_font)
-        changed.append((identifier, original, raw, row.get("limite_px"), row.get("nftr", 1)))
+        changed.append((identifier, original, raw, row.get("limite_px"), row.get("nftr", 1), row.get("limite_lignes")))
     replacements = {path: rewrite_dtx(rom.file(path), slots) for path, slots in sorted(by_dtx.items())}
     if patched_font is not None:
         replacements[b.FONT] = patched_font
     available = {key: font for key, _, font in b.dpk(patched_font or original_font)}
     rendered = []
-    for identifier, original, raw, limit, font_id in changed:
+    for identifier, original, raw, limit, font_id, line_limit in changed:
         if type(font_id) is not int or font_id not in available:
             raise ValueError(f"{identifier}: identifiant NFTR inconnu")
         lines = french_font.measure(available[font_id], raw, conservative=profile == "fr-complete")
+        if line_limit is not None:
+            if type(line_limit) is not int or line_limit <= 0:
+                raise ValueError(f"{identifier}: limite_lignes doit être un entier positif")
+            if len(lines) > line_limit:
+                raise ValueError(f"{identifier}: {len(lines)} lignes dépassent la limite {line_limit}")
         if limit is not None:
             if type(limit) is not int or limit <= 0:
                 raise ValueError(f"{identifier}: limite_px doit être un entier positif")
             if None in lines or max(lines) > limit:
                 raise ValueError(f"{identifier}: largeurs {lines} impossibles sous la limite {limit} px")
         rendered.append(dict(id=identifier, octets_jp=len(original), octets_fr=len(raw),
-                             nftr=font_id, largeurs_px=lines, limite_px=limit))
+                             nftr=font_id, largeurs_px=lines, limite_px=limit,
+                             limite_lignes=line_limit))
     if by_bank:
         event = rewrite_archive(rom.file(b.EVENT), by_bank)
         cross_reference(rom, text_archive=event)
