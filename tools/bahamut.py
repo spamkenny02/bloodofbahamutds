@@ -149,26 +149,6 @@ def dpk(data):
         yield key, start, data[start:start + size]
 
 
-def sample_event(rom):
-    """Read two inspected event members using their verified table boundaries."""
-    layout = {0x11f0e92b: 0x90, 0x11f0e92c: 0x108}
-    for key, start, data in dpk(rom.file(EVENT)):
-        if key not in layout:
-            continue
-        table = layout[key]
-        line_id, *pointers, _, _ = struct.unpack_from("<5I", data, table)
-        pool = table + 20
-        if sorted(pointers) != pointers or pointers[0] != 0:
-            raise ValueError(f"Unexpected sample layout {key:08X}")
-        for slot, pointer in enumerate(pointers):
-            begin = pool + pointer
-            end = data.index(b"\0\0", begin)
-            if (end - begin) % 2:
-                end += 1
-            yield dict(id=f"{EVENT}/{key:08x}/{line_id}/{slot}", offset_fichier=start + begin,
-                       offset_pointeur_fichier=start + table + 4 + 4 * slot,
-                       raw=data[begin:end])
-
 def decode(raw):
     return raw.decode("cp932", "backslashreplace")
 
@@ -361,17 +341,11 @@ def main():
                 for key, start, data in dpk(rom.file(EVENT))
             ])
         json_out(args.output / "dtx.json", list(catalog(jp, en)))
-        english = {row["id"]: row["raw"] for row in sample_event(en)}
-        result = []
-        for row in sample_event(jp):
-            raw = row.pop("raw")
-            result.append(dict(**row, fichier=EVENT, jp=decode(raw),
-                               en=decode(english[row["id"]]), fr=None,
-                               contexte="événement, échantillon",
-                               codes_candidats=[c.hex() for c in CONTROL.findall(raw)],
-                               brut_hex=raw.hex(), limite_affichage_px=None,
-                               traduction="à faire", validation="à faire"))
-        json_out(args.output / "event-sample.json", result)
+        from event_text import inventory
+        rows, maps, summary = inventory(jp, en)
+        json_out(args.output / "event-text.json", rows)
+        json_out(args.output / "event-layout.json", maps)
+        json_out(args.output / "event-summary.json", summary)
 
 
 if __name__ == "__main__":

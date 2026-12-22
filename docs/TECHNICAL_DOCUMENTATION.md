@@ -42,3 +42,7 @@ L’archive `data/font.dpk` (FAT 3) contient des NFTR d’identifiants 1, 2 et 3
 L’archive de polices agrandie est écrite à 0x3B2AA00 dans la zone de bourrage uniforme après le dernier fichier de la ROM. La FAT et la taille utilisée à 0x80 sont mises à jour, ainsi que le CRC16 d’en-tête. Les autres ressources gardent leurs positions. Le prototype laisse sur place les anciens octets de l’archive désormais sans entrée FAT. L’image tient toujours dans 64 Mio. La reproduction octet pour octet est testée.
 
 La documentation technique couvre les formats vérifiés dans cette première mission. Le décodage complet des événements, des images et des exécutables, les limites de RAM, les largeurs de toutes les fenêtres et la couverture réelle restent à établir.
+
+## Mise à jour Alpha 02
+
+Voir [EVENT_TEXT.md](EVENT_TEXT.md) pour l’analyse de l’archive entière. Les chiffres d’échantillonnage ci-dessus décrivent l’état historique de l’Alpha 01.

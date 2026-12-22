@@ -12,3 +12,7 @@
 ROM FR testée, CRC32 `73911170`, SHA-256 `01a6ce60d319982bb30f70050f8403be2979484cf140d8ed08e4818f0adaa9ee`. Patch de 774 octets, SHA-256 `6da4d575d2ead82bba0d1fe0e4f979a923d745d04cf1b6ecd96812d8247e45f9`.
 
 [Publication officielle de melonDS 1.1](https://melonds.kuribo64.net/comments.php?id=240&last=)
+
+## Alpha 02
+
+Les tests de lecture et de reconstruction des tables et blocs de texte ont été exécutés sur 514 banques JP/EN. Le prototype Alpha 01 passe les contrôles de non-régression. Aucun nouveau parcours en émulation pour cette extraction en lecture seule.

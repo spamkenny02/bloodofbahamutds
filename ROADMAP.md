@@ -2,7 +2,8 @@
 
 | Jalon | Critère de passage |
 | --- | --- |
-| Alpha 02–03 | Généraliser le parseur des 257 membres d’événements. Vérifier les associations JP/EN, le rôle des champs et les retours à la ligne. Inventorier crédits, graphiques et textes non indexés. |
+| Alpha 02 | Extraction et alignement JP/EN des 257 membres. Critère atteint, avec vérification octet pour octet. |
+| Alpha 03 | Déterminer le rôle des champs et des codes en croisant scripts et rendu. Inventorier crédits, graphiques et textes non indexés. |
 | Alpha 04 | Écrire un aller-retour sans édition qui conserve les octets, puis tester l’agrandissement et les pointeurs partagés sur un menu et un événement. Tester sur une nouvelle partie et sur une sauvegarde dédiée. |
 | Alpha 05 | Étendre les glyphes aux caractères français demandés. Mesurer les largeurs sur les écrans de saisie, de dialogue et de combat. Vérifier les deux autres NFTR dans leurs usages réels. |
 | Alpha 06–20 | Traduire par lots après validation de la chaîne. Tenir le glossaire et exécuter des tests sur histoire, interface, tutoriels, progression et combats. |

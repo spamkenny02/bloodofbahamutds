@@ -17,7 +17,8 @@ def check(jp_path, en_path, test_path):
     rows = list(b.catalog(jp, en))
     assert len(rows) == len({row["id"] for row in rows}) == 4364
     assert all(row["en"] is not None for row in rows)
-    assert len(list(b.sample_event(jp))) == len(list(b.sample_event(en))) == 4
+    from check_event import check_event
+    check_event(jp, en)
 
     changes = {x["path"] for x, y in zip(jp.map(), test.map()) if x["sha256"] != y["sha256"]}
     assert changes == {b.FONT, b.MENU}
