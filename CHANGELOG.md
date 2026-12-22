@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 10
+
+Six champs ajoutés pour le combat et la transition narrative. Correction des dialogues trop hauts, contrôle limite_lignes et test de rejet. Correction des comptages. Rendu visuel en attente.
+
 ## Alpha 09
 
 Six textes de tutoriel sur les commandes de déplacement et d’attaque, cumulés aux entrées précédentes. Les contrôles sont conservés et quatre textes respectent le plafond de 200 px.

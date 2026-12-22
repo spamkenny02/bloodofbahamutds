@@ -9,3 +9,6 @@
 - Les 20 champs Alpha 07 du parcours de mission sont reconstruits avec les codes de contrôle préservés. Pause, confirmation d’abandon, lancement et bilan de combat restent à tester en jeu.
 - Les cinq nouvelles répliques narratives Alpha 08 sont contrôlées automatiquement. La réplique marquée FF12 n’a pas de largeur mesurable hors jeu ; son rendu reste à confirmer dans melonDS.
 - Les six textes de tutoriel Alpha 09 conservent leurs contrôles et leurs limites calculées. La mise en page dans le tutoriel n’a pas été vue en émulation.
+
+
+Alpha 10 reformule les textes trop hauts Alpha 08–09 et impose quatre lignes aux 18 champs événementiels. Le rendu reste en attente. La sémantique de FF12 reste non confirmée.

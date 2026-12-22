@@ -44,3 +44,8 @@ Le test confirme les cinq sources JP narratives, les quatre limites de 200 px, l
 ## Alpha 09
 
 Le contrôle Alpha 09 vérifie les six empreintes source du tutoriel et les quatre plafonds de 200 px. La reconstruction des 57 entrées est déterministe. Le patch a été décodé et comparé au build. Les nouveaux écrans restent à tester en émulation. Voir [ALPHA_09.md](ALPHA_09.md).
+
+
+## Alpha 10
+
+Les 63 champs attendus et les champs non modifiés sont vérifiés. Les dialogues de cinq lignes et limites invalides sont rejetés. Toutes les versions précédentes restent reproductibles. Le patch décodé reproduit le build. La capture melonDS ne confirme pas le rendu des nouveaux champs. Voir ALPHA_10.md.
