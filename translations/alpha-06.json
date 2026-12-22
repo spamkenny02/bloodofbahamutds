@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "font": "fr-complete",
+  "edits": [
+    {
+      "id": "data/text/txt_menu.dtx/1826198a/0",
+      "fr": "Écris ton nom ici.\nIl sert à te reconnaître\nen multijoueur.\n(Nom de joueur.)",
+      "limite_px": 195
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18261994/0",
+      "fr": "Écris le nom du héros.\nTu pourras le modifier,\nainsi que ceux des alliés.",
+      "limite_px": 195
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/2/1",
+      "fr": "<FF11>Jadis, les continents\nse sont effacés.<FF1F>",
+      "limite_px": 200
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf4a/0",
+      "fr": "Oui",
+      "brut_hex": "82cd82a2"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf54/0",
+      "fr": "Non",
+      "brut_hex": "82a282a282a6"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf68/0",
+      "fr": "Choisir",
+      "brut_hex": "914991f0"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf6d/0",
+      "fr": "Valider",
+      "brut_hex": "8c8892e8"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf72/0",
+      "fr": "Retour",
+      "brut_hex": "82e082c782e9"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf7c/0",
+      "fr": "Détails",
+      "brut_hex": "8fda8dd7"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cfae/0",
+      "fr": "Difficulté",
+      "brut_hex": "93ef88d59378"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cfb8/0",
+      "fr": "Conditions de victoire",
+      "brut_hex": "8f9f97988ff08c8f"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cfc2/0",
+      "fr": "Temps limite",
+      "brut_hex": "90a78cc08e9e8ad4"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cfd6/0",
+      "fr": "Conditions d’obtention",
+      "brut_hex": "8ee693be8ff08c8f"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cff4/0",
+      "fr": "Exp. gagnée",
+      "brut_hex": "8a6c93be8c6f8cb1926c"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d008/0",
+      "fr": "Attaque",
+      "brut_hex": "8d558c8297cd"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d012/0",
+      "fr": "Magie",
+      "brut_hex": "968297cd"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d01c/0",
+      "fr": "Élément",
+      "brut_hex": "91ae90ab"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d026/0",
+      "fr": "Corps à corps",
+      "brut_hex": "8bdf8b9797a3"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d030/0",
+      "fr": "À distance",
+      "brut_hex": "89938b9797a3"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d04e/0",
+      "fr": "Défense",
+      "brut_hex": "96688ce497cd"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d058/0",
+      "fr": "Vitesse",
+      "brut_hex": "8d7393ae91ac9378"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d062/0",
+      "fr": "Résistance",
+      "brut_hex": "91cf90ab"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d06c/0",
+      "fr": "Arme",
+      "brut_hex": "95908aed"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d076/0",
+      "fr": "Armure",
+      "brut_hex": "96688bef"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d080/0",
+      "fr": "Accessoire",
+      "brut_hex": "8341834e835a8354838a"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d08a/0",
+      "fr": "Remède",
+      "brut_hex": "94e996f2"
+    }
+  ]
+}

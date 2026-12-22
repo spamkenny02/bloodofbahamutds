@@ -28,3 +28,7 @@ Les essais automatiques Alpha 01 à 04 passent. melonDS 1.1 affiche l’invite D
 ## Alpha 05
 
 Les tests Alpha 01 à 05 passent. Les 36 glyphes sont distincts et non vides dans les trois NFTR, avec conservation des anciens bitmaps, métriques et correspondances. La reconstruction et le patch décodé donnent la même image. Dans melonDS 1.1, le panneau des 36 caractères est visible dans la saisie et l’introduction avec la police principale, puis la réplique japonaise suivante apparaît. Sur la ROM issue du patch distribué, les deux invites de nom et la première réplique française sont affichées. Les polices 2 et 3 ne sont pas encore observées dans leurs usages réels. Voir [ALPHA_05.md](ALPHA_05.md) pour les empreintes, largeurs et limites.
+
+## Alpha 06
+
+Le manifeste cumulatif contient trois entrées conservées et 23 nouveaux libellés d’interface. Le test confirme les 23 empreintes source, les trois ressources modifiées, l’extension des trois NFTR et la reconstruction déterministe des 26 entrées. L’encodage et les largeurs sont mesurables. Le patch a été décodé et comparé à la ROM reconstruite. Les écrans des nouveaux libellés n’ont pas encore été observés en émulation. Voir [ALPHA_06.md](ALPHA_06.md).

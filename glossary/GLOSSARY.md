@@ -8,3 +8,12 @@
 | 勝利条件 | terms | conditions de victoire | Objectifs exigés par la mission. |
 
 Confirmer les termes en contexte avant leur application systématique.
+
+| Japonais | Référence anglaise | Français Alpha 06 | Contexte |
+| --- | --- | --- | --- |
+| はい / いいえ | Yes / No | Oui / Non | Choix de confirmation. |
+| 選択 / 決定 / もどる / 詳細 | Select / OK / Back / Details | Choisir / Valider / Retour / Détails | Commandes et libellés d’interface. |
+| 難易度 / 勝利条件 / 制限時間 / 取得条件 | Difficulty / Terms / Time | Difficulté / Conditions de victoire / Temps limite / Conditions d’obtention | Paramètres et informations de mission. |
+| 獲得経験値 / 攻撃力 / 魔力 / 防御力 | Gained EXP / Attack / Magic / Defense | Exp. gagnée / Attaque / Magie / Défense | Statistiques. |
+| 属性 / 近距離 / 遠距離 / 行動速度 / 耐性 | Attribute / Melee / Ranged / Speed / Resist | Élément / Corps à corps / À distance / Vitesse / Résistance | Caractéristiques de combat. |
+| 武器 / 防具 / アクセサリ / 秘薬 | Weapon / Armor / Accessory / Panacea | Arme / Armure / Accessoire / Remède | Catégories d’équipement et objet de soin. |

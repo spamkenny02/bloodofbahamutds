@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 06
+
+Premier lot d’interface avec 23 libellés de menu, statistiques et équipement. Les octets japonais sources sont contrôlés dans le manifeste. Largeurs calculées et patch xdelta reproductible. Observation de ces écrans en jeu encore en attente.
+
 ## Alpha 05
 
 Ajout des 36 caractères français aux trois NFTR avec conservation des glyphes existants. Mesure des largeurs, limites optionnelles, normalisation NFC et espaces insécables. Deux invites de nom et une réplique d’introduction observées dans melonDS. Patch xdelta3 décodé et comparé à la reconstruction.
