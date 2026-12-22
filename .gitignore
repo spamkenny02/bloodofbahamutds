@@ -1,0 +1,9 @@
+*.nds
+*.zip
+*.sav
+*.ml[0-9]
+__pycache__/
+build/*
+!build/README.md
+extracted/*
+!extracted/README.md
