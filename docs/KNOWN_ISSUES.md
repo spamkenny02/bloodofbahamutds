@@ -8,3 +8,4 @@
 - Les 23 libellés d’interface Alpha 06 sont construits et mesurés. L’affichage de leurs écrans en jeu reste à vérifier.
 - Les 20 champs Alpha 07 du parcours de mission sont reconstruits avec les codes de contrôle préservés. Pause, confirmation d’abandon, lancement et bilan de combat restent à tester en jeu.
 - Les cinq nouvelles répliques narratives Alpha 08 sont contrôlées automatiquement. La réplique marquée FF12 n’a pas de largeur mesurable hors jeu ; son rendu reste à confirmer dans melonDS.
+- Les six textes de tutoriel Alpha 09 conservent leurs contrôles et leurs limites calculées. La mise en page dans le tutoriel n’a pas été vue en émulation.
