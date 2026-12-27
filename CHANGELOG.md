@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 48
+
+64 textes pour intitulés du guide, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 47
 
 34 textes pour titres honorifiques ii, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
