@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 59
+
+16 textes pour aide aux commandes et éléments, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 58
 
 20 textes pour titres de chasse et de combat ii, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
