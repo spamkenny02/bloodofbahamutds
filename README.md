@@ -1,24 +1,26 @@
-# Blood of Bahamut FR · Alpha 136
+# Blood of Bahamut FR · Alpha 137
 
 Version expérimentale française : **192 crédits relus**, dont 188 entrées conservées et quatre mentions traduites ; **164 champs d’objets relus** et corrections ciblées des brouillons. Le catalogue contient 5 164 entrées FR. Les autres brouillons, les images et le rendu en jeu restent à vérifier.
 
 ## Appliquer le patch
 
-[Télécharger le dernier patch — Alpha 136](patches/bahamut-fr-alpha-136.xdelta), **sans compression secondaire LZMA**. Le dossier `patches/` conserve uniquement cette version ; les anciennes restent accessibles dans les tags historiques.
+[Télécharger le dernier patch — Alpha 137](patches/bahamut-fr-alpha-137.xdelta), **sans compression secondaire LZMA**. Le dossier `patches/` conserve uniquement cette version ; les anciennes restent accessibles dans les tags historiques.
 
 Utiliser la ROM japonaise CYJJ révision 00 de 64 Mio, CRC32 `1306A2ED`, SHA-256 `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`.
 
 ```powershell
-xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-136.xdelta fr-alpha-136.nds
-Get-FileHash -Algorithm SHA256 fr-alpha-136.nds
+xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-137.xdelta fr-alpha-137.nds
+Get-FileHash -Algorithm SHA256 fr-alpha-137.nds
 ```
 
-Résultat attendu : CRC32 `E25D90F7`, SHA-256 `3b91dec630f44b0a5babe41d749863c89e22e6df6fd9b418b8733bb8afa6ee58`.
+Résultat attendu : CRC32 `9EC0A808`, SHA-256 `030db6acc78cde1ecb5c00ce781ffa738d170cf76d61d9cca9a9e985d69da31f`.
 
-## Nouveautés Alpha 136
+## Nouveautés Alpha 137
 
-- Abaissement du glyphe natif `a` (`0x8281`) dans la police principale NFTR clé `1` (de `rows 3..9` à `rows 5..9`) pour l’aligner exactement sur la hauteur d’x de `c/e/m/n/o/s/u/x`.
-- Largeur et avance inchangées `(0, 8, 8)` : aucun décalage de mise en page sur les textes existants. Voir [docs/ALPHA_136.md](docs/ALPHA_136.md).
+Corrections de texte sur l’écran du clavier de saisie (voir [docs/ALPHA_137.md](docs/ALPHA_137.md)) :
+- `data/text/txt_menu.dtx/18261980/0` : `AlphaNum.` (`63 px`) → `A/1` (`26 px`), rentre dans l’onglet gauche.
+- `data/text/txt_menu.dtx/1823cf6d/0` : `Valider` (`45 px`) → `OK` (`18 px`), rentre proprement dans le bouton.
+- `SPACE`, `BACK` et les 4 touches grises (`゛`, `゜`, `カナ`, `小字`) sont des **éléments graphiques** (sprites/tuiles) et non des chaînes `.dtx`.
 
 ## Correctif graphique conservé (Alpha 129)
 

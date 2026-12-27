@@ -1,0 +1,14 @@
+[
+  {
+    "id": "data/text/txt_menu.dtx/1823cf6d/0",
+    "raison": "bouton_valider_trop_large_45px_vers_18px",
+    "ancien": "Valider",
+    "nouveau": "OK"
+  },
+  {
+    "id": "data/text/txt_menu.dtx/18261980/0",
+    "raison": "onglet_clavier_trop_large_63px_vers_26px",
+    "ancien": "AlphaNum.",
+    "nouveau": "A/1"
+  }
+]

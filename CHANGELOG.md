@@ -523,3 +523,7 @@ Reflow ciblé des 69 narrations flottantes (`opcode 0x10`, type de boîte `args[
 ## Alpha 136
 
 Abaissement du glyphe natif `a` (`0x8281`) dans NFTR clé `1` (de `rows 3..9` à `rows 5..9`) pour aligner sa hauteur d’x sur `c/e/m/n/o/s/u/x`, avec contour noir 8-connexe (valeur `1`) et largeur `(0, 8, 8)` inchangée. Patch `xdelta3` VCDIFF sans compression secondaire (`203 168` octets) vérifié octet par octet.
+
+## Alpha 137
+
+Raccourcissement des libellés texte du clavier de saisie : `AlphaNum.` (`63 px`) → `A/1` (`26 px`) et `Valider` (`45 px`) → `OK` (`18 px`). Documentation du fait que `SPACE`, `BACK` et les 4 touches grises (`゛`, `゜`, `カナ`, `小字`) sont intégrés aux ressources graphiques du clavier et non aux `.dtx`. Patch `xdelta3` VCDIFF sans compression secondaire (`203 139` octets) vérifié octet par octet.
