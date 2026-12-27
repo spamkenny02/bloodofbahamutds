@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 97
+
+18 textes pour matériaux de gladion i, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 96
 
 30 textes pour matériaux de bahamut, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
