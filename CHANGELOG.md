@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 95
+
+16 textes pour matériaux de shiva ii, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 94
 
 16 textes pour matériaux de shiva i, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
