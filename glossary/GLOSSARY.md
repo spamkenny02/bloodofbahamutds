@@ -77,3 +77,8 @@ Nom du joueur ; Ibuki ; Ren ; Yui ; Kamo ; Ryuma ; Santiago ; Aslan ; Musca ; Yu
 Alpha 22 — Profils des personnages
 
 Jeune invocateur luttant / pour rebâtir sa patrie. / Épéiste équilibré / en attaque et en défense. ; Il rêve de devenir un héros / et défie les géants. / Un combattant plus habile / que puissant. ; Une jeune fille douce / à la volonté de fer. / Elle soutient ses alliés / par la magie et les soins. ; Ancien général / de l’armée d’Ifrit. / Un guerrier redoutable / à la force écrasante. ; Vagabond libre venu / de Shiva. Tireur d’élite, / il vise les géants / avec son fusil mécanique. ; Vieux guerrier érudit / du peuple de Fenrir. / Sa lance frappe vite / et couvre une large zone.. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 23 — Types de combat
+
+Trésor ; Corps à corps ; À distance ; Défense ; Division ; Vol ; Entrave ; Élément ; Incident ; Soins ; Boss terrestre ; Boss volant. Choix provisoires à valider en contexte visuel.
