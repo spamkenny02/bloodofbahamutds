@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 63
+
+11 textes pour chroniques et systèmes du guide, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 62
 
 34 textes pour bâtons avancés et premières haches, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
