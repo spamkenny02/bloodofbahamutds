@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 85
+
+16 textes pour protection et attaques spéciales, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 84
 
 10 textes pour élixirs de ténèbres et du saint, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.

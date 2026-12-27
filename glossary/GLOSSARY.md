@@ -387,3 +387,8 @@ Alpha 83 — Élixirs de glace et de foudre
 Alpha 84 — Élixirs de ténèbres et du saint
 
 Élixir de ténèbres niv. 1 ; Un élixir de poudre de géant / infusée qui renforce la / résistance aux ténèbres. ; Élixir de ténèbres niv. 2 ; Un élixir de poudre de géant / infusée qui renforce la / résistance aux ténèbres. ; Élixir de ténèbres MAX ; Un élixir de poudre de géant / infusée qui renforce la / résistance aux ténèbres. ; Élixir de saint niv. 1 ; Un élixir de poudre de géant / infusée qui renforce toutes / les résistances. ; Élixir de saint MAX ; Un élixir de poudre de géant / infusée qui renforce toutes / les résistances.. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 85 — Protection et attaques spéciales
+
+Élixir de sacrifice ; Un élixir qui imprègne le corps / d’une odeur sauvage dont / raffolent les géants. ; Élixir du stratège niv. 1 ; Un élixir conçu par un / stratège légendaire pour / renforcer les attaques / spéciales. ; Élixir du stratège MAX ; Un élixir conçu par un / stratège légendaire pour / renforcer les attaques / spéciales. ; Collyre du tireur ; Rien de tel pour les yeux / fatigués d’avoir trop utilisé / les canons ! ; Élixir anti-érosion ; Un élixir qui empêche l’érosion / de réduire progressivement les / PV. ; Élixir anti-stop ; Un élixir qui empêche l’effet / stop d’immobiliser les actions. ; Élixir anti-lenteur ; Un élixir qui empêche l’effet / lenteur de ralentir les / actions. ; Élixir de protection totale ; Un élixir qui prévient toutes / les altérations d’état.. Choix provisoires à valider en contexte visuel.
