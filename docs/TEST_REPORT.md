@@ -601,3 +601,7 @@ Le test check_workspace.py Alpha 110 passe : 7 642 sources, catalogue vers manif
 ## Alpha 121
 
 check_alpha121_review.py, check_release.py 121 et check_workspace.py 121 passent. Les 188 crédits conservés restent identiques octet pour octet. Sources et décisions de relecture incohérentes, doublons, conflits de crédits et débordements sont refusés. Les 164 champs d’objets respectent les budgets d’une ligne pour le nom et quatre lignes pour la description. Le catalogue Alpha 120 passe aussi avec les outils mis à jour. Patch réappliqué identique. Aucun essai en émulateur.
+
+## Conteneur Xdelta compatible — Alpha 121
+
+Le patch courant a un en-tête `d6c3c40000` : VCDIFF version 0, aucun compresseur secondaire ni en-tête applicatif. Encodage et décodage avec xdelta3 3.0.11 ; sortie comparée octet pour octet à la ROM Alpha 121. CRC32 cible 72037C81 et SHA-256 1508a54d2daac3843edb8f71d80ea53d7389bfa53d38f94fb39df81b4a98ca6f inchangés. Le générateur refuse désormais un patch dont cet en-tête n’est pas respecté. Aucun essai direct dans l’interface Xdelta de l’utilisateur.

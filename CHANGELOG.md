@@ -483,3 +483,7 @@ Inventaire des images JP et EN v1.07, carte NitroFS, lecture des DTX et échanti
 ## Alpha 121
 
 192 crédits relus : 188 conservés, quatre mentions traduites. Huit fonctions précisées. 164 champs d’objets relus et budgets de nom sur une ligne. 198 entrées modifiées au total, avec journal des corrections. Contrôles automatiques et patch réappliqué vérifiés ; aucun essai en émulateur.
+
+## Correctif Xdelta — Alpha 121
+
+Patch régénéré au format VCDIFF sans compression secondaire (`-S none`) et sans en-tête applicatif (`-A`) pour corriger « unknown secondary compressor ID ». Aucune modification de la ROM cible. Le générateur utilise désormais ces options et vérifie l’en-tête du patch avant publication.
