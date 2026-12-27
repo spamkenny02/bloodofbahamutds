@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 76
+
+30 textes pour vêtements et tenues légères, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 75
 
 24 textes pour lances précieuses et sacrées, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
