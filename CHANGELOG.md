@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 45
+
+50 textes pour grandes épées ii, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 44
 
 52 textes pour grandes épées i, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
