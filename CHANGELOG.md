@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 18
+
+13 textes pour connexion et groupe, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 17
 
 15 textes pour sauvegarde et chargement, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.

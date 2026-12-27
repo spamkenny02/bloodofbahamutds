@@ -52,3 +52,8 @@ Compétence 1 ; Compétence 2 ; Compétence 3 ; Apprendre / Améliorer ; Choisis
 Alpha 17 — Sauvegarde et chargement
 
 Sauvegarde en cours… ; Sauvegarde terminée. ; Chargement en cours… ; Chargement terminé. ; Lecture impossible. / Éteins la console et / réinsère la carte de jeu. ; Initialisation des données. ; Sauvegarder ; Revenir à l’écran titre ? / Confirmer ? ; Sauvegarde ces données. ; Charge ces données. ; Sauvegarder les données ? / Confirmer ? ; Charger cette partie ? ; Écriture impossible. / Éteins la console et / réinsère la carte de jeu. ; Données corrompues. / Elles ont été effacées. ; Charger. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 18 — Connexion et groupe
+
+Choisis l’hôte à rejoindre. ; En attente de l’hôte… ; Commencer ; Établir la connexion ? / Confirmer ? ; Erreur de communication. ; Communication sans fil DS / impossible. ; En attente des joueurs… ; Erreur de communication. / Tu as dissous le groupe. ; Erreur de communication. / Le groupe a été dissous. ; Erreur de communication. / Tu as quitté le groupe. ; Erreur de communication. / Un membre est parti. ; L’hôte a abandonné. ; Un membre est parti.. Choix provisoires à valider en contexte visuel.
