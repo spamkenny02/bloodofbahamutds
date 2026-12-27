@@ -20,3 +20,6 @@ Alpha 11 ajoute 15 champs de saisie et confirmations. Les essais en émulateur s
 
 
 Alpha 12 porte le manifeste à 94 entrées avec la boutique et la synthèse. Les essais en émulateur restent confiés au mainteneur. Continuer les lots et intégrer ses retours pour les fenêtres et les sauvegardes.
+
+
+Alpha 20 atteint 231 entrées cumulées. Les huit lots Alpha 13 à 20 ont des patches et tags distincts. La prochaine étape est l’intégration des retours de jeu, puis la traduction des missions et du récit au-delà du bloc initial. Aucun statut de première version entièrement jouable n’est acquis sans parcours réel.
