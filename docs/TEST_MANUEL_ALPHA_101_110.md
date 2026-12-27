@@ -11,3 +11,4 @@ Fiche à renseigner par le mainteneur. Les tests automatiques ne valident pas la
 | Alpha 105 | Matériaux de Gigant ultime : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
 | Alpha 106 | Matériaux de Fenrir ultime : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
 | Alpha 107 | Matériaux d’Ifrit ultime : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
+| Alpha 108 | Matériaux de Gilgamesh ultime : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
