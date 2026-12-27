@@ -1,21 +1,21 @@
-# Blood of Bahamut FR · Alpha 69
+# Blood of Bahamut FR · Alpha 70
 
-Projet de localisation française pour Nintendo DS. Alpha 69 ajoute 32 textes pour armes à feu et canons. Le manifeste cumulatif compte 1724 champs DTX, 39 champs événementiels et 76 champs de crédits, soit 1839 entrées. Contrôles automatiques vérifiés, essais en émulateur à effectuer par le mainteneur.
+Projet de localisation française pour Nintendo DS. Le lot Alpha 66–70 ajoute 160 champs : les noms et descriptions de 80 armes (haches, marteaux et armes à feu). Le manifeste cumulatif compte 1756 champs DTX, 39 champs événementiels et 76 champs de crédits, soit 1871 entrées. Contrôles automatiques vérifiés, essais en émulateur à effectuer par le mainteneur.
 
 ## Appliquer le patch
 
 Décompresser l’image japonaise de 64 Mio, **CYJJ, révision 00**, CRC32 **1306A2ED**, puis utiliser xdelta3. Les commandes ci-dessous partent de la racine du dossier.
 
 ```powershell
-xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-69.xdelta build/fr-alpha-69.nds
-Get-FileHash -Algorithm SHA256 build/fr-alpha-69.nds
+xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-70.xdelta build/fr-alpha-70.nds
+Get-FileHash -Algorithm SHA256 build/fr-alpha-70.nds
 ```
 
 - SHA-256 JP attendu `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`
-- CRC32 FR attendu `90B862AA`
-- SHA-256 FR attendu `a14f1a2019cd77b6dbbfee32338948d0f5a8dc536ee009d1b5a0e8fddfc7a6ed`
+- CRC32 FR attendu `57A44880`
+- SHA-256 FR attendu `6be1edc368b5ee680dc2367ccad0775a1062f6cdfc674b4881c157ca209871aa`
 
-Ouvrir la ROM de test et lancer **NEW GAME**, puis confirmer les noms par défaut. Les invites et la première réplique en français sont observées dans melonDS pour Alpha 05. Les nouveaux écrans restent à parcourir. Voir la [fiche de tests manuels Alpha 69–70](docs/TEST_MANUEL_ALPHA_69_70.md).
+Ouvrir la ROM de test et lancer **NEW GAME**, puis confirmer les noms par défaut. Les invites et la première réplique en français sont observées dans melonDS pour Alpha 05. Les nouveaux écrans restent à parcourir. Voir la [fiche de tests manuels Alpha 66–70](docs/TEST_MANUEL_ALPHA_66_70.md).
 
 ## Extraire et reconstruire
 
@@ -23,14 +23,14 @@ Python 3.11 ou ultérieur. Les outils Python utilisent la bibliothèque standard
 
 ```powershell
 python tools/bahamut.py survey jp.nds en.nds extracted/local
-python tools/build_localization.py jp.nds translations/alpha-69.json build/fr-reconstruit.nds
-python tests/check_release.py 69 jp.nds build/fr-reconstruit.nds
+python tools/build_localization.py jp.nds translations/alpha-70.json build/fr-reconstruit.nds
+python tests/check_release.py 70 jp.nds build/fr-reconstruit.nds
 python tools/build_patch.py jp.nds build/fr-reconstruit.nds patches/fr-reconstruit.xdelta
 ```
 
 `build_patch.py` accepte `--xdelta` pour indiquer le chemin de l’exécutable xdelta3. L’option `extract` de `bahamut.py` extrait individuellement les fichiers NitroFS. Les catalogues complets sont générés avec les images locales.
 
-[Manifeste Alpha 69](translations/alpha-69.json) · [Rapport Alpha 69](docs/ALPHA_69.md) · [Rapports précédents](docs/ALPHA_08.md) · [Feuille de route](ROADMAP.md)
+[Manifeste Alpha 70](translations/alpha-70.json) · [Rapport Alpha 70](docs/ALPHA_70.md) · [Rapports précédents](docs/ALPHA_08.md) · [Feuille de route](ROADMAP.md)
 
 [Traduction en un lot et audit de couverture](docs/TRADUCTION_EN_LOT.md)
 
@@ -41,3 +41,5 @@ Alpha 41–50 ajoute 418 traductions : 162 titres de missions, 102 champs de gra
 Alpha 51–60 ajoute 249 traductions : 21 résumés de l’histoire principale, 156 champs d’armes, 40 champs de titres honorifiques et 32 textes d’aide. Le corpus reste partiel.
 
 Alpha 61–65 ajoute 102 traductions et porte le total à 1 711. Restent 3 449 entrées à traduire et 192 crédits à revoir. Les 835 champs vides, 725 contrôles seuls et 730 cellules du clavier japonais conservées ne sont pas comptés comme traduits. Les nouvelles pages d’aide utilisent au maximum six lignes, selon les sources ; leur rendu reste à vérifier en jeu.
+
+Alpha 66–70 porte le total à 1 871 traductions. Restent 3 289 entrées à traduire et 192 crédits à revoir. Les champs vides, contrôles seuls et cellules du clavier japonais conservées ne sont pas comptés comme traduits.
