@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 105
+
+18 textes pour matériaux de gigant ultime, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 104
 
 16 textes pour matériaux de shin-bahamut ii, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.

@@ -8,3 +8,4 @@ Fiche à renseigner par le mainteneur. Les tests automatiques ne valident pas la
 | Alpha 102 | Matériaux de Durga II : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
 | Alpha 103 | Matériaux de Shin-Bahamut I : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
 | Alpha 104 | Matériaux de Shin-Bahamut II : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
+| Alpha 105 | Matériaux de Gigant ultime : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
