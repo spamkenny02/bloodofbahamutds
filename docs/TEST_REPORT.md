@@ -244,3 +244,8 @@ Le test compare les 94 champs attendus et les champs non modifiés. Les 78 entr�
 ## Alpha 49
 
 1350 textes attendus, tous les champs non modifiés et la conservation exacte des 1340 entrées précédentes sont vérifiés. Reconstruction déterministe, références de scripts, limites et patch réappliqué passent. Aucun essai en émulateur. Voir ALPHA_49.md.
+
+
+## Alpha 50
+
+1360 textes attendus, tous les champs non modifiés et la conservation exacte des 1350 entrées précédentes sont vérifiés. Reconstruction déterministe, références de scripts, limites et patch réappliqué passent. Aucun essai en émulateur. Voir ALPHA_50.md.

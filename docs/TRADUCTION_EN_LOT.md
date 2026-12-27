@@ -52,3 +52,7 @@ Le second test contrôle le catalogue complet, le cycle catalogue → manifeste 
 Utiliser translations/alpha-40.json à l’export pour préremplir les 942 traductions. Le statut distingue maintenant les contrôles seuls, les cellules de saisie japonaises et les crédits à revoir. Aucun de ces champs conservés n’est compté comme français traduit. Le catalogue Alpha 40 contient 4 218 entrées à traduire et 192 crédits non traduits à revoir. Les 835 champs vides, 725 contrôles seuls et 730 cellules japonaises restent intacts.
 
 Le test du catalogue Alpha 40 est : python tests/check_workspace.py jp.nds en.nds build/fr-alpha-40.nds 40.
+
+## Mise à jour Alpha 50
+
+Exporter avec translations/alpha-50.json pour préremplir 1 360 entrées. Restent 3 800 entrées à traduire et 192 crédits à revoir, en plus des contrôles et caractères conservés. Test du catalogue : python tests/check_workspace.py jp.nds en.nds build/fr-alpha-50.nds 50.

@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 50
+
+10 textes pour résumés de missions ii et suivi, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 49
 
 10 textes pour résumés de missions i, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
