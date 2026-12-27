@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 19
+
+17 textes pour bilans et alertes de mission, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 18
 
 13 textes pour connexion et groupe, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
