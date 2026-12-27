@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 20
+
+22 textes pour personnages et consultation, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 19
 
 17 textes pour bilans et alertes de mission, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.

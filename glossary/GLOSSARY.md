@@ -62,3 +62,8 @@ Choisis l’hôte à rejoindre. ; En attente de l’hôte… ; Commencer ; Étab
 Alpha 19 — Bilans et alertes de mission
 
 Bonus d’exp. ; Dégâts ; Exp. de base ; Temps réalisé ; Bonus d’alliés ; Il reste 10 minutes ! ; Il reste 5 minutes ! ; Il reste <FF17>3 minutes !<FF1F> ; Il reste <FF17>1 minute !<FF1F> ; Poursuis l’histoire. ; Choisis le géant à affronter. ; Rejoue une mission / de l’histoire. ; Aucune mission disponible ! ; <FF16>Missions terminées<FF1F> ; <FF16>Rang S :<FF1F> ; <FF16>Objets créés :<FF1F> ; <FF16>Titres obtenus :<FF1F>. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 20 — Personnages et consultation
+
+Puissance ; Puissance ; Recette ; Informations ; Infos de combat ; Histoire ; Attaque spéciale ; Techniques ; Points faibles ; <FF17>Niveau insuffisant !<FF1F> ; <FF17>Équipement impossible !<FF1F> ; Tablettes scellées ; Résous les énigmes / des tablettes. ; Choisis ton personnage. ; Renommer ; Choisis une tablette / à desceller. ; Touche les symboles / dans le bon ordre. ; Réessayer ; Cette tablette est descellée. ; Choisis un objet à consulter. ; Choisis un titre à consulter. ; Choisis un guide à consulter.. Choix provisoires à valider en contexte visuel.

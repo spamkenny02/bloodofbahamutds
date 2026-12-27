@@ -18,3 +18,6 @@ Alpha 11 conserve le clavier japonais et traduit ses onglets. Aucun clavier fran
 
 
 Alpha 12 traduit 16 textes de boutique et synthèse. Les textes d’aide multipage FF20, le message concaténé d’obtention et l’annulation de synthèse utilisant un objet équipé restent à traiter. Les nouvelles fenêtres attendent une validation visuelle.
+
+
+Alpha 13 à 20 ajoute 137 champs DTX. Les écrans de menu, équipement, compétences, sauvegardes, connexion, bilans et consultation restent à vérifier par le mainteneur. Les abréviations et titres peuvent nécessiter une adaptation après retour visuel. Les erreurs de sauvegarde sont seulement traduites, leur gestion n’est pas modifiée. Alpha 20 n’est pas une validation de jouabilité complète.
