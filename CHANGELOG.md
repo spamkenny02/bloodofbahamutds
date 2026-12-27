@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 78
+
+28 textes pour armures lourdes et robes, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 77
 
 28 textes pour tenues sacrées et armures, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
