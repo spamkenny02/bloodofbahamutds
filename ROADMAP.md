@@ -14,3 +14,6 @@ Chaque jalon donne lieu à un rapport, une vérification automatique et un tag. 
 
 
 Alpha 10 complète le premier tutoriel et contrôle la hauteur. Priorité suivante : observer les 18 champs événementiels et un cycle sauvegarde/chargement avant de multiplier les nouveaux lots.
+
+
+Alpha 11 ajoute 15 champs de saisie et confirmations. Les essais en émulateur sont pris en charge par le mainteneur. Poursuivre la traduction cumulative avec les contrôles automatiques et intégrer les retours visuels lorsqu’ils sont disponibles.
