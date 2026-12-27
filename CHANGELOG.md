@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 47
+
+34 textes pour titres honorifiques ii, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 46
 
 36 textes pour titres honorifiques i, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
