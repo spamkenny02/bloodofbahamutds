@@ -27,3 +27,8 @@ Alpha 11 : かな = Hiragana ; カナ = Katakana ; 漢字 = Kanji ; 英数 = Alp
 
 
 Alpha 12 : 合成 = synthèse (libellé) ou créer (action) ; ロッタリー = loterie ; 売却 = vendre ; マテリアル = matériaux ; 装備 = équiper ; 履歴 = historique. Les messages concaténés attendent une analyse de leur assemblage.
+
+
+Alpha 13 — Menu de base
+
+Rejoindre ; Rejoins la mission / d’un autre joueur. ; Boutique ; Crée ou vends des objets. ; Équipement ; Équipe tes objets. ; Compétences ; Apprends, améliore et / assigne tes compétences. ; Sauvegarder ; Enregistre ta progression. ; Divers ; Ouvre le menu Divers. ; Inventaire ; Consulte tes objets. ; Titres ; Consulte tes titres obtenus. ; Personnage ; Change de personnage. ; Conseils ; Apprends les bases du jeu.. Choix provisoires à valider en contexte visuel.
