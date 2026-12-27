@@ -432,3 +432,8 @@ Alpha 92 — Matériaux de Gilgamesh I
 Alpha 93 — Matériaux de Gilgamesh II
 
 Nef de Gilgamesh ; Un fragment de mur du lieu / d’exil, d’où semblent venir des / lamentations. ; Poitrine de Gilgamesh ; Une poudre qui volerait l’âme / de ceux qui l’inhalent. ; Dos de Gilgamesh ; Un minerai qu’on ne peut / extraire que lorsque le visage / du dos dort. ; Corne de Gilgamesh ; Une corne de casque aux / ornements délicats. ; Canon de Gilgamesh ; Le canon du gardien, qui / poursuivrait sa cible partout. ; Peau de Gilgamesh ; La peau intacte du gardien. / Elle est élastique. ; Carapace de Gilgamesh ; Un blindage en plusieurs / pièces qui couvre la main du / gardien. ; Armure de Gilgamesh ; L’armure du gardien, imitée / par de nombreux armuriers. ; Cendres de Gilgamesh ; De la rouille brûlée tombée / des sabres de Gilgamesh.. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 94 — Matériaux de Shiva I
+
+Âme de Shiva ; Le cristal du cœur de glace / de Shiva, la reine impassible. ; Front de Shiva ; Un éclat de pierre magique / qui a ravi l’âme de nombreux / aventuriers. ; Poitrine de Shiva ; La pierre réputée la plus / froide parmi tous les joyaux. ; Bras de Shiva ; Un fragment prélevé sur son / bras. Il est très tendre. ; Ventre de Shiva ; Du sable lisse prélevé sur le / ventre de Shiva. ; Taille de Shiva ; Un bloc de roche dont la / taille aurait été amincie à / force d’être taillée. ; Cuisses de Shiva ; Du sable des terres de ses / cuisses, preuve d’un véritable / aventurier. ; Genou de Shiva ; Du sable blanc comme neige, / utilisé lors des fêtes.. Choix provisoires à valider en contexte visuel.
