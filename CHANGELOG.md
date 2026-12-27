@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 74
+
+26 textes pour lances lourdes et trophées, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 73
 
 26 textes pour lances élémentaires, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
