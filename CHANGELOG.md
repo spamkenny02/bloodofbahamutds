@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 16
+
+12 textes pour gestion des compétences, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 15
 
 18 textes pour équipement et catégories, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
