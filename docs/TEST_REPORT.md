@@ -381,3 +381,8 @@ Le test check_workspace.py pour Alpha 70 vérifie également les 7 642 sources, 
 ## Alpha 76
 
 2025 textes attendus, tous les champs non modifiés et la conservation exacte des 1995 entrées précédentes sont vérifiés. Reconstruction déterministe, références de scripts, limites et patch réappliqué passent. Aucun essai en émulateur. Voir ALPHA_76.md.
+
+
+## Alpha 77
+
+2053 textes attendus, tous les champs non modifiés et la conservation exacte des 2025 entrées précédentes sont vérifiés. Reconstruction déterministe, références de scripts, limites et patch réappliqué passent. Aucun essai en émulateur. Voir ALPHA_77.md.
