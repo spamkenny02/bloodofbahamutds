@@ -82,3 +82,8 @@ Jeune invocateur luttant / pour rebâtir sa patrie. / Épéiste équilibré / en
 Alpha 23 — Types de combat
 
 Trésor ; Corps à corps ; À distance ; Défense ; Division ; Vol ; Entrave ; Élément ; Incident ; Soins ; Boss terrestre ; Boss volant. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 24 — Géants principaux
+
+Gigant le manchot ; Fenrir le loup d’argent ; Ifrit l’ardent ; Gilgamesh aux lames funestes ; Gladion aux bras puissants ; Shiva, reine des neiges ; Vanargand, loup nocturne ; Belzébuth, démon des brumes ; Durga, bête de guerre impie ; Bahamut, dieu des géants. Choix provisoires à valider en contexte visuel.
