@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 35
+
+86 textes pour potions et effets, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 34
 
 80 textes pour techniques élémentaires et soutien, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
