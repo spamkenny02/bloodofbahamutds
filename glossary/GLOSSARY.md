@@ -382,3 +382,8 @@ Alpha 82 — Élixirs de vitesse et de feu
 Alpha 83 — Élixirs de glace et de foudre
 
 Élixir de glace niv. 1 ; Un élixir de poudre de géant / infusée qui renforce la / résistance à la glace. ; Élixir de glace niv. 2 ; Un élixir de poudre de géant / infusée qui renforce la / résistance à la glace. ; Élixir de glace MAX ; Un élixir de poudre de géant / infusée qui renforce la / résistance à la glace. ; Élixir de foudre niv. 1 ; Un élixir de poudre de géant / infusée qui renforce la / résistance à la foudre. ; Élixir de foudre niv. 2 ; Un élixir de poudre de géant / infusée qui renforce la / résistance à la foudre. ; Élixir de foudre MAX ; Un élixir de poudre de géant / infusée qui renforce la / résistance à la foudre.. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 84 — Élixirs de ténèbres et du saint
+
+Élixir de ténèbres niv. 1 ; Un élixir de poudre de géant / infusée qui renforce la / résistance aux ténèbres. ; Élixir de ténèbres niv. 2 ; Un élixir de poudre de géant / infusée qui renforce la / résistance aux ténèbres. ; Élixir de ténèbres MAX ; Un élixir de poudre de géant / infusée qui renforce la / résistance aux ténèbres. ; Élixir de saint niv. 1 ; Un élixir de poudre de géant / infusée qui renforce toutes / les résistances. ; Élixir de saint MAX ; Un élixir de poudre de géant / infusée qui renforce toutes / les résistances.. Choix provisoires à valider en contexte visuel.

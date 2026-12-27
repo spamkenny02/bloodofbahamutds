@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 84
+
+10 textes pour élixirs de ténèbres et du saint, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 83
 
 12 textes pour élixirs de glace et de foudre, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.

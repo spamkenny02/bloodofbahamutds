@@ -418,3 +418,8 @@ Le test check_workspace.py Alpha 80 passe : 7 642 sources, catalogue vers manife
 ## Alpha 83
 
 2211 textes attendus, tous les champs non modifiés et la conservation exacte des 2199 entrées précédentes sont vérifiés. Reconstruction déterministe, références de scripts, limites et patch réappliqué passent. Aucun essai en émulateur. Voir ALPHA_83.md.
+
+
+## Alpha 84
+
+2221 textes attendus, tous les champs non modifiés et la conservation exacte des 2211 entrées précédentes sont vérifiés. Reconstruction déterministe, références de scripts, limites et patch réappliqué passent. Aucun essai en émulateur. Voir ALPHA_84.md.
