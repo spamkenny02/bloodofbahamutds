@@ -21,3 +21,6 @@ Confirmer les termes en contexte avant leur application systématique.
 | ミッションを選択 / 開始 / ポーズ / 解除 / ギブアップ | Select mission / Start / Pause / Back / Give up | Choix de mission / Lancer / Pause / Reprendre / Abandon | Parcours de mission. |
 | ひとりで挑む / 仲間を募集する | Solo / Multiplayer | Jouer en solo / Chercher des alliés | Sélection du mode. |
 | 戦闘内容 / 戦利品 / 獲得経験値 | Battle report / Spoils / Gained EXP | Bilan du combat / Butin obtenu / Expérience gagnée | Écran de résultat. |
+
+
+Alpha 11 : かな = Hiragana ; カナ = Katakana ; 漢字 = Kanji ; 英数 = Alphanum. ; ホスト = hôte ; クライアント = invité ; パーティ = groupe. Les catégories du clavier restent celles du jeu japonais.

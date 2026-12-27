@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 11
+
+Quinze textes de saisie, catégories du clavier japonais, modes solo/multijoueur, avertissement de sauvegarde existante et sortie de groupe. Les 63 entrées Alpha 10 sont conservées sans modification. Plafonds de 195 px et quatre lignes pour les ajouts. Tests manuels confiés au mainteneur.
+
 ## Alpha 10
 
 Six champs ajoutés pour le combat et la transition narrative. Correction des dialogues trop hauts, contrôle limite_lignes et test de rejet. Correction des comptages. Rendu visuel en attente.

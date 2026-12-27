@@ -49,3 +49,8 @@ Le contrôle Alpha 09 vérifie les six empreintes source du tutoriel et les quat
 ## Alpha 10
 
 Les 63 champs attendus et les champs non modifiés sont vérifiés. Les dialogues de cinq lignes et limites invalides sont rejetés. Toutes les versions précédentes restent reproductibles. Le patch décodé reproduit le build. La capture melonDS ne confirme pas le rendu des nouveaux champs. Voir ALPHA_10.md.
+
+
+## Alpha 11
+
+Les 78 textes attendus et tous les champs non modifiés sont vérifiés. Les 63 entrées Alpha 10 restent identiques dans le manifeste. Les 15 sources, les limites, les références et les sections exécutables passent les contrôles. Le patch décodé reproduit le build. Aucun essai melonDS effectué, conformément à la demande du mainteneur. Voir ALPHA_11.md et TEST_MANUEL_ALPHA_11.md.

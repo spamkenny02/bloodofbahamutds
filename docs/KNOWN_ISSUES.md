@@ -12,3 +12,6 @@
 
 
 Alpha 10 reformule les textes trop hauts Alpha 08–09 et impose quatre lignes aux 18 champs événementiels. Le rendu reste en attente. La sémantique de FF12 reste non confirmée.
+
+
+Alpha 11 conserve le clavier japonais et traduit ses onglets. Aucun clavier français n’est intégré. Les nouveaux écrans restent à tester par le mainteneur, notamment les dimensions des onglets et la gestion des sauvegardes.
