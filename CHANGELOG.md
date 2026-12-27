@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 100
+
+34 textes pour matériaux de belzébuth, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 99
 
 32 textes pour matériaux de vanargand, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.

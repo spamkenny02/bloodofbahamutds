@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "entrees": 7642,
+  "statuts": {
+    "traduit": 2549,
+    "à traduire": 2611,
+    "vide_ou_espace": 835,
+    "controle_seul_conserve": 725,
+    "clavier_japonais_conserve": 730,
+    "credit_non_traduit_a_revoir": 192
+  },
+  "traduits_par_famille": {
+    "dtx": 2434,
+    "evenement": 39,
+    "credit": 76
+  },
+  "couverture_complete": false
+}
