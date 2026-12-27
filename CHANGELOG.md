@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 37
+
+121 textes pour objectifs des missions annexes, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 36
 
 35 textes pour objectifs de l’histoire, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
