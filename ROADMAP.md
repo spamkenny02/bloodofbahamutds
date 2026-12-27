@@ -41,3 +41,6 @@ Alpha 65 atteint 1 711 entrées cumulées. Les cinq lots Alpha 61 à 65 ont des 
 
 
 Alpha 70 atteint 1 871 entrées cumulées. Les cinq lots Alpha 66 à 70 ont des patches et tags distincts. La prochaine étape est l’intégration des retours de jeu, puis la traduction des missions et du récit au-delà du bloc initial. Aucun statut de première version entièrement jouable n’est acquis sans parcours réel.
+
+
+Alpha 80 atteint 2 159 entrées cumulées. Les dix lots Alpha 71 à 80 ont des patches et tags distincts. La prochaine étape est l’intégration des retours de jeu, puis la traduction des missions et du récit au-delà du bloc initial. Aucun statut de première version entièrement jouable n’est acquis sans parcours réel.
