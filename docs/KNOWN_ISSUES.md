@@ -15,3 +15,6 @@ Alpha 10 reformule les textes trop hauts Alpha 08–09 et impose quatre lignes a
 
 
 Alpha 11 conserve le clavier japonais et traduit ses onglets. Aucun clavier français n’est intégré. Les nouveaux écrans restent à tester par le mainteneur, notamment les dimensions des onglets et la gestion des sauvegardes.
+
+
+Alpha 12 traduit 16 textes de boutique et synthèse. Les textes d’aide multipage FF20, le message concaténé d’obtention et l’annulation de synthèse utilisant un objet équipé restent à traiter. Les nouvelles fenêtres attendent une validation visuelle.

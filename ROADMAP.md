@@ -17,3 +17,6 @@ Alpha 10 complète le premier tutoriel et contrôle la hauteur. Priorité suivan
 
 
 Alpha 11 ajoute 15 champs de saisie et confirmations. Les essais en émulateur sont pris en charge par le mainteneur. Poursuivre la traduction cumulative avec les contrôles automatiques et intégrer les retours visuels lorsqu’ils sont disponibles.
+
+
+Alpha 12 porte le manifeste à 94 entrées avec la boutique et la synthèse. Les essais en émulateur restent confiés au mainteneur. Continuer les lots et intégrer ses retours pour les fenêtres et les sauvegardes.

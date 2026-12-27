@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 12
+
+Seize textes pour la boutique, la synthèse, la loterie et la vente. Le manifeste cumulatif conserve les 78 entrées Alpha 11 sans modification. Plafonds prudents de 195 px et quatre lignes sur les ajouts. Reconstruction et patch contrôlés automatiquement.
+
 ## Alpha 11
 
 Quinze textes de saisie, catégories du clavier japonais, modes solo/multijoueur, avertissement de sauvegarde existante et sortie de groupe. Les 63 entrées Alpha 10 sont conservées sans modification. Plafonds de 195 px et quatre lignes pour les ajouts. Tests manuels confiés au mainteneur.

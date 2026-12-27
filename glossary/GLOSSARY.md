@@ -24,3 +24,6 @@ Confirmer les termes en contexte avant leur application systématique.
 
 
 Alpha 11 : かな = Hiragana ; カナ = Katakana ; 漢字 = Kanji ; 英数 = Alphanum. ; ホスト = hôte ; クライアント = invité ; パーティ = groupe. Les catégories du clavier restent celles du jeu japonais.
+
+
+Alpha 12 : 合成 = synthèse (libellé) ou créer (action) ; ロッタリー = loterie ; 売却 = vendre ; マテリアル = matériaux ; 装備 = équiper ; 履歴 = historique. Les messages concaténés attendent une analyse de leur assemblage.
