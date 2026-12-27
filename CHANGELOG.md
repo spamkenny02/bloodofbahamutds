@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 22
+
+6 textes pour profils des personnages, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 21
 
 12 textes pour noms et identité, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
