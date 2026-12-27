@@ -4,6 +4,8 @@ Version expérimentale française : **192 crédits relus**, dont 188 entrées co
 
 ## Appliquer le patch
 
+[Télécharger le dernier patch — Alpha 121](patches/bahamut-fr-alpha-121.xdelta). Le dossier `patches/` conserve uniquement cette version ; les anciennes restent accessibles dans les tags historiques.
+
 Utiliser la ROM japonaise CYJJ révision 00 de 64 Mio, CRC32 `1306A2ED`, SHA-256 `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`.
 
 ```powershell
