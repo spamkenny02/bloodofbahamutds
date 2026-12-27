@@ -472,3 +472,8 @@ Alpha 100 — Matériaux de Belzébuth
 Alpha 101 — Matériaux de Durga I
 
 Âme de Durga ; La dernière larme versée par / la reine de cuivre rouge. ; Œil de Durga ; L’œil de Durga, qui dégage / une chaleur brûlante lorsqu’un / homme le tient. ; Yeux composés de Durga ; Les yeux composés du visage / dorsal, empreints d’une / profonde tristesse. ; Main de Durga ; Un minerai gratté sur la main / de Durga. ; Nodachi de Durga ; Le sabre de Durga, abattu / avec colère. ; Grand sabre de Durga ; Le sabre de Durga, abattu / avec gourmandise. ; Sabre de feu de Durga ; Le sabre de Durga, abattu / avec luxure. ; Sabre de givre de Durga ; Le sabre de Durga, abattu / avec déchéance. ; Sabre de foudre de Durga ; Le sabre de Durga, abattu / avec jalousie. ; Sabre noir de Durga ; Le sabre de Durga, abattu / avec orgueil.. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 102 — Matériaux de Durga II
+
+Nef de Durga ; Une plaque de cuivre aux / somptueux ornements. ; Poitrine de Durga ; Une poudre grattée sur sa / poitrine, utilisée pour / fabriquer des explosifs. ; Dos de Durga ; Une roche prélevée sur son / dos, contenant un joyau en / son centre. ; Corne de Durga ; Une corne tordue marquée / d’innombrables blessures. ; Canon de Durga ; Un canon dont les rayons / percent jusqu’aux confins de / la mer de nuages. ; Peau de Durga ; La peau de Durga, lisse au / toucher. ; Carapace de Durga ; Une carapace légère / couvrant les bras, idéale pour / les armures féminines. ; Armure de Durga ; Une armure aux mille / blessures gravées par la / folie. ; Cendres de Durga ; Des restes embrasés par la / malédiction de Durga.. Choix provisoires à valider en contexte visuel.
