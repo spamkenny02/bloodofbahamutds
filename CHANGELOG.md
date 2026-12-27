@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 14
+
+20 textes pour statistiques et informations, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 13
 
 20 textes pour menu de base, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
