@@ -87,3 +87,8 @@ Trésor ; Corps à corps ; À distance ; Défense ; Division ; Vol ; Entrave ; �
 Alpha 24 — Géants principaux
 
 Gigant le manchot ; Fenrir le loup d’argent ; Ifrit l’ardent ; Gilgamesh aux lames funestes ; Gladion aux bras puissants ; Shiva, reine des neiges ; Vanargand, loup nocturne ; Belzébuth, démon des brumes ; Durga, bête de guerre impie ; Bahamut, dieu des géants. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 25 — Géants ultimes
+
+Gigant ultime ; Fenrir ultime ; Ifrit ultime ; Gilgamesh ultime ; Shiva ultime ; Bahamut ultime ; Gladion ultime ; Vanargand ultime ; Belzébuth ultime ; Durga ultime ; Chaos-Bahamut. Choix provisoires à valider en contexte visuel.
