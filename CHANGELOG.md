@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 53
+
+50 textes pour katanas i, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 52
 
 10 textes pour résumés de l’histoire ii, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
