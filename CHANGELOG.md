@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 17
+
+15 textes pour sauvegarde et chargement, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 16
 
 12 textes pour gestion des compétences, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
