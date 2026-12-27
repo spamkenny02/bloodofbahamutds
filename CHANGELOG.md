@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 36
+
+35 textes pour objectifs de l’histoire, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 35
 
 86 textes pour potions et effets, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
