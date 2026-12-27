@@ -1,26 +1,24 @@
-# Blood of Bahamut FR · Alpha 133
+# Blood of Bahamut FR · Alpha 134
 
 Version expérimentale française : **192 crédits relus**, dont 188 entrées conservées et quatre mentions traduites ; **164 champs d’objets relus** et corrections ciblées des brouillons. Le catalogue contient 5 164 entrées FR. Les autres brouillons, les images et le rendu en jeu restent à vérifier.
 
 ## Appliquer le patch
 
-[Télécharger le dernier patch — Alpha 133](patches/bahamut-fr-alpha-133.xdelta), **sans compression secondaire LZMA**. Le dossier `patches/` conserve uniquement cette version ; les anciennes restent accessibles dans les tags historiques.
+[Télécharger le dernier patch — Alpha 134](patches/bahamut-fr-alpha-134.xdelta), **sans compression secondaire LZMA**. Le dossier `patches/` conserve uniquement cette version ; les anciennes restent accessibles dans les tags historiques.
 
 Utiliser la ROM japonaise CYJJ révision 00 de 64 Mio, CRC32 `1306A2ED`, SHA-256 `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`.
 
 ```powershell
-xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-133.xdelta fr-alpha-133.nds
-Get-FileHash -Algorithm SHA256 fr-alpha-133.nds
+xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-134.xdelta fr-alpha-134.nds
+Get-FileHash -Algorithm SHA256 fr-alpha-134.nds
 ```
 
-Résultat attendu : CRC32 `D3A5EFB3`, SHA-256 `2a0e29106797ed3a8881b3567709d50e849f26bcefafb393e1e02a3860f7636d`.
+Résultat attendu : CRC32 `C78B3BF0`, SHA-256 `00661d205a93a49bad2dbca3c04fc54ec18ba0e8243d2b15dfaecba8520604c8`.
 
-## Nouveautés Alpha 133
+## Nouveautés Alpha 134
 
-Corrections observées sur l’écran **Détails / MATERIALS** dans MelonDS (voir [docs/ALPHA_133.md](docs/ALPHA_133.md)) :
-- `data/text/txt_menu.dtx/1823cfd6/0` : `Conditions d’obtention` (`140 px`) → `Gain` (`27 px`), ne chevauche plus l’icône rouge ni `Mission accomplie !`.
-- `data/text/txt_item.dtx/17f7933a/0` : `Main droite de Gigant` (`142 px`) → `Main D. Gigant` (`97 px`), tient dans le cadre supérieur et la liste `MATERIALS`.
-- Audit complet de `txt_item.dtx` enregistré dans [reports/item-width-audit-alpha-133.json](reports/item-width-audit-alpha-133.json) (`335` noms d’objets > `120 px` à raccourcir par lots).
+- Contournement propre du bug de superposition `<FF20>` sur la réplique d’introduction `data/event/event_txt.dpk/11f0e92a/28/1` : regroupement sur **une seule page de 3 lignes courtes** (`[131, 127, 132] px`), supprimant définitivement le recouvrement et le décalage dans le cartouche supérieur.
+- Exception explicite (`autoriser_suppression_ff20: true`) dans `tools/build_localization.py` : la validation stricte des codes de contrôle reste active sur toutes les autres entrées. Voir [docs/ALPHA_134.md](docs/ALPHA_134.md).
 
 ## Correctif graphique conservé (Alpha 129)
 

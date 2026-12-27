@@ -1,0 +1,13 @@
+[
+  {
+    "id": "data/event/event_txt.dpk/11f0e92a/28/1",
+    "raison": "suppression_ff20_superposition_page2_vers_page_unique_3_lignes",
+    "ancien": "Pays bâti par nos aïeux\nGéants défiés.<FF20>Je vous aiderai.\nMa force égale la vôtre.",
+    "nouveau": "Nos aïeux ont défié\nles géants. Je vous\naiderai de ma force.",
+    "largeurs_px": [
+      131,
+      127,
+      132
+    ]
+  }
+]

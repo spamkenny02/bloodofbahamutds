@@ -126,6 +126,9 @@ def build(rom, document, output):
             raise ValueError(f"{identifier}: {exc}") from exc
         original_controls = [code for code in find(original) if code != BREAK]
         new_controls = [code for code in find(raw) if code != BREAK]
+        if row.get("autoriser_suppression_ff20") is True:
+            original_controls = [code for code in original_controls if code != b"\xff\x20"]
+            new_controls = [code for code in new_controls if code != b"\xff\x20"]
         if original_controls != new_controls:
             raise ValueError(f"Séquence des codes de contrôle modifiée: {identifier}")
         if raw == original:

@@ -511,3 +511,7 @@ Audit et raccourcissement des 36 entrées de `data/text/txt_log.dtx` qui dépass
 ## Alpha 133
 
 Corrections sur l’écran **Détails / MATERIALS** : `Conditions d’obtention` (`140 px`) raccourci en `Gain` (`27 px`) et `Main droite de Gigant` (`142 px`) raccourci en `Main D. Gigant` (`97 px`). Audit des largeurs de `txt_item.dtx` (`335` noms > `120 px`) enregistré dans `reports/item-width-audit-alpha-133.json`. La bande sombre en bas de l’écran du haut n’affiche nativement que la première ligne des descriptions multi-lignes. Patch `xdelta3` VCDIFF sans compression secondaire (`203 115` octets) vérifié octet par octet.
+
+## Alpha 134
+
+Contournement du bug de superposition `<FF20>` sur `data/event/event_txt.dpk/11f0e92a/28/1` : réplique regroupée sur une seule page de 3 lignes courtes (`[131, 127, 132] px`), via une exception explicite (`autoriser_suppression_ff20: true`) dans `tools/build_localization.py`. Les 86 autres occurrences de `<FF20>` restent intactes. Patch `xdelta3` VCDIFF sans compression secondaire (`203 092` octets) vérifié octet par octet.
