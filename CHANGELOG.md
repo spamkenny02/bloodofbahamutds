@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 55
+
+28 textes pour premiers bâtons i, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 54
 
 50 textes pour katanas ii, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
