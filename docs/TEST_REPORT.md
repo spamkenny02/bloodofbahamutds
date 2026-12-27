@@ -605,3 +605,7 @@ check_alpha121_review.py, check_release.py 121 et check_workspace.py 121 passent
 ## Conteneur Xdelta compatible — Alpha 121
 
 Le patch courant a un en-tête `d6c3c40000` : VCDIFF version 0, aucun compresseur secondaire ni en-tête applicatif. Encodage et décodage avec xdelta3 3.0.11 ; sortie comparée octet pour octet à la ROM Alpha 121. CRC32 cible 72037C81 et SHA-256 1508a54d2daac3843edb8f71d80ea53d7389bfa53d38f94fb39df81b4a98ca6f inchangés. Le générateur refuse désormais un patch dont cet en-tête n’est pas respecté. Aucun essai direct dans l’interface Xdelta de l’utilisateur.
+
+## Alpha 122 — correction de largeur
+
+Deux répliques vues dans la vidéo ont été reformatées. Reconstruction déterministe, contrôles conservés, patch sans compression secondaire et réapplication identique. ROM CRC32 `4453B46B`, SHA-256 `6737fb4f82f3a352ed02770bdf1e6ed26418b33a091988038b86c489ecd615a0`. Aucun nouvel essai en émulateur effectué.
