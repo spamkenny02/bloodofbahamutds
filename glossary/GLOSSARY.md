@@ -437,3 +437,8 @@ Nef de Gilgamesh ; Un fragment de mur du lieu / d’exil, d’où semblent venir
 Alpha 94 — Matériaux de Shiva I
 
 Âme de Shiva ; Le cristal du cœur de glace / de Shiva, la reine impassible. ; Front de Shiva ; Un éclat de pierre magique / qui a ravi l’âme de nombreux / aventuriers. ; Poitrine de Shiva ; La pierre réputée la plus / froide parmi tous les joyaux. ; Bras de Shiva ; Un fragment prélevé sur son / bras. Il est très tendre. ; Ventre de Shiva ; Du sable lisse prélevé sur le / ventre de Shiva. ; Taille de Shiva ; Un bloc de roche dont la / taille aurait été amincie à / force d’être taillée. ; Cuisses de Shiva ; Du sable des terres de ses / cuisses, preuve d’un véritable / aventurier. ; Genou de Shiva ; Du sable blanc comme neige, / utilisé lors des fêtes.. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 95 — Matériaux de Shiva II
+
+Nef de Shiva ; Un joyau incrusté dans le / piédestal qui soutient la / reine. ; Éventail de Shiva ; Un éventail magique qui / donne une sensation / d’élégance quand on le tient. ; Couronne de Shiva ; Une couronne offerte par le / peuple en témoignage de / respect envers Shiva. ; Peau de Shiva ; La peau de la reine. Certains / seraient prêts à la payer / très cher. ; Carapace de Shiva ; Une carapace transparente / qui inflige des gelures au / contact direct. ; Armure de Shiva ; Une noble armure appelée « / habit sacré de la reine ». ; Iceberg de Shiva ; Un iceberg escarpé, première / épreuve des aventuriers. ; Cendres de Shiva ; Des cendres gelées par le / zéro absolu de la reine.. Choix provisoires à valider en contexte visuel.

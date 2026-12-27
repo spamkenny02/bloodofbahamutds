@@ -18,3 +18,4 @@ Fiche à renseigner par le mainteneur. Les tests automatiques ne valident pas la
 | Alpha 92 | Matériaux de Gilgamesh I : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
 | Alpha 93 | Matériaux de Gilgamesh II : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
 | Alpha 94 | Matériaux de Shiva I : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
+| Alpha 95 | Matériaux de Shiva II : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
