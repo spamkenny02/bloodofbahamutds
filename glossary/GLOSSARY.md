@@ -377,3 +377,8 @@ Alpha 81 — Élixirs de vitalité, attaque et défense
 Alpha 82 — Élixirs de vitesse et de feu
 
 Élixir de vivacité niv. 1 ; Un élixir de poudre de géant / infusée qui renforce la / vitesse d’action. ; Élixir de vivacité MAX ; Un élixir de poudre de géant / infusée qui renforce la / vitesse d’action. ; Élixir de coureur niv. 1 ; Un élixir de poudre de géant / infusée qui renforce la / vitesse de déplacement. ; Élixir de coureur MAX ; Un élixir de poudre de géant / infusée qui renforce la / vitesse de déplacement. ; Élixir de feu niv. 1 ; Un élixir de poudre de géant / infusée qui renforce la / résistance au feu. ; Élixir de feu niv. 2 ; Un élixir de poudre de géant / infusée qui renforce la / résistance au feu. ; Élixir de feu MAX ; Un élixir de poudre de géant / infusée qui renforce la / résistance au feu.. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 83 — Élixirs de glace et de foudre
+
+Élixir de glace niv. 1 ; Un élixir de poudre de géant / infusée qui renforce la / résistance à la glace. ; Élixir de glace niv. 2 ; Un élixir de poudre de géant / infusée qui renforce la / résistance à la glace. ; Élixir de glace MAX ; Un élixir de poudre de géant / infusée qui renforce la / résistance à la glace. ; Élixir de foudre niv. 1 ; Un élixir de poudre de géant / infusée qui renforce la / résistance à la foudre. ; Élixir de foudre niv. 2 ; Un élixir de poudre de géant / infusée qui renforce la / résistance à la foudre. ; Élixir de foudre MAX ; Un élixir de poudre de géant / infusée qui renforce la / résistance à la foudre.. Choix provisoires à valider en contexte visuel.

@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 83
+
+12 textes pour élixirs de glace et de foudre, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 82
 
 14 textes pour élixirs de vitesse et de feu, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
