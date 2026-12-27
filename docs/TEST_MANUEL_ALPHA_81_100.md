@@ -8,3 +8,4 @@ Fiche à renseigner par le mainteneur. Les tests automatiques ne valident pas la
 | Alpha 82 | Élixirs de vitesse et de feu : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
 | Alpha 83 | Élixirs de glace et de foudre : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
 | Alpha 84 | Élixirs de ténèbres et du saint : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
+| Alpha 85 | Protection et attaques spéciales : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
