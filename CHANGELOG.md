@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 24
+
+10 textes pour géants principaux, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 23
 
 12 textes pour types de combat, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.

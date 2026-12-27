@@ -1,0 +1,1812 @@
+{
+  "schema": 1,
+  "font": "fr-complete",
+  "edits": [
+    {
+      "id": "data/text/txt_menu.dtx/1826198a/0",
+      "fr": "Écris ton nom ici.\nIl sert à te reconnaître\nen multijoueur.\n(Nom de joueur.)",
+      "limite_px": 195,
+      "brut_hex": "82a082c882bd82cc96bc914f82f093fc97cd82b582c482ad82be82b382a28142ff2182b182cc96bc914f82cd8140837d838b83608376838c834382cc8e9e82c9ff218376838c83438384815b82cc94bb95ca82c98e6782ed82ea82dc82b78142ff218169834c83838389834e835e815b82cc96bc914f82c582cd82a082e882dc82b982f1816a"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18261994/0",
+      "fr": "Écris le nom du héros.\nTu pourras le modifier,\nainsi que ceux des alliés.",
+      "limite_px": 195,
+      "brut_hex": "8ee5906c8cf682cc96bc914f82f093fc97cd82b582c482ad82be82b382a28142ff218ee5906c8cf682e292878ad482cc96bc914f82cd81408351815b8380928682c9ff2195cf8d5882b782e982b182c682aa82c582ab82dc82b78142"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/2/1",
+      "fr": "<FF11>Jadis, les continents\nse sont effacés.<FF1F>",
+      "limite_px": 200,
+      "brut_hex": "ff11977982a990cc82c991e597a482f08eb882c182bd90a28a458142ff1f",
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf4a/0",
+      "fr": "Oui",
+      "brut_hex": "82cd82a2"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf54/0",
+      "fr": "Non",
+      "brut_hex": "82a282a282a6"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf68/0",
+      "fr": "Choisir",
+      "brut_hex": "914991f0"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf6d/0",
+      "fr": "Valider",
+      "brut_hex": "8c8892e8"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf72/0",
+      "fr": "Retour",
+      "brut_hex": "82e082c782e9"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf7c/0",
+      "fr": "Détails",
+      "brut_hex": "8fda8dd7"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cfae/0",
+      "fr": "Difficulté",
+      "brut_hex": "93ef88d59378"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cfb8/0",
+      "fr": "Conditions de victoire",
+      "brut_hex": "8f9f97988ff08c8f"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cfc2/0",
+      "fr": "Temps limite",
+      "brut_hex": "90a78cc08e9e8ad4"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cfd6/0",
+      "fr": "Conditions d’obtention",
+      "brut_hex": "8ee693be8ff08c8f"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cff4/0",
+      "fr": "Exp. gagnée",
+      "brut_hex": "8a6c93be8c6f8cb1926c"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d008/0",
+      "fr": "Attaque",
+      "brut_hex": "8d558c8297cd"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d012/0",
+      "fr": "Magie",
+      "brut_hex": "968297cd"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d01c/0",
+      "fr": "Élément",
+      "brut_hex": "91ae90ab"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d026/0",
+      "fr": "Corps à corps",
+      "brut_hex": "8bdf8b9797a3"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d030/0",
+      "fr": "À distance",
+      "brut_hex": "89938b9797a3"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d04e/0",
+      "fr": "Défense",
+      "brut_hex": "96688ce497cd"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d058/0",
+      "fr": "Vitesse",
+      "brut_hex": "8d7393ae91ac9378"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d062/0",
+      "fr": "Résistance",
+      "brut_hex": "91cf90ab"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d06c/0",
+      "fr": "Arme",
+      "brut_hex": "95908aed"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d076/0",
+      "fr": "Armure",
+      "brut_hex": "96688bef"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d080/0",
+      "fr": "Accessoire",
+      "brut_hex": "8341834e835a8354838a"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d08a/0",
+      "fr": "Remède",
+      "brut_hex": "94e996f2"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d10c/0",
+      "fr": "Choisis une catégorie.",
+      "brut_hex": "834a83658353838a815b82f0914991f082b582c482ad82be82b382a28142"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18241d74/0",
+      "fr": "Appuie sur START\npour lancer la mission.",
+      "brut_hex": "8a4a8e6e837b835e839382c5837e836283568387839382f08e6e82df82dc82b78142"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18241d7e/0",
+      "fr": "La mission va commencer.<FF21>Confirmer ?",
+      "brut_hex": "837e836283568387839382f08a4a8e6e82b582dc82b78142ff2182e682eb82b582a282c582b782a98148"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824929a/0",
+      "fr": "Choisis une mission.",
+      "brut_hex": "837e836283568387839382f0914991f082b582c482ad82be82b382a28142"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182492a4/0",
+      "fr": "Multijoueur",
+      "brut_hex": "837d838b8360"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182492ae/0",
+      "fr": "Solo",
+      "brut_hex": "83568393834f838b"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182492b8/0",
+      "fr": "Jouer en solo",
+      "brut_hex": "82d082c682e882c592a782de816983568393834f838b816a"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182492c2/0",
+      "fr": "Chercher des alliés (multijoueur)",
+      "brut_hex": "92878ad482f095e58f5782b782e98169837d838b8360816a"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182492cc/0",
+      "fr": "Quitter",
+      "brut_hex": "82e282df82e9"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9aa/0",
+      "fr": "Choix de mission",
+      "brut_hex": "837e8362835683878393914991f0"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9ab/0",
+      "fr": "Choisis la mission à relever.",
+      "brut_hex": "92a790ed82b782e9837e836283568387839382f0914991f082b582dc82b78142"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825f22a/0",
+      "fr": "Abandon",
+      "brut_hex": "834d8375834183628376"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825f234/0",
+      "fr": "Abandonner cette mission.<FF21>Confirmer ?",
+      "brut_hex": "82b182cc837e836283568387839382f082a082ab82e782df82dc82b78142ff2182e682eb82b582a282c582b782a98148"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825f23e/0",
+      "fr": "Pause",
+      "brut_hex": "837c815b8359"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825f24d/0",
+      "fr": "Reprendre",
+      "brut_hex": "89f08f9c"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825f266/0",
+      "fr": "Vous abandonnez la mission.",
+      "brut_hex": "837e836283568387839382f082a082ab82e782df82dc82b78142"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825f270/0",
+      "fr": "Jeu mis en pause.",
+      "brut_hex": "8351815b838082f088ea8e9e92e28e7e82b582dc82b78142"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182444ac/0",
+      "fr": "Vérifie l’expérience gagnée.",
+      "brut_hex": "8a6c93be8c6f8cb1926c82f08a6d944682b582c482ad82be82b382a28142"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182444b6/0",
+      "fr": "Vérifie le bilan du combat.",
+      "brut_hex": "90ed93ac93e0976582f08a6d944682b582c482ad82be82b382a28142"
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182444c0/0",
+      "fr": "Vérifie le butin obtenu.",
+      "brut_hex": "90ed9798956982f08a6d944682b582c482ad82be82b382a28142"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/3/1",
+      "fr": "<FF11>Les peuples vivaient sur\nles <FF1F><FF16>géants<FF1F><FF11> endormis,\noù ils bâtirent des royaumes.<FF1F>",
+      "brut_hex": "ff11906c815882cd814096b082e882b5ff1fff168b908f62ff1fff1182c98d9182f08c9a82c4ff2195e982e782b582c482a282bd8142ff1f",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/5/1",
+      "fr": "<FF11>Les géants s’éveillèrent.<FF1F>",
+      "brut_hex": "ff118b908f6282cd814096da8a6f82df82bd8142ff1f",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/6/1",
+      "fr": "<FF11>La guerre embrasa le monde.\nLes peuples fuirent,\nlaissant leurs royaumes.<FF1F>",
+      "brut_hex": "ff1190a28a4582cd918882a282cc898a82c990f582dc82e8ff21906c815882cd81408d9182f08ecc82c4814093a682b08b8e82c182bd8142ff1f",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/7/1",
+      "fr": "<FF11>Certains défièrent le destin\net continuèrent\nd’affronter les géants.<FF1F>",
+      "brut_hex": "ff1181f081f182b582a982b5814082bb82cc895e96bd82c98d5282a2ff218b908f6282c992a782dd91b182af82e98ed282bd82bf82aa82a282bd8142ff1f",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/8/1",
+      "fr": "<FF12>Gigant<FF1F>, calme-toi !",
+      "brut_hex": "ff12834d834b83938367ff1f82e6814092c182dc82ea82c18149",
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/151/1",
+      "fr": "<FF17>Déplacement<FF1F>",
+      "brut_hex": "ff178179814088da93ae82cc82b582a982bd8140817aff1f",
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/152/1",
+      "fr": "<FF16>Croix directionnelle<FF11> : bouge.\nOu garde le <FF16>stylet<FF11> posé\nsur l’écran, <FF16>sans le lever<FF1F>,\n<FF11>dans la direction voulue.",
+      "brut_hex": "ff168f5c8e9a837b835e8393ff1182c58140834c83838389834e835e815b82cc88da93ae8142ff2182dc82bd8140ff16835e8362836083798393ff1182c582e0ff21835e836283608358834e838a815b839382f0ff16835e8362836082b591b182af82ea82ceff1fff21ff1182bb82cc95fb8cfc82c988da93ae82c582ab82e98142",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/153/1",
+      "fr": "<FF17>Attaque<FF1F>",
+      "brut_hex": "ff17817981408d558c8282cc82b582a982bd8140817aff1f",
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/154/1",
+      "fr": "<FF11>Toutes les attaques\ns’effectuent avec le <FF16>stylet<FF11>.<FF21>Touche le point voulu<FF21>pour l’attaquer.",
+      "brut_hex": "ff118d558c8282cd82b782d782c48140ff16835e8362836083798393ff1182c58142ff218d558c8282b582bd82a2837c83438393836782f0835e8362836082b782ea82ceff2182bb82b182c98d558c8282b782e98142",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/155/1",
+      "fr": "<FF11>Selon la distance à la cible,\nl’attaque à distance ou\nau corps à corps est choisie\n<FF16>automatiquement<FF1F><FF11>.",
+      "brut_hex": "ff1182c882a88140835e815b83518362836782c682cc8b9797a382c9899e82b682c4ff2189938b9797a38d558c82814082c681408bdf90da8d558c82814082aa8140ff21ff168ea993ae934982c990d882e891d682ed82e9ff1fff118142",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/156/1",
+      "fr": "<FF11>Un géant se tourne\nvers le personnage<FF21>qui l’attaque.",
+      "brut_hex": "ff118b908f6282cd81408d558c8282b382ea82bd918a8ee882c991ce82b582c4ff218cfc82a982c182c482ad82e98142",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/4/1",
+      "fr": "<FF11>Mais…<FF1F>",
+      "brut_hex": "ff1182be82aa81f081f1ff1f",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/157/1",
+      "fr": "<FF17>Esquive rapide<FF1F>",
+      "brut_hex": "ff17817981408bd98b7d89f194f081498140817aff1f",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/158/1",
+      "fr": "<FF16>L<FF11> (ou R) pour esquiver.\nOu <FF16>frotte l’écran\nd’un aller-retour<FF11>\navec le stylet.",
+      "brut_hex": "ff16826b837b835e8393ff11816982dc82bd82cd8271837b835e8393816a82a9ff21835e836283608358834e838a815b839382f0ff1682b182b782e982e682a482c9ff21899d959c82b582c48358838983438368ff1182b382b982e991808dec82c5ff218bd98b7d89f194f082aa82c582ab82e98142",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/159/1",
+      "fr": "<FF11>Quand le géant <FF16>accoste<FF11>,\nc’est le moment ! Monte\nsur lui pour frapper\nses points faibles !",
+      "brut_hex": "ff118b908f6282cc906791cc82aaff1690da8addff1182b582bd82e783608383839383588149ff218b908f6282c98cfc82a982c182c4906982dd8140906791cc82c98fe682e88d9e82f182c5ff218ee3935f82f092bc90da924082af8149",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/160/1",
+      "fr": "<FF11>Ses <FF16>cœurs<FF11> brillants sont\nses points faibles.\nCertains sont cachés\nsous une armure.",
+      "brut_hex": "ff118b908f6282cd81408b5082adff1683528341ff1182aa8ee3935f8142ff2182bd82be82b5814091958d6282c982e682c182c4894282b382ea82c482a282e9ff218352834182e082a082e98142",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/161/1",
+      "fr": "<FF11>Plus tu es près du géant,\nplus tu lui fais de dégâts.\n<FF16>Approche-toi<FF11> pour\nmieux le vaincre !",
+      "brut_hex": "ff118b908f6282c9975e82a682e9835f8381815b835782cdff218bdf82c382af82ce8bdf82c382ad82d982c7814088d097cd82aa919d82b78142ff21ff1690cf8bc9934982c990da8bdf82b582c482a282adff1182b182c682aaff218b908f628d5597aa82cc91e582ab82c8837c83438393836782c682c882e98142",
+      "limite_px": 200,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18261944/0",
+      "fr": "Confirmer ce nom ?",
+      "brut_hex": "82b182cc96bc914f82c582e682eb82b582a282c582b782a98148",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18261958/0",
+      "fr": "Katakana",
+      "brut_hex": "834a8369",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18261962/0",
+      "fr": "Kanji 1",
+      "brut_hex": "8abf8e9a8250",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18261976/0",
+      "fr": "Kanji 3",
+      "brut_hex": "8abf8e9a8252",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18261980/0",
+      "fr": "Alphanum.",
+      "brut_hex": "89709094",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1826193a/0",
+      "fr": "Ce nom est indisponible.",
+      "brut_hex": "82b182cc96bc914f82cd8e67977082c582ab82dc82b982f18142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1826194e/0",
+      "fr": "Hiragana",
+      "brut_hex": "82a982c8",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1826196c/0",
+      "fr": "Kanji 2",
+      "brut_hex": "8abf8e9a8251",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823f65a/0",
+      "fr": "Solo",
+      "brut_hex": "83568393834f838b",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823f664/0",
+      "fr": "Multi (hôte)",
+      "brut_hex": "837d838b83608169837a83588367816a",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823f66e/0",
+      "fr": "Multi (invité)",
+      "brut_hex": "837d838b83608169834e83898343834183938367816a",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823f678/0",
+      "fr": "<FF17>Sauvegarde existante !<FF1F>\nSon écrasement l’effacera.\nCommencer une partie ?",
+      "brut_hex": "ff17817989df8b8e82cc8366815b835e82aa835a815b837582b382ea82c482a282dc82b78149817aff1fff218fe38f9182ab82b782e982c68366815b835e82cd8fc182a682c482b582dc82a282dc82b782aaff21826d82648276814082668260826c826482f08e6e82df82c482e682eb82b582a282c582b782a98148",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825f248/0",
+      "fr": "En pause…",
+      "brut_hex": "837c815b8359928681638163",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825f252/0",
+      "fr": "Quitter le groupe",
+      "brut_hex": "8370815b8365834282f094b282af82e9",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825f25c/0",
+      "fr": "Quitter le groupe et\nabandonner la mission ?\nConfirmer ?",
+      "brut_hex": "8370815b8365834282f094b282af82c4837e836283568387839382f082a082ab82e782df82dc82b78142ff2182e682eb82b582a282c582b782a98148",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18264054/0",
+      "fr": "Loterie",
+      "brut_hex": "838d8362835e838a815b",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18264068/0",
+      "fr": "Crée des équipements\navec tes matériaux.",
+      "brut_hex": "8ee882c993fc82ea82bd837d8365838a8341838b82c5919594f5956982f08dec82e882dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18264069/0",
+      "fr": "Achète un billet pour\ngagner des matériaux.",
+      "brut_hex": "837d8365838a8341838b82aa8ee882c993fc82e995f3834e835782f08d7793fc82b582dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18266764/0",
+      "fr": "Confirmer la synthèse ?",
+      "brut_hex": "8d8790ac82b582c482e082e682eb82b582a282c582b782a98148",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18266765/0",
+      "fr": "Niveau requis non atteint.\nCréer malgré tout ?",
+      "brut_hex": "919594f5838c8378838b82c9924282b582c482a282dc82b982f182aaff218d8790ac82b582c482e082e682eb82b582a282c582b782a98148",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18266766/0",
+      "fr": "Ce personnage ne peut pas\néquiper cet objet.\nLe créer malgré tout ?",
+      "brut_hex": "8cbb8ddd82cc834c83838389834e835e815b82cdff2182b182cc834183438365838082f0919594f582c582ab82dc82b982f182aaff218d8790ac82b582c482e082e682eb82b582a282c582b782a98148",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18266778/0",
+      "fr": "Créer encore cet objet ?",
+      "brut_hex": "82b182cc834183438365838082f082e082a4825082c28d8790ac82b582dc82b782a98148",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18266782/0",
+      "fr": "Équiper cet objet ?",
+      "brut_hex": "82b182cc834183438365838082f0919594f582b582dc82b782a98148",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18266796/0",
+      "fr": "Objet créé et équipé.",
+      "brut_hex": "8d8790ac82b582bd834183438365838082f0919594f582b582dc82b582bd8142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1826404a/0",
+      "fr": "Synthèse",
+      "brut_hex": "8d8790ac",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1826405e/0",
+      "fr": "Vendre",
+      "brut_hex": "94848b70",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1826406a/0",
+      "fr": "Vends des objets\npour gagner de l’argent.",
+      "brut_hex": "834183438365838082f0948482c182c482a88be082f08ee882c993fc82ea82dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1826675a/0",
+      "fr": "Choisis un objet à créer.",
+      "brut_hex": "8d8790ac82b582bd82a2834183438365838082f0914991f082b582c482ad82be82b382a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18268ec4/0",
+      "fr": "Choisis un billet de loterie.",
+      "brut_hex": "8d7793fc82b582bd82a2838d8362835e838a815b82f0914991f082b582c482ad82be82b382a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18268ece/0",
+      "fr": "Historique",
+      "brut_hex": "979a97f0",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1826b57a/0",
+      "fr": "Choisis un objet à vendre.",
+      "brut_hex": "94848b7082b582bd82a2834183438365838082f0914991f082b582c482ad82be82b382a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9b4/0",
+      "fr": "Rejoindre",
+      "brut_hex": "837e83628356838783938e5189c1",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9b5/0",
+      "fr": "Rejoins la mission\nd’un autre joueur.",
+      "brut_hex": "91bc82cc8376838c83438384815b82cc837e836283568387839382c98e5189c182b582dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9be/0",
+      "fr": "Boutique",
+      "brut_hex": "8356838783628376",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9bf/0",
+      "fr": "Crée ou vends des objets.",
+      "brut_hex": "834183438365838082f08dec82c182bd82e8948482c182bd82e882b582dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9c8/0",
+      "fr": "Équipement",
+      "brut_hex": "919594f5",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9c9/0",
+      "fr": "Équipe tes objets.",
+      "brut_hex": "834183438365838082f0919594f582b582dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9d2/0",
+      "fr": "Compétences",
+      "brut_hex": "83418372838a83658342",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9d3/0",
+      "fr": "Apprends, améliore et\nassigne tes compétences.",
+      "brut_hex": "83418372838a8365834282f08f4b93be81458bad89bb8145835a8362836782b582dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9dc/0",
+      "fr": "Sauvegarder",
+      "brut_hex": "835a815b8375",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9dd/0",
+      "fr": "Enregistre ta progression.",
+      "brut_hex": "8351815b838082cc8b4c985e82f08d7382a282dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9e6/0",
+      "fr": "Divers",
+      "brut_hex": "82bb82cc91bc",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9e7/0",
+      "fr": "Ouvre le menu Divers.",
+      "brut_hex": "82bb82cc91bc82cc8381836a8385815b82c988da93ae82b582dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9f0/0",
+      "fr": "Inventaire",
+      "brut_hex": "8f8a8e9d9569",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9f1/0",
+      "fr": "Consulte tes objets.",
+      "brut_hex": "8e9d82c182c482a282e9834183438365838082f08a6d944682b582dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9fa/0",
+      "fr": "Titres",
+      "brut_hex": "8fcc8d86",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824b9fb/0",
+      "fr": "Consulte tes titres obtenus.",
+      "brut_hex": "8a6c93be82b582bd8fcc8d8682f08a6d944682b582dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824ba04/0",
+      "fr": "Personnage",
+      "brut_hex": "91808dec834c83838389",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824ba05/0",
+      "fr": "Change de personnage.",
+      "brut_hex": "91808dec82b782e9834c83838389834e835e815b82f095cf8d5882b582dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824ba18/0",
+      "fr": "Conseils",
+      "brut_hex": "90ed8f708e7793ec",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824ba19/0",
+      "fr": "Apprends les bases du jeu.",
+      "brut_hex": "82b182cc8351815b838082cc8352836382f08a7782d182dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf86/0",
+      "fr": "Détails 1",
+      "brut_hex": "8fda8dd78250",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf90/0",
+      "fr": "Détails 2",
+      "brut_hex": "8fda8dd78251",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cf9a/0",
+      "fr": "Détails 3",
+      "brut_hex": "8fda8dd78252",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cfa4/0",
+      "fr": "Détails 4",
+      "brut_hex": "8fda8dd78253",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cfcc/0",
+      "fr": "min",
+      "brut_hex": "95aa",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823cffe/0",
+      "fr": "Prochain niveau",
+      "brut_hex": "8e9f82cc826b827582dc82c5",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d09e/0",
+      "fr": "Niv. requis",
+      "brut_hex": "919594f5826b8275",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d0b2/0",
+      "fr": "Coût en PM",
+      "brut_hex": "8fc194ef826c826f",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d0b7/0",
+      "fr": "Incantation",
+      "brut_hex": "89728fa58e9e8ad4",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d0bc/0",
+      "fr": "Attente",
+      "brut_hex": "8345834683438367",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d0c6/0",
+      "fr": "Puissance",
+      "brut_hex": "8cf889ca97ca",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d0d0/0",
+      "fr": "Durée de l’effet",
+      "brut_hex": "8cf889ca8e9e8ad4",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d0ee/0",
+      "fr": "Quantité",
+      "brut_hex": "8f8a8e9d9094",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d0f8/0",
+      "fr": "Matériaux requis",
+      "brut_hex": "954b977691668dde",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d102/0",
+      "fr": "Requis / Possédés",
+      "brut_hex": "954b97769094815e8f8a8e9d9094",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d12a/0",
+      "fr": "Objectif",
+      "brut_hex": "8dec90ed93e09765",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d134/0",
+      "fr": "Histoire",
+      "brut_hex": "83588367815b838a815b",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d148/0",
+      "fr": "Statistiques",
+      "brut_hex": "945c97cd926c",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d166/0",
+      "fr": "Statistiques",
+      "brut_hex": "945c97cd926c",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d17a/0",
+      "fr": "Statistiques",
+      "brut_hex": "945c97cd926c",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d328/0",
+      "fr": "Aucun",
+      "brut_hex": "82c882b5",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d329/0",
+      "fr": "Épée à deux mains",
+      "brut_hex": "91e58c95",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d32a/0",
+      "fr": "Katana",
+      "brut_hex": "9381",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d32b/0",
+      "fr": "Bâton",
+      "brut_hex": "8ff1",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d32c/0",
+      "fr": "Marteau",
+      "brut_hex": "836e8393837d815b",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d32d/0",
+      "fr": "Fusil",
+      "brut_hex": "8f65",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d32e/0",
+      "fr": "Lance",
+      "brut_hex": "9184",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d332/0",
+      "fr": "Armure standard",
+      "brut_hex": "96688bef814095578f80",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d333/0",
+      "fr": "Armure défensive",
+      "brut_hex": "96688bef814096688ce48f648e8b",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d334/0",
+      "fr": "Armure élémentaire",
+      "brut_hex": "96688bef814091ae90ab8f648e8b",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d335/0",
+      "fr": "Accessoire",
+      "brut_hex": "8341834e835a8354838a",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d336/0",
+      "fr": "Remède",
+      "brut_hex": "94e996f2",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d337/0",
+      "fr": "Fragment de compétence",
+      "brut_hex": "83418372838a836583428373815b8358",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d33e/0",
+      "fr": "Matériau",
+      "brut_hex": "837d8365838a8341838b",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d33f/0",
+      "fr": "Matériau mystérieux",
+      "brut_hex": "95738e768b6382c8837d8365838a8341838b",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824e0ba/0",
+      "fr": "Choisis l’équipement\nà modifier.",
+      "brut_hex": "95cf8d5882b582bd82a2919594f582f0914991f082b582c482ad82be82b382a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824e0c4/0",
+      "fr": "Choisis un objet à équiper.",
+      "brut_hex": "919594f582b582bd82a2834183438365838082f0914991f082b582c482ad82be82b382a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18252f34/0",
+      "fr": "Ne rien équiper",
+      "brut_hex": "919594f582b582c882a2",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18252eda/0",
+      "fr": "Compétence 1",
+      "brut_hex": "83418372838a836583428250",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18252ee4/0",
+      "fr": "Compétence 2",
+      "brut_hex": "83418372838a836583428251",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18252eee/0",
+      "fr": "Compétence 3",
+      "brut_hex": "83418372838a836583428252",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18252ef8/0",
+      "fr": "Apprendre / Améliorer",
+      "brut_hex": "8f4b93be81458bad89bb",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18252f02/0",
+      "fr": "Choisis la compétence\nà modifier.",
+      "brut_hex": "95cf8d5882b582bd82a283418372838a8365834282f0914991f082b582c482ad82be82b382a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18252f07/0",
+      "fr": "Apprends ou améliore\nune compétence.",
+      "brut_hex": "83418372838a8365834282cc8f4b93be81458bad89bb82f08d7382a282dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18252f0c/0",
+      "fr": "Choisis la compétence\nà assigner.",
+      "brut_hex": "835a8362836782b582bd82a283418372838a8365834282f0914991f082b582c482ad82be82b382a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18252f16/0",
+      "fr": "Apprendre la compétence ?\nConfirmer ?",
+      "brut_hex": "82b182cc83418372838a8365834282f08f4b93be82b582dc82b78142ff2182e682eb82b582a282c582b782a98148",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18252f20/0",
+      "fr": "Améliorer la compétence ?\nConfirmer ?",
+      "brut_hex": "82b182cc83418372838a8365834282f08bad89bb82b582dc82b78142ff2182e682eb82b582a282c582b782a98148",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18252f48/0",
+      "fr": "Choisis la compétence\nà apprendre ou à améliorer.",
+      "brut_hex": "8f4b93be81458bad89bb82b582bd82a283418372838a8365834282f0914991f082b582c482ad82be82b382a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18252f52/0",
+      "fr": "<FF17>Objets insuffisants !<FF1F>",
+      "brut_hex": "ff17834183438365838082aa91ab82e882dc82b982f18149ff1f",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18252f5c/0",
+      "fr": "<FF17>Compétence maîtrisée !<FF1F>",
+      "brut_hex": "ff1782b182cc83418372838a8365834282cd837d8358835e815b82b582dc82b582bd8149ff1f",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18255608/0",
+      "fr": "Sauvegarde en cours…",
+      "brut_hex": "8366815b835e82f0835a815b837582b582c482a282dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18255612/0",
+      "fr": "Sauvegarde terminée.",
+      "brut_hex": "835a815b837582aa8aae97b982b582dc82b582bd8142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18255626/0",
+      "fr": "Chargement en cours…",
+      "brut_hex": "8366815b835e82f0838d815b836882b582c482a282dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18255630/0",
+      "fr": "Chargement terminé.",
+      "brut_hex": "838d815b836882aa8aae97b982b582dc82b582bd8142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18255644/0",
+      "fr": "Lecture impossible.\nÉteins la console et\nréinsère la carte de jeu.",
+      "brut_hex": "8366815b835e82f093c782df82dc82b982f182c582b582bd8142ff2193648cb982f090d882c182c4834a815b836882f08db782b582b182ddff2192bc82b582c482ad82be82b382a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18255658/0",
+      "fr": "Initialisation des données.",
+      "brut_hex": "8366815b835e82f08f898afa89bb82b582dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18255662/0",
+      "fr": "Sauvegarder",
+      "brut_hex": "835a815b8375",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18255676/0",
+      "fr": "Revenir à l’écran titre ?\nConfirmer ?",
+      "brut_hex": "835e83438367838b89e696ca82d696df82e882dc82b78142ff2182e682eb82b582a282c582b782a98148",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182555ea/0",
+      "fr": "Sauvegarde ces données.",
+      "brut_hex": "82b182cc8366815b835e82f0835a815b837582b582dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182555f4/0",
+      "fr": "Charge ces données.",
+      "brut_hex": "82b182cc8366815b835e82f0838d815b836882b582dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182555fe/0",
+      "fr": "Sauvegarder les données ?\nConfirmer ?",
+      "brut_hex": "8366815b835e82f0835a815b837582b582dc82b78142ff2182e682eb82b582a282c582b782a98148",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825561c/0",
+      "fr": "Charger cette partie ?",
+      "brut_hex": "838d815b836882b582dc82b782a98148",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825563a/0",
+      "fr": "Écriture impossible.\nÉteins la console et\nréinsère la carte de jeu.",
+      "brut_hex": "8366815b835e82f08f9182ab82b182df82dc82b982f182c582b582bd8142ff2193648cb982f090d882c182c4834a815b836882f08db782b582b182ddff2192bc82b582c482ad82be82b382a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825564e/0",
+      "fr": "Données corrompues.\nElles ont été effacées.",
+      "brut_hex": "8366815b835e82aa89f382ea82c482a282dc82b78142ff218366815b835e82f08ded8f9c82b582dc82b582bd8142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825566c/0",
+      "fr": "Charger",
+      "brut_hex": "838d815b8368",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18241d6a/0",
+      "fr": "Choisis l’hôte à rejoindre.",
+      "brut_hex": "8e5189c182b582bd82a2837a8358836782f0914991f082b582c482ad82be82b382a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18241d88/0",
+      "fr": "En attente de l’hôte…",
+      "brut_hex": "837a8358836782cc93fc97cd82f091d282c182c482a282dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18241d92/0",
+      "fr": "Commencer",
+      "brut_hex": "8a4a8e6e",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18246b8a/0",
+      "fr": "Établir la connexion ?\nConfirmer ?",
+      "brut_hex": "92ca904d82f08a4a8e6e82b582dc82b78142ff2182e682eb82b582a282c582b782a98148",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18246b94/0",
+      "fr": "Erreur de communication.",
+      "brut_hex": "92ca904d83478389815b82aa8b4e82ab82dc82b582bd8142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18246b9e/0",
+      "fr": "Communication sans fil DS\nimpossible.",
+      "brut_hex": "82638272838f83438384838c835892ca904d82f0ff218d7382a482b182c682aa82c582ab82dc82b982f18142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18246ba8/0",
+      "fr": "En attente des joueurs…",
+      "brut_hex": "91bc82cc8376838c83438384815b82f091d282c182c482a282dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825a446/0",
+      "fr": "Erreur de communication.\nTu as dissous le groupe.",
+      "brut_hex": "92ca904d83478389815b81468370815b8365834282f089f08e5582b582dc82b582bd8142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825a450/0",
+      "fr": "Erreur de communication.\nLe groupe a été dissous.",
+      "brut_hex": "92ca904d83478389815b81468370815b8365834282aa89f08e5582b382ea82dc82b582bd8142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825a45a/0",
+      "fr": "Erreur de communication.\nTu as quitté le groupe.",
+      "brut_hex": "92ca904d83478389815b81468370815b8365834282f094b282af82dc82b582bd8142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825a464/0",
+      "fr": "Erreur de communication.\nUn membre est parti.",
+      "brut_hex": "92ca904d83478389815b814683818393836f815b82aa8cb882e882dc82b582bd8142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825a46e/0",
+      "fr": "L’hôte a abandonné.",
+      "brut_hex": "837a8358836782aa834d837583418362837682b582dc82b582bd8142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825a478/0",
+      "fr": "Un membre est parti.",
+      "brut_hex": "83818393836f815b82aa8cb882e882dc82b582bd8142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18244484/0",
+      "fr": "Bonus d’exp.",
+      "brut_hex": "837b815b836983588c6f8cb1926c",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18244498/0",
+      "fr": "Dégâts",
+      "brut_hex": "835f8381815b8357",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824447a/0",
+      "fr": "Exp. de base",
+      "brut_hex": "8aee967b8c6f8cb1926c",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824448e/0",
+      "fr": "Temps réalisé",
+      "brut_hex": "834e838a8341835e83438380",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182444a2/0",
+      "fr": "Bonus d’alliés",
+      "brut_hex": "92878ad4837b815b83698358",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825a41e/0",
+      "fr": "Il reste 10 minutes !",
+      "brut_hex": "8e6382e88e9e8ad48250824f95aa8149",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825a428/0",
+      "fr": "Il reste 5 minutes !",
+      "brut_hex": "8e6382e88e9e8ad4825495aa8149",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825a432/0",
+      "fr": "Il reste <FF17>3 minutes !<FF1F>",
+      "brut_hex": "8e6382e88e9e8ad4ff17825295aa8149ff1f",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825a43c/0",
+      "fr": "Il reste <FF17>1 minute !<FF1F>",
+      "brut_hex": "8e6382e88e9e8ad4ff17825095aa8149ff1f",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182507ca/0",
+      "fr": "Poursuis l’histoire.",
+      "brut_hex": "83588367815b838a815b82f0906982df82dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182507d4/0",
+      "fr": "Choisis le géant à affronter.",
+      "brut_hex": "90ed82a282bd82a28b908f6282f0914991f082b582c482ad82be82b382a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182507e8/0",
+      "fr": "Rejoue une mission\nde l’histoire.",
+      "brut_hex": "83588367815b838a815b82cc837e836283568387839382c98dc492a790ed82b582dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182507f2/0",
+      "fr": "Aucune mission disponible !",
+      "brut_hex": "837e836283568387839382cd82a082e882dc82b982f18149",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18272abe/0",
+      "fr": "<FF16>Missions terminées<FF1F>",
+      "brut_hex": "ff16837e8362835683878393835283938376838a815b8367ff1f",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18272ac8/0",
+      "fr": "<FF16>Rang S :<FF1F>",
+      "brut_hex": "ff16834e838a834183898393834e82728146ff1f",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18272ad2/0",
+      "fr": "<FF16>Objets créés :<FF1F>",
+      "brut_hex": "ff1683418343836583808d8790ac8146ff1f",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18272adc/0",
+      "fr": "<FF16>Titres obtenus :<FF1F>",
+      "brut_hex": "ff168fcc8d868a6c93be8146ff1f",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d13e/0",
+      "fr": "Puissance",
+      "brut_hex": "82c282e682b3",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d152/0",
+      "fr": "Puissance",
+      "brut_hex": "82c282e682b3",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d15c/0",
+      "fr": "Recette",
+      "brut_hex": "838c83568373",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d170/0",
+      "fr": "Informations",
+      "brut_hex": "8aee967b8fee95f1",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d184/0",
+      "fr": "Infos de combat",
+      "brut_hex": "90ed93ac8fee95f1",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d18e/0",
+      "fr": "Histoire",
+      "brut_hex": "83588367815b838a815b",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d198/0",
+      "fr": "Attaque spéciale",
+      "brut_hex": "954b8e458b5a",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d1a2/0",
+      "fr": "Techniques",
+      "brut_hex": "8b5a",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d1ac/0",
+      "fr": "Points faibles",
+      "brut_hex": "8ee3935f",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d0da/0",
+      "fr": "<FF17>Niveau insuffisant !<FF1F>",
+      "brut_hex": "ff17838c8378838b82aa91ab82e882dc82b982f18149ff1f",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d0e4/0",
+      "fr": "<FF17>Équipement impossible !<FF1F>",
+      "brut_hex": "ff17919594f582c582ab82dc82b982f18149ff1f",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824ba0e/0",
+      "fr": "Tablettes scellées",
+      "brut_hex": "959588f390ce94c2",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1824ba0f/0",
+      "fr": "Résous les énigmes\ndes tablettes.",
+      "brut_hex": "90ce94c282cc93e482c992a790ed82b582dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18257cfa/0",
+      "fr": "Choisis ton personnage.",
+      "brut_hex": "91808dec82b782e9834c83838389834e835e815b82f0914991f082b582c482ad82be82b382a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/18257d04/0",
+      "fr": "Renommer",
+      "brut_hex": "96bc914f95cf8d58",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825cb1a/0",
+      "fr": "Choisis une tablette\nà desceller.",
+      "brut_hex": "959588f382f089f082ad90ce94c282f0914991f082b582c482ad82be82b382a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825cb24/0",
+      "fr": "Touche les symboles\ndans le bon ordre.",
+      "brut_hex": "90b382b582a28f8794d482c590ce94c282f0835e8362836082b582c482ad82be82b382a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825cb2e/0",
+      "fr": "Réessayer",
+      "brut_hex": "838a836783898343",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1825cb38/0",
+      "fr": "Cette tablette est descellée.",
+      "brut_hex": "82b182cc90ce94c282cd89f095fa82b382ea82c482a282dc82b78142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1826dc8a/0",
+      "fr": "Choisis un objet à consulter.",
+      "brut_hex": "8a6d944682b582bd82a2834183438365838082f0914991f082b582c482ad82be82b382a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1827039a/0",
+      "fr": "Choisis un titre à consulter.",
+      "brut_hex": "8a6d944682b582bd82a28fcc8d8682f0914991f082b582c482ad82be82b382a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/182751ba/0",
+      "fr": "Choisis un guide à consulter.",
+      "brut_hex": "8a6d944682b582bd82a290ed8f708f9182f0914991f082b582c482ad82be82b382a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_general.dtx/187f5cd4/0",
+      "fr": "Nom du joueur",
+      "brut_hex": "8376838c83438384815b96bc",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_general.dtx/187f5cde/0",
+      "fr": "Ibuki",
+      "brut_hex": "83438375834c",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_general.dtx/187f5ce8/0",
+      "fr": "Ren",
+      "brut_hex": "838c8393",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_general.dtx/187f5cf2/0",
+      "fr": "Yui",
+      "brut_hex": "83868343",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_general.dtx/187f5cfc/0",
+      "fr": "Kamo",
+      "brut_hex": "834a8382",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_general.dtx/187f5d06/0",
+      "fr": "Ryuma",
+      "brut_hex": "838a8385837d",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_general.dtx/187f5d10/0",
+      "fr": "Santiago",
+      "brut_hex": "83548393836083838353",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d78407/0",
+      "fr": "Aslan",
+      "brut_hex": "8341835883898393",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d78433/0",
+      "fr": "Musca",
+      "brut_hex": "837e83858358834a",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d78434/0",
+      "fr": "Yukine",
+      "brut_hex": "8386834c836c",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d78435/0",
+      "fr": "Santiago",
+      "brut_hex": "83548393836083838353",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d78436/0",
+      "fr": "Soldat d’Ifrit",
+      "brut_hex": "83438374838a815b836795ba",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d78401/1",
+      "fr": "Jeune invocateur luttant\npour rebâtir sa patrie.\nÉpéiste équilibré\nen attaque et en défense.",
+      "brut_hex": "8ccc8bbd959c8bbb82cc82bd82df90ed82a48ee182ab8fa28aab8e6d8142ff218d558ee782cc836f83898393835882aa82c682ea82bd8c958e6d8142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d78402/1",
+      "fr": "Il rêve de devenir un héros\net défie les géants.\nUn combattant plus habile\nque puissant.",
+      "brut_hex": "8970975982f08e7582b58b908f6282c9906e8cfc82a982a48e758e6d8142ff2197cd82e682e88b5a82c992b782af82bd8365834e836a8356838383938142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d78403/1",
+      "fr": "Une jeune fille douce\nà la volonté de fer.\nElle soutient ses alliés\npar la magie et les soins.",
+      "brut_hex": "974482b582b382cc928682c98bad82a2905382f082e082c289b38f978142ff21968296408d558c8282c689f1959c8f7082c58354837c815b83678142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d78404/1",
+      "fr": "Ancien général\nde l’armée d’Ifrit.\nUn guerrier redoutable\nà la force écrasante.",
+      "brut_hex": "83438374838a815b83678c5282f097a682a282bd8cb38fab8c528142ff2188b3937c934982c88370838f815b82f08cd682e990ed82cc8b538142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d78405/1",
+      "fr": "Vagabond libre venu\nde Shiva. Tireur d’élite,\nil vise les géants\navec son fusil mécanique.",
+      "brut_hex": "8356839483408f6f906782cc8ea9975282c895fa9851906c8142ff218b408a428f6582c58b908f6282f0915f82a48358836983438370815b8142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d78406/1",
+      "fr": "Vieux guerrier érudit\ndu peuple de Fenrir.\nSa lance frappe vite\net couvre une large zone.",
+      "brut_hex": "837483468393838a838b91b082cc95a8926d82e8985690ed8e6d8142ff2182b782ce82e282ad8d558c8294cd88cd82e08d4c82a291848e6782a28142",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d7846f/0",
+      "fr": "Trésor",
+      "brut_hex": "82a895f3",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d78479/0",
+      "fr": "Corps à corps",
+      "brut_hex": "92bc90da8d558c82",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d78483/0",
+      "fr": "À distance",
+      "brut_hex": "8ad490da8d558c82",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d7848d/0",
+      "fr": "Défense",
+      "brut_hex": "96688ce4",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d78497/0",
+      "fr": "Division",
+      "brut_hex": "95aa97f4",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d784a1/0",
+      "fr": "Vol",
+      "brut_hex": "94f28d73",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d784ab/0",
+      "fr": "Entrave",
+      "brut_hex": "96578a51",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d784b5/0",
+      "fr": "Élément",
+      "brut_hex": "91ae90ab",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d784bf/0",
+      "fr": "Incident",
+      "brut_hex": "8341834e8356836683938367",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d784c9/0",
+      "fr": "Soins",
+      "brut_hex": "89f1959c",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d784d3/0",
+      "fr": "Boss terrestre",
+      "brut_hex": "8fac837b835895e08d73",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_chara.dtx/17d784dd/0",
+      "fr": "Boss volant",
+      "brut_hex": "8fac837b835894f28d73",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d340/0",
+      "fr": "Gigant le manchot",
+      "brut_hex": "90c7987282cc8b908f62834d834b83938367",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d341/0",
+      "fr": "Fenrir le loup d’argent",
+      "brut_hex": "8be2985482cc8b908f62837483468393838a838b",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d342/0",
+      "fr": "Ifrit l’ardent",
+      "brut_hex": "8edc944d82cc8b908f6283438374838a815b8367",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d343/0",
+      "fr": "Gilgamesh aux lames funestes",
+      "brut_hex": "8ba5906e82cc8b908f62834d838b834b8381836283568385",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d344/0",
+      "fr": "Gladion aux bras puissants",
+      "brut_hex": "8d8b987282cc8b908f62834f83898365834283498393",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d345/0",
+      "fr": "Shiva, reine des neiges",
+      "brut_hex": "955890e182cc8f9789a4835683948340",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d346/0",
+      "fr": "Vanargand, loup nocturne",
+      "brut_hex": "88c596e982cc9854839483408369838b834b83938368",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d347/0",
+      "fr": "Belzébuth, démon des brumes",
+      "brut_hex": "898c96b682cc88ab96828378838b835b83758375",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d348/0",
+      "fr": "Durga, bête de guerre impie",
+      "brut_hex": "947793bf82cc90ed8f6283688344838b834b815b",
+      "limite_px": 195,
+      "limite_lignes": 4
+    },
+    {
+      "id": "data/text/txt_menu.dtx/1823d349/0",
+      "fr": "Bahamut, dieu des géants",
+      "brut_hex": "8b908f62905f836f836e8380815b8367",
+      "limite_px": 195,
+      "limite_lignes": 4
+    }
+  ]
+}

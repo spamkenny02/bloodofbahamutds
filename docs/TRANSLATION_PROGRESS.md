@@ -1,11 +1,11 @@
-# Progression · Alpha 23
+# Progression · Alpha 24
 
 | Périmètre | Extrait | FR expérimental | Réinséré | Observé en jeu |
 | --- | ---: | ---: | ---: | ---: |
-| Slots DTX | 4 364 | 243 | 243 | 2 |
+| Slots DTX | 4 364 | 253 | 253 | 2 |
 | Champs événementiels | 2 490 | 18 | 18 | 1 |
 | Crédits non vides | 280 | 0 | 0 | 0 |
 
-261 entrées cumulées. Sur les seuls champs indexés, 5.57 % des slots DTX et 0,72 % des champs événementiels sont traduits. Restent 4121 slots DTX, 2 472 champs événementiels et 280 champs de crédits non vides. Des champs peuvent contenir des espaces, des marqueurs ou être vides.
+271 entrées cumulées. Sur les seuls champs indexés, 5.80 % des slots DTX et 0,72 % des champs événementiels sont traduits. Restent 4111 slots DTX, 2 472 champs événementiels et 280 champs de crédits non vides. Des champs peuvent contenir des espaces, des marqueurs ou être vides.
 
 Les trois observations proviennent d’Alpha 05 et ne valident pas le build actuel. Les essais en émulateur sont à la charge du mainteneur. Les images, exécutables et contenus non indexés restent à auditer ; la couverture globale du jeu est indéterminée.
