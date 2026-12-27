@@ -9,7 +9,7 @@ Version expérimentale française : **192 crédits relus**, dont 188 entrées co
 Utiliser la ROM japonaise CYJJ révision 00 de 64 Mio, CRC32 `1306A2ED`, SHA-256 `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`.
 
 ```powershell
-xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-123.xdelta fr-alpha-128.nds
+xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-128.xdelta fr-alpha-128.nds
 Get-FileHash -Algorithm SHA256 fr-alpha-128.nds
 ```
 
