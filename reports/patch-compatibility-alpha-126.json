@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "correctif": "Contour des glyphes accentués épaissi",
+  "patch_octets": 203117,
+  "patch_sha256": "46fc8acedf85ca7ee11db7feb4000078d1aa4ee078e7a3211db60fee99e87d4f",
+  "base_jp_crc32": "1306A2ED",
+  "cible_crc32": "139E0364",
+  "cible_sha256": "0f06cd9a85d6f6d201271fcf625b0c51974362a80355db7fdb8b862b02aa5389",
+  "glyphes_corriges": "àâäæçéèêëîïôöœùûüÿ et majuscules",
+  "marques": "grave aigu circonflexe tréma cédille",
+  "roundtrip": true
+}

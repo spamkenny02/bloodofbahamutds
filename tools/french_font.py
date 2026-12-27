@@ -35,8 +35,11 @@ BASES = {
     "Æ": ".########/#...#..../#...#..../########./#...#..../#...#..../#...#####",
     "Œ": ".###.####/#...#..../#...#..../#...####./#...#..../#...#..../.###.####",
 }
-MARKS = {"\u0300": (".#...", "..#.."), "\u0301": ("...#.", "..#.."),
-         "\u0302": ("..#..", ".#.#."), "\u0308": (".#.#.", ".....")}
+# Accents use thicker strokes so the DS text renderer gives them the same dark
+# edge as the connected body of the letter. Single diagonal pixels render as
+# isolated white dots in dialogue text.
+MARKS = {"\u0300": (".##..", "..##."), "\u0301": ("..##.", "...##"),
+         "\u0302": (".###.", "..#.."), "\u0308": (".##.#", ".....")}
 
 
 @dataclass(frozen=True)
@@ -84,7 +87,7 @@ def draw(char, width, height, size):
     rows[start:start + len(graphic)] = ["." + row for row in graphic]
     if marks:
         if marks[0] == "\u0327":
-            rows[10 + shift_y:12 + shift_y] = ["...#", "..#"]
+            rows[10 + shift_y:12 + shift_y] = ["..##", ".##."]
         else:
             top = start if base.isupper() else start + 2
             rows[top - 3:top - 1] = ["." + row for row in MARKS[marks[0]]]
