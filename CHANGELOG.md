@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 43
+
+52 textes pour titres de missions iii, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 42
 
 55 textes pour titres de missions ii, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
