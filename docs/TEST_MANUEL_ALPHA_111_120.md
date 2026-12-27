@@ -5,3 +5,4 @@
 | Version | Contrôles | Résultat |
 | --- | --- | --- |
 | Alpha 111 | Noms et descriptions, récit et missions du lot, accents, pages FF20, retours à la ligne, débordements horizontaux et verticaux, contrôles dynamiques | À vérifier |
+| Alpha 112 | Noms et descriptions, récit et missions du lot, accents, pages FF20, retours à la ligne, débordements horizontaux et verticaux, contrôles dynamiques | À vérifier |
