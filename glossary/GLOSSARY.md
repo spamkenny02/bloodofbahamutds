@@ -397,3 +397,8 @@ Alpha 85 — Protection et attaques spéciales
 Alpha 86 — Élixirs de butin et de rareté
 
 Élixir d’auto-vie ; Un élixir rassurant en cas de / mise hors de combat / accidentelle. ; Cordial draconique ; Un élixir qui permettrait de / ramasser du butin à / profusion. ; Élixir de rareté niv. 1 ; Un élixir qui permettrait / d’obtenir des matériaux rares. ; Élixir de rareté MAX ; Un élixir qui permettrait / d’obtenir des matériaux rares.. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 87 — Or et essences de synthèse
+
+Pépite d’or de géant ; Une pierre scintillante dont / les Draconiens raffoleraient. ; Essence de force ; Un cristal mystérieux qui / confère de la force à la / synthèse. ; Essence de feu ; Un cristal mystérieux qui / confère l’élément feu à la / synthèse. ; Essence de glace ; Un cristal mystérieux qui / confère l’élément glace à la / synthèse. ; Essence de foudre ; Un cristal mystérieux qui / confère l’élément foudre à la / synthèse. ; Essence de ténèbres ; Un cristal mystérieux qui / confère l’élément ténèbres à / la synthèse.. Choix provisoires à valider en contexte visuel.
