@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 69
+
+32 textes pour armes à feu et canons, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 68
 
 32 textes pour armes sacrées et premières armes à feu, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
