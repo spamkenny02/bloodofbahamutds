@@ -107,3 +107,15 @@ python tests/check_workspace.py jp.nds en.nds build/fr-alpha-100.nds 100
 ```
 
 L’aller-retour des 7 642 entrées est vérifié. Le catalogue complet reste local ; les limites de couverture restent applicables. Aucun test en émulateur effectué.
+
+## Mise à jour Alpha 110
+
+Exporter avec translations/alpha-110.json pour préremplir 2 763 traductions. Restent 2 397 entrées à traduire et 192 crédits à revoir.
+
+```powershell
+python tools/translation_workspace.py export jp.nds en.nds translations/alpha-110.json extracted/catalogue-complet-alpha110.json
+python tests/check_release.py 110 jp.nds build/fr-alpha-110.nds
+python tests/check_workspace.py jp.nds en.nds build/fr-alpha-110.nds 110
+```
+
+L’aller-retour des 7 642 entrées est vérifié. Le catalogue complet reste local ; les limites de couverture restent applicables. Aucun test en émulateur effectué.
