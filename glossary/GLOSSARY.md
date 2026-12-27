@@ -102,3 +102,8 @@ Alpha 26 — Crédits de création
 Alpha 27 — Crédits du récit et du son
 
 <FF17>Scénario ; <FF17>Direction des événements ; <FF17>Assistance au scénario ; <FF17>Conception du logo ; <FF17>Musique ; <FF17>Conception sonore ; <FF17>Gestion du projet ; <FF17>Assistance au projet ; <FF17>Coordination de localisation ; <FF17>Traduction anglaise ; <FF17>Remerciements. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 28 — Crédits techniques
+
+<FF17>Conception ; <FF17>Coordination ; <FF17>Coordination adjointe ; <FF17>Ingénierie technique ; <FF17>Assistance technique ; <FF17>Tests ; <FF17>Responsable ; <FF17>Responsable principal ; <FF17>Direction générale ; <FF17>Responsable. Choix provisoires à valider en contexte visuel.
