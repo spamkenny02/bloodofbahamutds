@@ -10,3 +10,4 @@ Fiche à renseigner par le mainteneur. Les tests automatiques ne valident pas la
 | Alpha 84 | Élixirs de ténèbres et du saint : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
 | Alpha 85 | Protection et attaques spéciales : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
 | Alpha 86 | Élixirs de butin et de rareté : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
+| Alpha 87 | Or et essences de synthèse : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |

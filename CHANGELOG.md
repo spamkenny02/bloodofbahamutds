@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 87
+
+12 textes pour or et essences de synthèse, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 86
 
 8 textes pour élixirs de butin et de rareté, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
