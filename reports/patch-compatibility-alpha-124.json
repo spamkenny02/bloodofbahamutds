@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "correctif": "Clavier français alphanumérique uniquement",
+  "patch_octets": 203122,
+  "patch_sha256": "2a9b81b810e3f6a51c561a20843c2d7b077d8af500275bd87ad5caba5d7ae22b",
+  "base_jp_crc32": "1306A2ED",
+  "cible_crc32": "8DB9CB4B",
+  "cible_sha256": "81433165670a88bfa934f7f1212ccd3154c829cb200300aa2ebac4ba1c61f2ad",
+  "entete_hex": "d6c3c40000",
+  "compresseur_secondaire": null,
+  "cellules_txt_input_total": 770,
+  "cellules_alphanumeriques_conservees": 88,
+  "cellules_japonaises_vidées": 687,
+  "onglet_actif": "AlphaNum.",
+  "autres_onglets_vidés": true
+}
