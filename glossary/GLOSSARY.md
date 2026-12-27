@@ -417,3 +417,8 @@ Alpha 89 — Matériaux de Fenrir
 Alpha 90 — Matériaux d’Ifrit I
 
 Âme d’Ifrit ; Le cristal de flammes intenses / qui brûle dans la poitrine / d’Ifrit. ; Œil d’Ifrit ; L’œil de la bête de feu, où / couve une braise au plus / profond. ; Cou d’Ifrit ; Un fragment d’armure du / cou, couvert de suie. ; Dos d’Ifrit ; Un précieux minerai formé à / une température extrême. ; Bras droit d’Ifrit ; Le bras droit de la bête de / feu, aux griffes qui déchirent / même l’acier. ; Bras gauche d’Ifrit ; Le bras gauche de la bête de / feu, qui réduit en cendres au / moindre contact. ; Nuque d’Ifrit ; Du sable des terres d’Ifrit. Il / chauffe quand on le frotte. ; Genou d’Ifrit ; Une poudre blanche et / brillante grattée sur le genou / d’Ifrit.. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 91 — Matériaux d’Ifrit II
+
+Ventre d’Ifrit ; Un fragment de la roche qui / couvre le ventre d’Ifrit. ; Avant-bras d’Ifrit ; Une plaque de roche où est / inscrite la recette de la / poudre explosive. ; Corne d’Ifrit ; Une corne rouge de chaleur / dont les éclats servent à / repousser le mal. ; Bombe d’Ifrit ; Une bombe portée à la taille, / bourrée de poudre explosive. ; Volcan d’Ifrit ; Un volcan actif sans fond / qui crache des flammes / intenses. ; Peau d’Ifrit ; La peau d’Ifrit. Attention : / elle peut s’enflammer / spontanément. ; Carapace d’Ifrit ; La carapace d’Ifrit, / excellente pour isoler et / conserver la chaleur. ; Armure d’Ifrit ; Une armure de roche spéciale / qui résiste à la chaleur du / corps d’Ifrit. ; Cendres d’Ifrit ; Des restes d’Ifrit consumés / par des flammes intenses.. Choix provisoires à valider en contexte visuel.
