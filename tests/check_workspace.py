@@ -6,6 +6,8 @@ import bahamut as b
 from translation_workspace import export,compile_catalog
 from build_localization import build
 from resource_audit import CREDITS,credit_rows
+from build_localization import encode
+import french_font
 
 def check(jp_path,en_path,target_path,version=30):
     root=Path(__file__).resolve().parents[1];jp,en,target=map(b.Rom,map(Path,(jp_path,en_path,target_path)))
@@ -15,10 +17,14 @@ def check(jp_path,en_path,target_path,version=30):
     assert len({r['id'] for r in catalog['entrees']})==7642
     compiled=compile_catalog(jp,catalog)
     assert {r['id']:r for r in compiled['edits']}=={r['id']:r for r in manifest['edits']}
+    assert compiled.get('credits_revus',[])==manifest.get('credits_revus',[])
     before=list(credit_rows(jp.file(CREDITS)));after=list(credit_rows(target.file(CREDITS)))
     assert len(jp.file(CREDITS))==len(target.file(CREDITS))
     assert all(a[:4]==z[:4] for a,z in zip(before,after))
-    assert sum(a[4]!=z[4] for a,z in zip(before,after))==(76 if version>=40 else 67)
+    source_credits={f'{CREDITS}/{slot}/{col}':raw for slot,col,_,_,raw,_ in before}
+    expected_credit_changes=sum(encode(row['fr'],True,french_font.CODES)[0]!=source_credits[row['id']]
+                                for row in manifest['edits'] if row['id'].startswith(CREDITS+'/'))
+    assert sum(a[4]!=z[4] for a,z in zip(before,after))==expected_credit_changes
     with tempfile.TemporaryDirectory() as tmp:
         out=Path(tmp)/'roundtrip.nds';build(jp,compiled,out);assert out.read_bytes()==target.data
         for mutation in ('duplicate','missing','source'):

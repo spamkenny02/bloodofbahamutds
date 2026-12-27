@@ -131,3 +131,15 @@ python tests/check_workspace.py jp.nds en.nds fr-alpha-120.nds 120
 ```
 
 Le catalogue complet reste local. `reports/relecture-alpha-120.json` expose les 2 397 entrées à relire sans publier le catalogue source complet. Les hauteurs ne sont pas validées.
+
+## Alpha 121 — crédits relus et conservés
+
+Le manifeste ajoute `credits_revus`, verrouillé aux octets et à l’empreinte des crédits JP. Le catalogue exporté conserve cette métadonnée et distingue `credit_revu_conserve` de `traduit`. La compilation rejette les relectures aux sources altérées, les doublons, une traduction manquante ou une modification d’un nom déclaré conservé.
+
+```powershell
+python tools/translation_workspace.py export jp.nds en.nds translations/alpha-121.json catalogue-complet-alpha121.json
+python tools/translation_workspace.py compile jp.nds catalogue-complet-alpha121.json manifeste-recompile.json
+python tests/check_alpha121_review.py jp.nds en.nds fr-alpha-121.nds
+```
+
+Les 188 champs relus conservés restent sans champ FR dans le catalogue et ne comptent pas comme nouvelles traductions. Toute décision nouvelle sur ces champs nécessite une mise à jour explicite de `credits_revus`. Le catalogue complet reste local.

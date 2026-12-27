@@ -10,6 +10,39 @@ UI_DPKS = ("data/ui/ui_eve/ui_eve.dpk", "data/ui/ui_nam/ui_nam_narc.dpk",
 CREDIT_LINKS = ("data/credit/credit.bsc", "data/ui/credit/credit.dcg")
 
 
+def validate_credit_reviews(rom, document):
+    """Lock reviewed credits to their source without counting preserved names as translations."""
+    reviews = document.get('credits_revus', [])
+    if not isinstance(reviews, list):
+        raise ValueError('credits_revus doit être une liste')
+    if not reviews:
+        return {}
+    source = {f'{CREDITS}/{slot}/{col}': raw
+              for slot, col, _, _, raw, _ in credit_rows(rom.file(CREDITS))}
+    edits = {row['id']: row for row in document.get('edits', [])}
+    result = {}
+    for row in reviews:
+        if not isinstance(row, dict):
+            raise ValueError('Un crédit relu doit être un objet')
+        identifier = row.get('id')
+        if identifier in result or identifier not in source:
+            raise ValueError('Crédit relu inconnu ou répété')
+        raw = source[identifier]
+        if row.get('brut_hex') != raw.hex() or row.get('source_sha256') != sha(raw):
+            raise ValueError('Source du crédit relu divergente')
+        decision = row.get('decision')
+        if decision == 'conserver_source':
+            if identifier in edits:
+                raise ValueError('Un crédit conservé ne doit pas être édité')
+        elif decision == 'traduire':
+            if identifier not in edits or edits[identifier]['fr'] != row.get('texte_revu'):
+                raise ValueError('Traduction du crédit relu divergente')
+        else:
+            raise ValueError('Décision de relecture de crédit inconnue')
+        result[identifier] = row
+    return result
+
+
 def credit_rows(data):
     count = u32(data, 0)
     if 4 + 0x210 * count != len(data):

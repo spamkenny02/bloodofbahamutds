@@ -597,3 +597,7 @@ Le test check_workspace.py Alpha 110 passe : 7 642 sources, catalogue vers manif
 ## Alpha 120
 
 5160 entrées du manifeste vérifiées : sources et contrôles préservés, champs non modifiés identiques, conservation du cumul, reconstruction déterministe et patch réappliqué identique. Les 2397 nouvelles entrées depuis Alpha 110 sont provisoires et leur hauteur n’est pas validée. Voir ALPHA_120.md.
+
+## Alpha 121
+
+check_alpha121_review.py, check_release.py 121 et check_workspace.py 121 passent. Les 188 crédits conservés restent identiques octet pour octet. Sources et décisions de relecture incohérentes, doublons, conflits de crédits et débordements sont refusés. Les 164 champs d’objets respectent les budgets d’une ligne pour le nom et quatre lignes pour la description. Le catalogue Alpha 120 passe aussi avec les outils mis à jour. Patch réappliqué identique. Aucun essai en émulateur.

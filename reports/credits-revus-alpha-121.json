@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "data/text/credit.bst/2/0",
+    "brut_hex": "826c828f8294828f828d829581408273828f8292828982998281828d8281",
+    "source_sha256": "889e28c0a6fc84d03a71933e6a14177fcd03ae1c14b4eed100e8d00cff8f8e9b",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Motomu Toriyama",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/3/0",
+    "brut_hex": "82738281828b8281828e8281829282898140826882938288828982998281828d8281",
+    "source_sha256": "df2162dfc6fff06ec7f7f560ecccfb4e45481bd842ea0764a51e495fed61cbab",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Takanari Ishiyama",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/7/0",
+    "brut_hex": "826a82818294829382958299828f829382888289814082788281828d8281828b8289",
+    "source_sha256": "ea527d42b60da5cd9df66e37a0c74842fdb586e52e2bc696fb9abead74a7048f",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Katsuyoshi Yamaki",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/8/0",
+    "brut_hex": "8169827382678268826d826a814081958140826582648264826b81408268828e82838144816a",
+    "source_sha256": "226d8786b082e6effbd2ea95ab64a28e6b753a14a8f3b31826e9a2e8a6a77815",
+    "decision": "conserver_source",
+    "categorie": "entreprise",
+    "texte_revu": "(THINK & FEEL Inc.)",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/12/0",
+    "brut_hex": "8278828f82938295828b8285814082658295828a8289828d828f8294828f",
+    "source_sha256": "5396b7a6da6342bfd43532c9506eac941a9c9466fc5021903b245fddca7dccad",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yosuke Fujimoto",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/13/0",
+    "brut_hex": "8169827382678268826d826a814081958140826582648264826b81408268828e82838144816a",
+    "source_sha256": "226d8786b082e6effbd2ea95ab64a28e6b753a14a8f3b31826e9a2e8a6a77815",
+    "decision": "conserver_source",
+    "categorie": "entreprise",
+    "texte_revu": "(THINK & FEEL Inc.)",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/17/0",
+    "brut_hex": "826082898292828981408278828f829382888289828f828b8281",
+    "source_sha256": "e4ce5b0796876f43842b100b210173a4f6131e4ba2755e04d80c1e79d8177c81",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Airi Yoshioka",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/21/0",
+    "brut_hex": "8273828f82938288828982948281828b82818140826c828182948293829582848281",
+    "source_sha256": "b844c00ca0819319c96a96637a9b26469c2ef7edc984a8385e6784e7ab0e6e1c",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Toshitaka Matsuda",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/25/0",
+    "brut_hex": "82728288828f8140826e828b8281828d829582928281",
+    "source_sha256": "a025d3c07f1764efe3dfc3f8648e2c53a4534cef4d7236ea388b01a8611a02a7",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Sho Okamura",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/29/0",
+    "brut_hex": "826a82898299828f82868295828d82898140826a82818294828f",
+    "source_sha256": "35b8a238abc671194b90b45d06dba4d9ed5c0bb659b0d96890d566f783efc141",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Kiyofumi Kato",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/33/0",
+    "brut_hex": "826d8281828f8293828882898140826c8289829a829582948281",
+    "source_sha256": "a5fc1eec0c19ed10db1e7f178e8d71cca652b8d539383e0ec468f1a5207f6ac6",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Naoshi Mizuta",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/37/0",
+    "brut_hex": "ff16827382678268826d826a814081958140826582648264826b81408268828e82838144",
+    "source_sha256": "aae1b26645b538787e5b54334e77cc19c6017ce6c9f2e640d5f07c22723f8410",
+    "decision": "conserver_source",
+    "categorie": "entreprise",
+    "texte_revu": "<FF16>THINK & FEEL Inc.",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/40/0",
+    "brut_hex": "826a82818294829382958299828f829382888289814082788281828d8281828b8289",
+    "source_sha256": "ea527d42b60da5cd9df66e37a0c74842fdb586e52e2bc696fb9abead74a7048f",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Katsuyoshi Yamaki",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/43/0",
+    "brut_hex": "8278828f82938295828b8285814082658295828a8289828d828f8294828f",
+    "source_sha256": "5396b7a6da6342bfd43532c9506eac941a9c9466fc5021903b245fddca7dccad",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yosuke Fujimoto",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/46/0",
+    "brut_hex": "82718299828f82938295828b82858140826a8289828d829582928281",
+    "source_sha256": "4005b1b6f873e7b4d695c5a4d16aaf7ed9940adb36eff56a38b691a4e50fc124",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Ryosuke Kimura",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/48/0",
+    "brut_hex": "8263828182898287828f8140826a828f828882938281828b8281",
+    "source_sha256": "ae1d2cdda583ea1d325985a36f0efdf291ebfaa0d856c5eb45d89b1ce66da7cd",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Daigo Kohsaka",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/49/0",
+    "brut_hex": "8169826882848285828181408290828f8283828b8285829481408262828f81448143826b829482848144816a",
+    "source_sha256": "ece43a03ef86ba0293d29531eecc2b60ce3bd6d2fe97be995800bce0e6b77da0",
+    "decision": "conserver_source",
+    "categorie": "entreprise",
+    "texte_revu": "(Idea pocket Co.,Ltd.)",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/52/0",
+    "brut_hex": "826c82818293828182888289828b828f8140826d8281828b8281828d829582928281",
+    "source_sha256": "1888b23d89e4648224b2e74e2417728f4251c95bb2ea0b312f7ecc1f48fdeb39",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Masahiko Nakamura",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/55/0",
+    "brut_hex": "82678281828e82818285814082738281828e8281828b8281",
+    "source_sha256": "18bcc5fa0c759c0bb88d1d6e36a57379a26baef01ff7aa0023f7800cbce644a5",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Hanae Tanaka",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/56/0",
+    "brut_hex": "826782898292828f828e828f828282958140826082828285",
+    "source_sha256": "8ee09ee6a01f55fca829c826a0e902e10749e273a15db02e3f02f9de90fcbf4d",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Hironobu Abe",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/57/0",
+    "brut_hex": "826d828f8282829582888289828b828f8140826e8288828e8289829382888289",
+    "source_sha256": "2e1b3eadb9b7052fb5ea5b4665e8e72f4f920991a1c791ce64c5e23b4de4fa86",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Nobuhiko Ohnishi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/58/0",
+    "brut_hex": "826a8281829a8295828b82898140826a8281828e8285828b828f",
+    "source_sha256": "990943b7bf92826c28ed51d4b1d9b26c40777f1d5958663a83858ce9b08beb28",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Kazuki Kaneko",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/59/0",
+    "brut_hex": "826a8281829482938295828e828f829282898140826e8287828182978281",
+    "source_sha256": "a0777e5bd86fd7937a75e2441299a69af1f1d914f5747593de373d051b770faa",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Katsunori Ogawa",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/62/0",
+    "brut_hex": "8278828f829582938295828b82858140826a8281829382888289829782818282828182928281",
+    "source_sha256": "5190f6f420ddf99d1e86be6197fb8f83ae227169287efb56609e515d4429dadd",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yousuke Kashiwabara",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/63/0",
+    "brut_hex": "826c8281829382818293828882898140826a828f82938285828b8289",
+    "source_sha256": "d96c14d57b1bcd645a7eb4a8d297b039748a6c6ebf8a74027a26cfc30a24cc10",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Masashi Koseki",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/64/0",
+    "brut_hex": "826d828f8282829582998295828b8289814082608293828f",
+    "source_sha256": "b49ba96f4fc92e1c25d96ec87faf37dd17d84f16361db4d2b588ee4b0a8cef8f",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Nobuyuki Aso",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/65/0",
+    "brut_hex": "8278829582938295828b82858140826e8287829582928281",
+    "source_sha256": "913d8c8b8b7a0c5e36ca3067a62539db979e0107f30c6d89351a545205f710b8",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yusuke Ogura",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/68/0",
+    "brut_hex": "8278829582898283828882898140826c8281828e82848281",
+    "source_sha256": "24f649e3da92372540398f373b35d4d62b097289e4563cca3306ae2d3ac41d20",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yuichi Manda",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/69/0",
+    "brut_hex": "8260828b8289828882898292828f8140826e828b8289",
+    "source_sha256": "d0ffa8dae3a78e1024ba7d6566d9f6ca5b9806678f75bc66305efd7ee2db635f",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Akihiro Oki",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/71/0",
+    "brut_hex": "826782898292828f82948281828b82818140826a828f8289829a8295828d8289",
+    "source_sha256": "534eb3c9dfbfe800dc121002bae4cdfaf71c4711b5213a8e93d7660a2b4912fc",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Hirotaka Koizumi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/72/0",
+    "brut_hex": "826a82898299828f828882818292829581408276828182948281828e828182828285",
+    "source_sha256": "cdcb7e880e987ff36fc8fb7ae41d5a1b9b0ef1a97cb498903e4c25044dd3d132",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Kiyoharu Watanabe",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/73/0",
+    "brut_hex": "8278829582938295828b82858140826c828f82928289828e828f",
+    "source_sha256": "a5b1138ba32775c75429c4a16c1f894eb11b4b88b28802fc3ef868005a1ede29",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yusuke Morino",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/74/0",
+    "brut_hex": "826d8281829482938295828d8289814082738281828e8281828b8281",
+    "source_sha256": "2dd246f030c4409c1bf47c473c65afc4ea0249f193c6ee689745323a0423ec91",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Natsumi Tanaka",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/75/0",
+    "brut_hex": "826c8289828b8281828b828f8140826a8289828b8295828382888289",
+    "source_sha256": "4534f77b4947417886bc29f1a6a88ddebaed89aa276c00fcbc88f194d4d440a5",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Mikako Kikuchi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/76/0",
+    "brut_hex": "8273828f828d828f828b82818140827282958287828982998281828d8281",
+    "source_sha256": "c85e4ebc0fb0a7cce46d6e3f0119f595d4650d1ded52fde08e139e0d43371136",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Tomoka Sugiyama",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/77/0",
+    "brut_hex": "8169826382898287828982948281828c81408276828f8292828b829381408264828e829482858292829482818289828e828d8285828e829481408268828e82838144816a",
+    "source_sha256": "63b05771c52b80ed55ac71353b2350695413dd2d0ebc1e0bdb2b4b842dcb14c8",
+    "decision": "conserver_source",
+    "categorie": "entreprise",
+    "texte_revu": "(Digital Works Entertainment Inc.)",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/80/0",
+    "brut_hex": "82728288828f82898283828882898292828f81408278828f828b828f82998281828d8281",
+    "source_sha256": "06f7e6c1c628f80b115c9fab29b8cbfef602afac26398434c51981d6f36e0327",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Shoichiro Yokoyama",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/83/0",
+    "brut_hex": "827882958295828b82898140827282888289829282818294828f82928289",
+    "source_sha256": "046ee8ecdfe1ef64ddca183a9bf3cdf81f3b300b736e20e021e5c6bf557ae297",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yuuki Shiratori",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/84/0",
+    "brut_hex": "826a828f8295828a82898140827482838288828982998281828d8281",
+    "source_sha256": "240750a5e569e25d03b8478b1e2380ca38842d6b0cdd76b86f3c0e1437986d65",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Kouji Uchiyama",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/85/0",
+    "brut_hex": "8260828d828981408264829a828182978281",
+    "source_sha256": "aa010a3884056fc3d641f7f29557894eaf4f614e9b7b081af56fd7d337cbf131",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Ami Ezawa",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/86/0",
+    "brut_hex": "826d8281828d8289814082738281828b828182938281828b8289",
+    "source_sha256": "f5320d1c78686408bcf7f05c93b99a527571b7b02511e87f01976b013430ec45",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Nami Takasaki",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/88/0",
+    "brut_hex": "8273828f828d828f828e828f829282898140827282818294828f",
+    "source_sha256": "78597c02ad3cad715088e2e140adebd11c33677b6c6c5082c8e34df6c2ec22f1",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Tomonori Sato",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/89/0",
+    "brut_hex": "82678289828482858294828f81408272828f828e8285",
+    "source_sha256": "46b53c8b8ece388d37ee4e22c7daa3b0d56d2b38da54dd65e8af80d13c778a5d",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Hideto Sone",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/90/0",
+    "brut_hex": "82738281828b8285828882898292828f8140826d8289829382888289828b828182978281",
+    "source_sha256": "9b557b13c4d21fa3ffd48ab356c054a134b08ba93fc7022aa2a093dce30cbbc8",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Takehiro Nishikawa",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/91/0",
+    "brut_hex": "826082998295828d828981408268828d8281828e8289829382888289",
+    "source_sha256": "cdfd0d7de6f60fcd50151d83df3872a8a985ddd889a07deeb9e8bfdeb1a8b2b5",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Ayumi Imanishi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/92/0",
+    "brut_hex": "816982768289828e8284829381448283828f816a",
+    "source_sha256": "c724932f77440fea5c83441d9f26177d564a685a1ac9746cde4992a1bd1974c6",
+    "decision": "conserver_source",
+    "categorie": "entreprise",
+    "texte_revu": "(Winds.co)",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/95/0",
+    "brut_hex": "826d828f82928289828b828f814082788281828d8281829a8281828b8289",
+    "source_sha256": "4d22e658a47ceb1569490495a995730dd6f8ac4ec337e10093dace7a7e2a9874",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Noriko Yamazaki",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/99/0",
+    "brut_hex": "ff1682728270827482608271826481408264826d8268827781408262826e814481438140826b827382638144",
+    "source_sha256": "a3288b48adb2b7985cbd20f0c8de2ef6dbd2cbfaccda06203057fcabab7ddd1c",
+    "decision": "conserver_source",
+    "categorie": "entreprise",
+    "texte_revu": "<FF16>SQUARE ENIX CO., LTD.",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/102/0",
+    "brut_hex": "826c828f8294828f828d829581408273828f8292828982998281828d8281",
+    "source_sha256": "889e28c0a6fc84d03a71933e6a14177fcd03ae1c14b4eed100e8d00cff8f8e9b",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Motomu Toriyama",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/105/0",
+    "brut_hex": "82738281828b8281828e8281829282898140826882938288828982998281828d8281",
+    "source_sha256": "df2162dfc6fff06ec7f7f560ecccfb4e45481bd842ea0764a51e495fed61cbab",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Takanari Ishiyama",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/108/0",
+    "brut_hex": "82658295828b8289828b828f814082728285828b8289828e8285",
+    "source_sha256": "999e4418197b7ece844f94cb0a1ccc06f752a8b113b0ffc2b4ddb31aaf95463c",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Fukiko Sekine",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/112/0",
+    "brut_hex": "8273828f82938288828982948281828b82818140826c828182948293829582848281",
+    "source_sha256": "b844c00ca0819319c96a96637a9b26469c2ef7edc984a8385e6784e7ab0e6e1c",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Toshitaka Matsuda",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/118/0",
+    "brut_hex": "826d8281828f8293828882898140826c8289829a829582948281",
+    "source_sha256": "a5fc1eec0c19ed10db1e7f178e8d71cca652b8d539383e0ec468f1a5207f6ac6",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Naoshi Mizuta",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/121/0",
+    "brut_hex": "826a8285828e82898283828882898140826c8289828b828f82938288828982828281",
+    "source_sha256": "7a05ce5000a1d7e871fbb04ca8baf9c589f2dff783c31c2daeaa64ec2adc891f",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Kenichi Mikoshiba",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/124/0",
+    "brut_hex": "826c8281829382818293828882898140826a8289829482818287828182978281",
+    "source_sha256": "23cc083ad7537c68f3cae49dbae60c370e6f9435aafe87096c45063911563cd2",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Masashi Kitagawa",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/127/0",
+    "brut_hex": "827282818285828b828f8140826a8281828e8281829a828182978281",
+    "source_sha256": "f12067f26a75a9cbd7fa242b8b5db07c05237d66a20ff9c4e0dfb5712bbc5efc",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Saeko Kanazawa",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/128/0",
+    "brut_hex": "826a8281829a8295828b8289814082678281828d8281828d828f8294828f",
+    "source_sha256": "9368e651abbf7b56419e8ae12ec4bbedf808d6492015c29b397a2e561fe31cee",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Kazuki Hamamoto",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/134/0",
+    "brut_hex": "826a8281829a82958299828f8293828882898140827382818293828882898292828f",
+    "source_sha256": "0b38802b049b3eadc31ab127496a18a962a9469b0fe47f489917ebd973317bfe",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Kazuyoshi Tashiro",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/135/0",
+    "brut_hex": "827282818294828f828b828f8140826a828f828e8284828f",
+    "source_sha256": "08beda0bfee070a63fcaad665dfbdb7522cec3b14dc5f72d33da77d0f9cc9649",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Satoko Kondo",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/138/0",
+    "brut_hex": "82638281828e81408268828e828f82958285",
+    "source_sha256": "217f2c5dc1a3fbaf3f410b8e3799f06b3731d79640293fcd23430dc977b45e61",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Dan Inoue",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": true
+  },
+  {
+    "id": "data/text/credit.bst/141/0",
+    "brut_hex": "8260829a8289829a814082678289828e828f82938288828982948281",
+    "source_sha256": "0efef37d8d802f7e785ea2f5d4116dba4e3253fb865ec665d3b8b13d49a8906c",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Aziz Hinoshita",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": true
+  },
+  {
+    "id": "data/text/credit.bst/141/1",
+    "brut_hex": "82648292828982838140826582858294829482858292828d8281828e",
+    "source_sha256": "30d72e8bc2c5539ff05f0cb6de6ed526bf331485c4687f6ad8ee96c07f55750e",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Eric Fetterman",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": true
+  },
+  {
+    "id": "data/text/credit.bst/142/0",
+    "brut_hex": "826a8285828e8140826f8289828e8299828f8290829582938281829282858292828b",
+    "source_sha256": "cbf70914810996e7668530703713355442c483490d13652c333fa45f924c6e35",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Ken Pinyopusarerk",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": true
+  },
+  {
+    "id": "data/text/credit.bst/142/1",
+    "brut_hex": "826482968285814082628288828182958296828982928285",
+    "source_sha256": "161ee7f113dd8f22053b43343d367826b44eb0e53c3b3dcf7f12f0e4c1669ed9",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Eve Chauvire",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": true
+  },
+  {
+    "id": "data/text/credit.bst/143/0",
+    "brut_hex": "826b8281829582928285828e8294814082728281829582948289828582928285",
+    "source_sha256": "2765c68c7389e5e500d491a148da8cff88b109622f0a3413361d995f7c6a1ad1",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Laurent Sautiere",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": true
+  },
+  {
+    "id": "data/text/credit.bst/143/1",
+    "brut_hex": "8273828f828d81408272828c828182948294828582928299",
+    "source_sha256": "15fa425c7325f5d3d31b49c245f62473262e94acdbc425b33d9ef51475e693e0",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Tom Slattery",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": true
+  },
+  {
+    "id": "data/text/credit.bst/144/0",
+    "brut_hex": "8278828f829382888289829982818140826782898292828f82888281828d8281",
+    "source_sha256": "c4d745a84353cef48e6939b2b7f5599a9f7d106e9affcdadf854cfc3053cc4b7",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yoshiya Hirohama",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": true
+  },
+  {
+    "id": "data/text/credit.bst/144/1",
+    "brut_hex": "8271828f82828289828e8140826a828f82848281828982928281",
+    "source_sha256": "66250102bbb94047d736771081362a2e2913ad4289dc911459c649779600127f",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Robin Kodaira",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": true
+  },
+  {
+    "id": "data/text/credit.bst/145/0",
+    "brut_hex": "826282888292828982938294828f82908288828582928140826c81448140826a8285828e828e828582848299",
+    "source_sha256": "a06c1adac72dc8a3b4e698d9fb8a5e139824c7aec7298b509800e201e91b6b4a",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Christopher M. Kennedy",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": true
+  },
+  {
+    "id": "data/text/credit.bst/151/0",
+    "brut_hex": "8269828f828a828981408267828182998281829382888289",
+    "source_sha256": "ee5e95394bb42879edb10673cd869779bcc7dab9e80c5133f28c99e47233065e",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Joji Hayashi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/154/0",
+    "brut_hex": "8273828f828d828f828b8281829a82958140826d828182878281828d828f82928289",
+    "source_sha256": "f2ad050a9fb821912191a176e59c09c12a8b53254fa5a09425dbf6382d9ede85",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Tomokazu Nagamori",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/157/0",
+    "brut_hex": "826c82898283828882898294828f829382888289814082678281828d828182938281828b8289",
+    "source_sha256": "db48c76cea6d67e3ad21d0686794cc5240ec4c32986f4872db40710f60e22e6c",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Michitoshi Hamasaki",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/158/0",
+    "brut_hex": "82738281828b8281829382888289814082788281828d828182848281",
+    "source_sha256": "268aaaf76b969b41242381f7a8d373a90143478103fd2a892cde3ae7390b4fa0",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Takashi Yamada",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/159/0",
+    "brut_hex": "826c828182898140826a829582928281828d8289829482938295",
+    "source_sha256": "5f5979e45fb38754d559c606b72f407c7a42608934eb33cb078793138c1c977b",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Mai Kuramitsu",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/162/0",
+    "brut_hex": "826a8281829a8295829982818140826e828b8281828d828f8294828f",
+    "source_sha256": "bfdcb125e8279226647eccf78b32ae0e0c7376aad8b6e06710b9cfcca2c821fc",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Kazuya Okamoto",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/163/0",
+    "brut_hex": "8273828f828d828f828882898294828f8140826a828f8288828e828f",
+    "source_sha256": "56ccf23c424bd3dce16c2bb60b4fccfe90ba81dfb66be5d56c738c037b34b8f8",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Tomohito Kohno",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/164/0",
+    "brut_hex": "8273828f829382888289828d828982948293829581408274828d8285829a828182978281",
+    "source_sha256": "9dabde7a9d98d9b36ed4a4876b12651e05b37b6c87e20b3dd136e38b26454bc4",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Toshimitsu Umezawa",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/167/0",
+    "brut_hex": "8273828182848281828882898292828f8140826a8281828e8285828b828f",
+    "source_sha256": "f1c94d835289102b7ecae87af0811e44dd64925a2f52387963bc0e0d32f0a7e2",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Tadahiro Kaneko",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/168/0",
+    "brut_hex": "827282888289828e829982818140827382938295828b8289828f828b8281",
+    "source_sha256": "f3a4e074b1ee23bdd819576d11c3cf00d894ace0ddc52298266a40f093608fd3",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Shinya Tsukioka",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/171/0",
+    "brut_hex": "826d8281828f82868295828d828981408260828d8281829482938295",
+    "source_sha256": "d7f7a17abc0c4ed0752fe2b3ef33613806d13242f02def6b423082e2af1f52c6",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Naofumi Amatsu",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/171/1",
+    "brut_hex": "826c8289828e8281828d8289814082718299828f829582948281",
+    "source_sha256": "a584a3beb97615198178415b39bd11e0a0b5ebeb50edd3159d9fd8752e7c5f24",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Minami Ryouta",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/172/0",
+    "brut_hex": "8260828b8289829282818140826a828982948281828d829582928281",
+    "source_sha256": "69a990fc45982660af8376be74ef8b19bd436c18aa5f359e839c0f7b4471f64e",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Akira Kitamura",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/172/1",
+    "brut_hex": "826782898284828582868295828d8289814082728281828b8281828d8281",
+    "source_sha256": "6cd0c6e093f0272c14e2c053faf230fba9983554794c07426791c0146e111a8b",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Hidefumi Sakama",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/173/0",
+    "brut_hex": "826782898292828f828b82898140826a8299828f828e828f",
+    "source_sha256": "482e68bd3661ee0b566e72aec5d2083c05ebb2b1e55fad261951e03c416c94e1",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Hiroki Kyono",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/173/1",
+    "brut_hex": "8260828b8289829282818140826c8289828e82818287828182978281",
+    "source_sha256": "f866393dc24178f1d5c97f0ef913c8d18a1c606a16f2a5f2d0eed195675f197d",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Akira Minagawa",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/174/0",
+    "brut_hex": "8278829582948281814082728288828982978281",
+    "source_sha256": "176050dc1d6acdf998030f624ba821f5b058f1825f91c2dc9948080645208bde",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yuta Shiwa",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/174/1",
+    "brut_hex": "8260828b8289828e828182928289814082658295828b829582848281",
+    "source_sha256": "bd9d35c4f0af53836b35647e251e77f3b585ee367dc2eceb535a5958b23c148d",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Akinari Fukuda",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/175/0",
+    "brut_hex": "82698295828e8140826e828b8281829a8281828b8289",
+    "source_sha256": "6bd599c748ac93fa15b5683e271060127057af16344a61ad624eb68940579dbd",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Jun Okazaki",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/175/1",
+    "brut_hex": "826d8281829482938295828d8289814082728295829a8295828b8289",
+    "source_sha256": "e4f7d80762661faa5049ba352f377788b7ee9b94afac3d172af9d0176c2d6564",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Natsumi Suzuki",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/176/0",
+    "brut_hex": "826a8295828d8289828b828f81408261828182828281",
+    "source_sha256": "ec957e2b6c76bde7e7619363f32c84d6aab70ee3277889121a5fb9282ff56499",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Kumiko Baba",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/176/1",
+    "brut_hex": "82718299828f828b828f8140826a828f82878281",
+    "source_sha256": "d71e67e5e25616840318c7e554bd3a8d7044bd8e4371eba699db150e48fd70d1",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Ryoko Koga",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/177/0",
+    "brut_hex": "82658295828d8289828882898292828f814082688288828182928281",
+    "source_sha256": "231363583eff2e5aade4c5a9efac5bb322e4277a68e02f99e001ab97bf4986f4",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Fumihiro Ihara",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/177/1",
+    "brut_hex": "827282888289828e82898283828882898140826e828882948281",
+    "source_sha256": "b0775f890a370ce432d2b87a67808582fa815c5b2fdcc45a3ea337d91878e090",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Shinichi Ohta",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/178/0",
+    "brut_hex": "82698295828e82898283828882898140826c8289829982818287828182978281",
+    "source_sha256": "6393fbfae2a8b8c3e4e42bdd7da564dbd1e2c19bc983d2ae6b057e66c8e1ca6c",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Junichi Miyagawa",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/178/1",
+    "brut_hex": "82718289829382818140826d828182878281828e8295828d8281",
+    "source_sha256": "04b586eb6145b8b34932bb247d67a8e29c4830d45309b2c5ecba6ffe8da33a60",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Risa Naganuma",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/179/0",
+    "brut_hex": "8278828f82938295828b82858140826a828f8282828182998281829382888289",
+    "source_sha256": "da78c3aba1defda00cc92389ba3829ab62b2f89557f5c478c1668d43baa95a28",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yosuke Kobayashi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/179/1",
+    "brut_hex": "8266828f82888288828f814082728281828b8295828d8281",
+    "source_sha256": "0fe22aac28d34e86a2941d2131be7565db73d9c68e63967a829051fd03ade92d",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Gohho Sakuma",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/180/0",
+    "brut_hex": "8278828f829382888289828b828f814082738281828b828182888281829382888289",
+    "source_sha256": "7966e08f088819bd1100c89aef483a23828c579158d795a05fb0113890f3a0e2",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yoshiko Takahashi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/180/1",
+    "brut_hex": "82788295829582938295828b828581408278828f82938288828982848281",
+    "source_sha256": "5f471e7ef53e2d0625215870dcf27a50c275b556ceb74f51858d4bdc7a862331",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yuusuke Yoshida",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/181/0",
+    "brut_hex": "82788295829482818292828f8140826d8281828782818294828f828d828f",
+    "source_sha256": "c64eb860d6d9bdd930ff454f736bd9709a7097ee88032826dab1fa275414e129",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yutaro Nagatomo",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/181/1",
+    "brut_hex": "8278829582948281828b82818140826e828782898288828182928281",
+    "source_sha256": "e2686d9bab6a1fde0247f16146c0580c8eb6db626acfc5a87fc3ce9d52f874b0",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yutaka Ogihara",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/182/0",
+    "brut_hex": "8278828f82938288828982998295828b8289814082738281828b828182888281829382888289",
+    "source_sha256": "806ccfcfe825eb94df64c766903675beb6859f884fd072c1701ac2b970c6bd8e",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yoshiyuki Takahashi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/183/0",
+    "brut_hex": "82738281828b828182998295828b82898140826d8281828b8281828d829582928281",
+    "source_sha256": "90c02ec03e6dfc49e05218ac75a43a951309c8a5a23415144e0e05401091abed",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Takayuki Nakamura",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/184/0",
+    "brut_hex": "826a8285828e82898283828882898140826a828182978281828d829582928281",
+    "source_sha256": "af4e8ca59b7fd60e1c29f3a6a21ff6197d1ee9d363e55b622cff95e3e0fb4d1e",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Kenichi Kawamura",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/186/0",
+    "brut_hex": "814081638260828e8284814082738288828581408264828e8294828982928285814082708260814082728294828182868286",
+    "source_sha256": "722f0b77846f5a7896b17632ff5c5a6f69620687f1355b5dbf7052b8c2d34beb",
+    "decision": "traduire",
+    "categorie": "mention",
+    "texte_revu": "…et toute l’équipe qualité",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/189/0",
+    "brut_hex": "826782898284828582998295828b82898140826a82818294828f",
+    "source_sha256": "0a5d0d0a0e72a58fea5f59dd3f7ee708049f0da99ea80da7d1f65cf510385c32",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Hideyuki Kato",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/192/0",
+    "brut_hex": "82788295828b8289828882898292828f81408272828882898282829582998281",
+    "source_sha256": "58170e1583a198a2c0cf997685f13d592f0f04359b3f347a8c0d812f7fd7a2f0",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yukihiro Shibuya",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/195/0",
+    "brut_hex": "826a828f828a8289814082788281828d828182938288828982948281",
+    "source_sha256": "a36c9d6d049411465d8e7295b17af32bcd52f8bf819ecf9724a831e28b3f5dcb",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Koji Yamashita",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/201/0",
+    "brut_hex": "8273828f829382888289828f8140826c82958292828f8295828382888289",
+    "source_sha256": "bb70891b3da164eda4e4ebf3ce1aabe34c545fda222f59144f5b42c78e679647",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Toshio Murouchi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/204/0",
+    "brut_hex": "82728288828f82938281828b8295814082738281828b82818282828182998281829382888289",
+    "source_sha256": "7edb42cc88b6652aa0d7f14a5b728d4d83879d9ddee5959875d3c4afecde08d0",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Shosaku Takabayashi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/207/0",
+    "brut_hex": "8278828f829382888289828e828f82928289814082728295829a8295828b8289",
+    "source_sha256": "9ddf71938d38a76840f404876f6c6a7d8b34934e4f93d3224a0027f4c49ab59c",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yoshinori Suzuki",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/210/0",
+    "brut_hex": "827182998295828a82898140826a82958284828f",
+    "source_sha256": "6db9fc4209e006c2ee47391f1a47ff9a047508f69521782f4458c9bd7949eb62",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Ryuji Kudo",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/211/0",
+    "brut_hex": "82738281828b82858293828882898140826a82818294828f",
+    "source_sha256": "fd2b13d467c152df8c4ca09548640658f86e8f8fa048c3c9b8af02e292911980",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Takeshi Kato",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/212/0",
+    "brut_hex": "826a8281829a8295828882898294828f81408273828182828295828382888289",
+    "source_sha256": "cad4e2c306957a24670dcb09313dc5ffea059e276c2d854a4fb126a7cb7eb877",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Kazuhito Tabuchi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/213/0",
+    "brut_hex": "826d82818294829382958299828f814082738281828b828182848281",
+    "source_sha256": "f74832c4a6ad750ec1501d2a39fa944b905c2bf70bab76294b8cbb86c259850c",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Natsuyo Takada",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/215/0",
+    "brut_hex": "814081638260828e828481408260828c828c81408272829582908290828f82928294814082728294828182868286",
+    "source_sha256": "58f9f9465bbeb3fcaaae488d0ed9cf71223988abad981fa0d6439c815a68815f",
+    "decision": "traduire",
+    "categorie": "mention",
+    "texte_revu": "…et toute l’équipe de soutien",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/221/0",
+    "brut_hex": "827282958285828b828f8140826a828f828782818289",
+    "source_sha256": "e7fc26bf0ee1fde7008f61b2ba028221b9da48ccc4f45ab32b1eb4000c41cf06",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Sueko Kogai",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/222/0",
+    "brut_hex": "827182858289828b828f8140826a828f828e8284828f",
+    "source_sha256": "1fc71f2dbfe990d3ab1a03f47f714cb806732e60756e3840294f10aa489bb0f9",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Reiko Kondo",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/225/0",
+    "brut_hex": "826c82818293828182938288828981408267828982928281828d8281829482938295",
+    "source_sha256": "b093b8eedaa3d6ac6ed31598357c75cd08cf021d3b7088cfa3f5b27b106b4f77",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Masashi Hiramatsu",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/231/0",
+    "brut_hex": "826c8281828b8289828b828f8140826a828982948281828d829582928281",
+    "source_sha256": "eff072b64d20372f067d35437f69c8809c92ea8d33c59367172332f738505fc9",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Makiko Kitamura",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/232/0",
+    "brut_hex": "826782898292828f8293828882898140826782818292828182848281",
+    "source_sha256": "c9e53a7739eef4b015d4b282c453fc566276bebcbf29aa8d49e52ea22627be9d",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Hiroshi Harada",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/238/0",
+    "brut_hex": "827282888289828e828a8289814082678281829382888289828d828f8294828f",
+    "source_sha256": "d754e1c0aaf6f1262453cb7b8576c421e11240ac0df1399426ab0e3a49ca6a23",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Shinji Hashimoto",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/241/0",
+    "brut_hex": "8273828f828d828f8299828f8293828882898140826e828f82938281828b8289",
+    "source_sha256": "897fa6e1392888ce42e902a74cdbea3ef3b516c959d98d610a9b80b84c58dbd9",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Tomoyoshi Oosaki",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/244/0",
+    "brut_hex": "827282818294828f8293828882898140826a828182938288828982978281829a8281828b8289",
+    "source_sha256": "155ad7f77b6a02a338d0d002311f2a063dd886d2acd8991f9a2fc78df7621089",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Satoshi Kashiwazaki",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/247/0",
+    "brut_hex": "8273829382958294828f828d8295814082788281828d828182848281",
+    "source_sha256": "5c3f9ad3c9bb73a1185f7dcfc090e65a5bd2dd84f34220921cedd230a7e072e9",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Tsutomu Yamada",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/248/0",
+    "brut_hex": "826a828f828a8289814082738281828b828182848281",
+    "source_sha256": "51ac7fcccc40c8d53e5cd2d0cca78c2d2725a2237390f99bbd04110088ab8457",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Koji Takada",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/249/0",
+    "brut_hex": "826c8281828b828f8294828f814082738293829582848281",
+    "source_sha256": "1b358705435d77b93a004ddae854da86a103046abbeef0ece6449da42052a769",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Makoto Tsuda",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/252/0",
+    "brut_hex": "8260828b8289814082788281828d8281828d828f8294828f",
+    "source_sha256": "de8bf68d815daae9a0dcb06b04a1cf53db0a5c96634d5260b63091351dde9267",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Aki Yamamoto",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/253/0",
+    "brut_hex": "8260829482938295828f814082738281828b828182888281829382888289",
+    "source_sha256": "79256738c03e1d7f558599792aee49dff471c0feb92348c53db13fa6ec22b2f1",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Atsuo Takahashi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/254/0",
+    "brut_hex": "826782898292828f8293828882898140826e828f82878281828e8285",
+    "source_sha256": "e2e6c760092abf6c64e562746bf71d020181bf2faddb24cc7ae44d67fc864622",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Hiroshi Oogane",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/255/0",
+    "brut_hex": "826a8281829a8295828f8140826a829582938281828b828182978281",
+    "source_sha256": "77fb32acea89d0e181a806b196aca0ddb0a7f8ce7849e3b0eb36615d82ea9131",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Kazuo Kusakawa",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/256/0",
+    "brut_hex": "826a8285828982938295828b8285814082738281828b828182888281829382888289",
+    "source_sha256": "4dd6bdca83ffe7cd00a5decd3489375304c9b620366934083514bc4738569910",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Keisuke Takahashi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/257/0",
+    "brut_hex": "826a828f828a82898140827282888289829282818293829582878289",
+    "source_sha256": "8610ca98ffed94725fb585b5d073353268096916483c09d0772ccc8b5083209e",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Koji Shirasugi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/258/0",
+    "brut_hex": "826c828182938281828882898292828f8140826c8281829482938295828d828f8294828f",
+    "source_sha256": "a1cb022e8430ad6b0ab2e491d73f902529c97635d59601a49b9656b046ed29e8",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Masahiro Matsumoto",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/259/0",
+    "brut_hex": "826c828182938281828b8289814082788281828e828f",
+    "source_sha256": "553733da9f6dc626ad5468b96d2e5a3f8e0cb16da2b387c376080d1f2557a677",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Masaki Yano",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/260/0",
+    "brut_hex": "826c8289828e828f829282958140826a8289828b8295828382888289",
+    "source_sha256": "720deaf9e6366ce50487ca1b36e8dbad3ff1a22ff5ba814627db8fd811f47d1c",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Minoru Kikuchi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/261/0",
+    "brut_hex": "82718299828f828d8281814082738281828a8289828d8281",
+    "source_sha256": "207773a27e7d9e32552ebed09ce4010791573b1191f73fc02a8216b1db9f4d80",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Ryoma Tajima",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/262/0",
+    "brut_hex": "82728281828f829282898140826782818282828182928281",
+    "source_sha256": "b3dfd8577d376f0444b66d792f3a1ba1bb6ae5376f70f9b938711449d231061d",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Saori Habara",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/263/0",
+    "brut_hex": "827282888289828e829982818140826d8281828b8281828d829582928281",
+    "source_sha256": "e10dcc2a7e4ca70e6c3ddcb8b463ddc62041ae1f0ba205f4840b8744cf6a38ec",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Shinya Nakamura",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/264/0",
+    "brut_hex": "827282888295828e8289828382888289814082678281829382888289828d828f8294828f",
+    "source_sha256": "e64d983ff61d551beeeb13aa73b9bf584a9a74d351b0b65ff2ac55ea255e381a",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Shunichi Hashimoto",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/265/0",
+    "brut_hex": "8273828182948293829582888289828b828f81408273829382958282828f82948281",
+    "source_sha256": "ad3af6d37a4c0877020eb25090e723c2107b9cd7f873c3f25024ca3d1240de1a",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Tatsuhiko Tsubota",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/266/0",
+    "brut_hex": "8273828f828d828f828d82898140826882978281828b829582928281",
+    "source_sha256": "470544b7646dc91c9c3d1cc3a681c8396e295a09403b7be62fda19d8e79beeda",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Tomomi Iwakura",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/267/0",
+    "brut_hex": "8273828f82938288828982888289828482858140826d828f828d829582928281",
+    "source_sha256": "0b439f04747a1d4ab5a64789ec2b69f52a44796ac4807b98f52a8b0763946be3",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Toshihide Nomura",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/268/0",
+    "brut_hex": "8273828f829382888289828f8140826782818292828182848281",
+    "source_sha256": "2bf69933c04315a0f28d54ee7ea999c4a997d6aebafb6666cf15305381e63ee2",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Toshio Harada",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/269/0",
+    "brut_hex": "8278828f82938288828982998295828b8289814082738281828b828182888281829382888289",
+    "source_sha256": "806ccfcfe825eb94df64c766903675beb6859f884fd072c1701ac2b970c6bd8e",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yoshiyuki Takahashi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/270/0",
+    "brut_hex": "82788295828b8285828e8140826582958292828f",
+    "source_sha256": "f9bdb82fbb875ef5a37cacc9a3412456408911c23c373dd25ff6d3a19b0b9f84",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yuken Furo",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/271/0",
+    "brut_hex": "826d8281828d828981408268828b828582848281",
+    "source_sha256": "a185cd5c84716ef9c1ea624aaed6c173db72552095ef7908d0075a1fa4b16a82",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Nami Ikeda",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/272/0",
+    "brut_hex": "8278828f829382888289828b8289814082788281828d828182848281",
+    "source_sha256": "959efa2eeb9cede8706b8bbf08c5708c8450a1c65a89880e85f626825fbf3e7c",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yoshiki Yamada",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/278/0",
+    "brut_hex": "826a828f828a828981408273828182878295828382888289",
+    "source_sha256": "f553c2e6b7a604439d65803b57f88fd58e63a75d4de9cee65b35e7a281568328",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Koji Taguchi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/281/0",
+    "brut_hex": "827182998295829482818292828f81408272828182938281828b8289",
+    "source_sha256": "ca02a9e5c8dd1bf81287e34540ec1d9a2ea203f9bcd2052950b5d82a2d06afce",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Ryutaro Sasaki",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/284/0",
+    "brut_hex": "826a8281829a8295828e828f8292828981408268828e828f82958285",
+    "source_sha256": "1b8e4a71c4c1c81141a67a534ed0ecae4a6b8b311caf7a793eae45ae2f37d88e",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Kazunori Inoue",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/287/0",
+    "brut_hex": "826782898292828f82998295828b828981408273828f82998281828d8281",
+    "source_sha256": "85d55adde1657d4b624cd2bc6ef34a955ca921feed1c70b9b336da76a031c3eb",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Hiroyuki Toyama",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/290/0",
+    "brut_hex": "82738281828b82818293828882898140826a8281828d8289828d829582928281",
+    "source_sha256": "bc60174d34b27ff98b267eb1c46689018ea168d4040440c141298eca12a6628f",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Takashi Kamimura",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/291/0",
+    "brut_hex": "826d8281828f828b82898140826e82888289829382888289",
+    "source_sha256": "e91484acc79a7c9262970ed7074a44871d01e8cf088152e15aab5bfb12261b20",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Naoki Ohishi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/294/0",
+    "brut_hex": "8262828882898281828b8289814082788281828d82818295828382888289",
+    "source_sha256": "c059c93abfa361102e06d7ec68c9d801505b7a7238375bd993447e4b2b2b4fc2",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Chiaki Yamauchi",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/295/0",
+    "brut_hex": "826c8289828b82898140826a82818294828f",
+    "source_sha256": "1b2d4314597aafcc3c7943c951e0ff99dd880b0634db1d246cf0e1d49ba7060d",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Miki Kato",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/298/0",
+    "brut_hex": "826082998281828b828f8140826a828182978281828d828f8294828f",
+    "source_sha256": "461dbfeb25faa4e14f674fd384711be33c218f06dfcea67593a816f1c2c3cf76",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Ayako Kawamoto",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/301/0",
+    "brut_hex": "8264828d8289828b828f8140827282818294828f",
+    "source_sha256": "8a6a0867109eb47543634ac845a8a5b9e3ead13db627bee3473b95b722d2b450",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Emiko Sato",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/305/0",
+    "brut_hex": "826c828982998295828b82898140826782818299828182938281828b8281",
+    "source_sha256": "d206ca1a998ab094fae9e79b2e05555fc77e4b53cf2c55688d0580d89cb9de2a",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Miyuki Hayasaka",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/308/0",
+    "brut_hex": "8273828f82938288828982998295828b828981408268828e828f82958285",
+    "source_sha256": "78a24f13c0233153f8314945a37b593e7ebddcd90f4010deef365c1b269a7f57",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Toshiyuki Inoue",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/309/0",
+    "brut_hex": "826c8295828e8285828882898292828f8140826e82888293828182978281",
+    "source_sha256": "d0e42580acf7ee1f11fb60b8c467546a9d80746fe33814fa88c91fa07bcabc0f",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Munehiro Ohsawa",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/310/0",
+    "brut_hex": "826a8295828d8289828b828f8140826882938288828982848281",
+    "source_sha256": "5dcee1a99dd5955dcf704574b3001ee2c8584c9c74a816f7291af05785d8c6e1",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Kumiko Ishida",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/311/0",
+    "brut_hex": "82788295828b828f8140826a828f828e828f",
+    "source_sha256": "aec705f254b01311b11fc654058312c7268f41470856a33104d35ba34bf902f7",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yuko Kono",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/316/0",
+    "brut_hex": "826a8281829a829582888289828b828f814082788281828a8289828d8281",
+    "source_sha256": "7bd435864345bf28f5c00eeebd0cd467be1cea5537c1397ae455a66b9795a927",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Kazuhiko Yajima",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/317/0",
+    "brut_hex": "82738281829482938295829982818140826d828f828e8281828b8281",
+    "source_sha256": "d0d7275b482706f5784be88e4ac5fdbbb9d13c1962538b632ee5f1f4c52c930b",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Tatsuya Nonaka",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/318/0",
+    "brut_hex": "82738281828b82858294828f8140826d828f829a828182978281",
+    "source_sha256": "f47d5afd8ca4290f8f2c35dc9f68c6e592cc86f4fef4c54fe7f5c50f0d192ca3",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Taketo Nozawa",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/320/0",
+    "brut_hex": "8272828882958140827282888289828e828b828182978281",
+    "source_sha256": "fae839adb113711278376f04d5ac81d6ba6034b4895427a323abadade06b00d5",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Shu Shinkawa",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/321/0",
+    "brut_hex": "826c828182938281828882898294828f814082688293828882898289",
+    "source_sha256": "801980484da09809937e4e9cc364e75456d5cd84dcbfbe19fa9ed4a5746a510c",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Masahito Ishii",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/323/0",
+    "brut_hex": "827282818294828f829382888289814082678289828e828f",
+    "source_sha256": "9af274023bb0a10cfc80e59b45a8d276c1b0ef75ecff8f0f2ca21d178330b50c",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Satoshi Hino",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/324/0",
+    "brut_hex": "826c82818289814082608289829a828182978281",
+    "source_sha256": "373355f77652f070633c4833f56d47032b0864904919adb23a1bae3452e51dd7",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Mai Aizawa",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/325/0",
+    "brut_hex": "827182998295829a8281828282958292828f8140826e828f8294828f828d828f",
+    "source_sha256": "d65aa9cdb647fdec82028d4de7780ae3e68d24ed57e0f0cb888f0eb420cfa4c1",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Ryuzaburo Ootomo",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/327/0",
+    "brut_hex": "826c82898284828f829282898140827282888289828d8281829a828182978281",
+    "source_sha256": "ff8910b90a89fdf61408db1313c9dee929f0eb0b11f8f2a35667a3bd070df3f2",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Midori Shimazawa",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/331/0",
+    "brut_hex": "82718295828282858284828f",
+    "source_sha256": "f3291640aa895a24b942248f0228f5d4ec73101474d58fc45aba2c64ea9cf810",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Rubedo",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/332/0",
+    "brut_hex": "8260828c8284828f",
+    "source_sha256": "fd8d4f52a5263e0829f397c651a35844ab62bb5777f0ef799963bfc84e9c6e4d",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Aldo",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/333/0",
+    "brut_hex": "8289828c828c82998144",
+    "source_sha256": "eb8d14e5212983b2c24d6528c1165a8f60585957e82cd602fcfe7f60aa248c14",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "illy.",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/334/0",
+    "brut_hex": "82518287828f8288",
+    "source_sha256": "a4a22cc289d308c3a120a54b2695d047eb2ae67564617c2ccfadce51b96691ed",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "2goh",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/335/0",
+    "brut_hex": "82928299828f828b828f828e828b828f",
+    "source_sha256": "18036d225ad474b01c23acbb6a115b51c44f5dda86c6e615073e8cb15aa40fc3",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "ryokonko",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/336/0",
+    "brut_hex": "82668264826d826c8260824f",
+    "source_sha256": "9a054a9ccfd76e71fbf79bdc946cd0b2c2384916adea075f3fdf9ddc3dde0cb4",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "GENMA0",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/337/0",
+    "brut_hex": "82908285828e828782958289828e82508253",
+    "source_sha256": "4822c8689310fe50ecce2661c16ea1aaeed8e63dc7106feddbe69fd8a83a003d",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "penguin14",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/338/0",
+    "brut_hex": "8288828582828289817c829282958284828f82928281",
+    "source_sha256": "9585ddc159e0f27615b83f99509178ccb306bc0d4d53b3cf566f799dd9dd5ef9",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "hebi-rudora",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/339/0",
+    "brut_hex": "8260826d826d8260827282748268",
+    "source_sha256": "f7fac607d4130170427259806742944c51a6a9313098178fae6d42075a565cf5",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "ANNASUI",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/340/0",
+    "brut_hex": "816982728270827482608271826481408264826d826882778140826c8264826c8261826482718272816a",
+    "source_sha256": "a7117d5da553a20cd57baaeb258c6ef85865c8725333899910b51ea0bb36290b",
+    "decision": "conserver_source",
+    "categorie": "entreprise",
+    "texte_revu": "(SQUARE ENIX MEMBERS)",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/344/0",
+    "brut_hex": "826282888289828b8281828b828f814082658295828a8289828d828f8294828f",
+    "source_sha256": "84edf736d7737f41854165df4707b7e600c971531bf50b6bdc82cf055a26e811",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Chikako Fujimoto",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/345/0",
+    "brut_hex": "8273828f828d828f828b828f81408273828f82998281828d8281",
+    "source_sha256": "64cfa22695a0d6fcf9f0894c3178f1c9bb621b907ecf12544e1e141c7bd3d78d",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Tomoko Toyama",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/347/0",
+    "brut_hex": "814081638260828e828481408260828c828c814082728270827482608271826481408264826d82688277814082728294828182868286",
+    "source_sha256": "f5ba94dc89a544a3c3bd20ca763f5b3efedd2bb88686892314e5458e4ed55334",
+    "decision": "traduire",
+    "categorie": "mention",
+    "texte_revu": "…et l’équipe de Square Enix",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/353/0",
+    "brut_hex": "8278828182938295828882898294828f81408276828182948281828e828182828285",
+    "source_sha256": "55945b8e39e87b7529d57faab835e732d2358380d7fe9951876a4eb6d2e88969",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yasuhito Watanabe",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/361/0",
+    "brut_hex": "8264828982938295828b828581408278828f828b828f82998281828d8281",
+    "source_sha256": "45c4239fc1f62e46201512bf2ef9542a43a5b0d40159552168841f2e013be415",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Eisuke Yokoyama",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/369/0",
+    "brut_hex": "8278828f828982838288828981408276828182848281",
+    "source_sha256": "9dc4f123068c0a6417c9bc05173a6d37383fcfd6b4c60c699d6045e83a935a0d",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Yoichi Wada",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/371/0",
+    "brut_hex": "826a82858289828a828981408267828f828e82848281",
+    "source_sha256": "ff86189d3ae226d2d630662451ed40759b00e9b49b9e1835f27fd61476afd815",
+    "decision": "conserver_source",
+    "categorie": "nom_ou_pseudonyme",
+    "texte_revu": "Keiji Honda",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/385/0",
+    "brut_hex": "ff178261826b826e826e82638140828f828681408261826082678260826c82748273",
+    "source_sha256": "822dd05ae5b67a800f906710a95b8d4b357c3b029807557e8fe73ab1e831a8a9",
+    "decision": "conserver_source",
+    "categorie": "titre",
+    "texte_revu": "<FF17>BLOOD of BAHAMUT",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/391/0",
+    "brut_hex": "81978251824f824f8258814082728270827482608271826481408264826d8268827781408262826e814481438140826b827382638144",
+    "source_sha256": "696f966a2556d845d662a654cfd60c31281e44d0ba1d42ae565f0931bc4fbf33",
+    "decision": "conserver_source",
+    "categorie": "copyright",
+    "texte_revu": "@2009 SQUARE ENIX CO., LTD.",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  },
+  {
+    "id": "data/text/credit.bst/392/0",
+    "brut_hex": "8260828c828c81408271828982878288829482938140827182858293828582928296828582848144",
+    "source_sha256": "71964108aa876fa18e32434cfc41a0425f196f2e0e9813f9c6490937c287e690",
+    "decision": "traduire",
+    "categorie": "mention",
+    "texte_revu": "Tous droits réservés.",
+    "reference": "crédits de la ROM japonaise fournie",
+    "reference_en_differente": false
+  }
+]

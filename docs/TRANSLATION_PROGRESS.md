@@ -1,7 +1,9 @@
-# Progression · Alpha 120
+# Progression · Alpha 121
 
-5160 entrées renseignées en français : 2 763 conservées d’Alpha 110 et 2397 nouvelles entrées provisoires à relire. Restent 0 entrées à renseigner dans le périmètre « à traduire » d’Alpha 110, ainsi que 192 crédits à revoir.
+5 164 entrées renseignées en français, 188 crédits relus et conservés, 835 champs vides ou espaces, 725 contrôles seuls et 730 cellules japonaises conservées : total 7 642.
 
-Les 835 champs vides, 725 contrôles seuls et 730 cellules du clavier japonais conservées ne comptent pas comme traductions. Le catalogue comporte 7 642 entrées. Le statut « traduit » signifie qu’un champ FR est renseigné, sans validation linguistique ou visuelle implicite.
+Les 192 crédits qui restaient à revoir sont traités : quatre mentions traduites et 188 attributions ou mentions conservées. La présence d’un champ FR ne signifie pas qu’il a été relu ou observé en jeu.
 
-Les images, exécutables et ressources non indexées restent à auditer. Aucun essai en émulateur effectué pour ce build. Le rendu et la jouabilité complète restent à vérifier.
+Les 164 champs des 82 objets de la passe Alpha 120 ont été relus. Les 2 233 autres entrées de cette passe restent à relecture complète ; les corrections ponctuelles ne ferment pas cette étape. Voir relecture-alpha-121.json et le rapport ALPHA_121.md.
+
+Les images, le clavier français, les usages secondaires des polices et les essais de bout en bout restent ouverts. Aucun essai en émulateur effectué pour Alpha 121.
