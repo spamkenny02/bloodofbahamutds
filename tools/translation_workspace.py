@@ -1,5 +1,5 @@
 """Export all indexed text families together and compile reviewed French rows."""
-import argparse, json, unicodedata
+import argparse, json, unicodedata, re
 from collections import Counter
 from pathlib import Path
 import bahamut as b
@@ -24,6 +24,11 @@ def export(jp, en, manifest):
         row['reinsertable']=True;row['fr']=translated.get(identifier,{}).get('fr')
         row['validation']='non observé sur ce build'
         row['statut']='traduit' if row['fr'] is not None else 'à traduire' if decode_field(raw).strip() else 'vide_ou_espace'
+        if row['fr'] is None and row['statut'] != 'vide_ou_espace':
+            visible=re.sub(r'<[0-9A-F]{2,4}>','',row['jp']).strip()
+            if not visible:row['statut']='controle_seul_conserve'
+            elif path=='data/text/txt_input.dtx':row['statut']='clavier_japonais_conserve'
+            elif path==CREDITS:row['statut']='credit_non_traduit_a_revoir'
         row['reference_script']=links.get(identifier)
         row['limite_octets']=255 if path==CREDITS else None
         for key in ('limite_px','limite_lignes','nftr'):

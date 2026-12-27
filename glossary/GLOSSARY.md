@@ -162,3 +162,8 @@ Garapon ; Koi-koi ; Gros lot ; Chinchirorin ; Gros joueur ; Tapis ; Kokushi muso
 Alpha 39 — Compagnons et début du récit
 
 Argh… On ne compte même / pas à ses yeux… ! ; <FF11>Un combat insensé / que nul n’osait livrer. / Pourtant, ils prirent les / armes.<FF1F> ; <FF11>Vaincre les géants… / Sept compagnons venus / d’horizons différents, / unis par ce seul espoir.<FF1F> ; Rendormir les géants / et rendre à chacun sa patrie. ; … J’ai besoin de votre aide. ; Ça me va. Ils ne feront plus / ce qu’ils veulent chez nous. ; Pour toutes les souffrances, / il mérite un bon coup… ; Non, plutôt une centaine / pour lui faire comprendre ! ; Quelle vaillante jeune fille ! / Voilà qui est rassurant. ; Nos aïeux bâtirent ce pays / en défiant les géants.<FF20>Je vous aiderai. Ma sagesse / et ma force valent les / vôtres. ; ………… ; N’importe quoi. ; Vous pensez vraiment / pouvoir gagner, hein ? ; Tiens, tu doutes de toi ? / Alors pourquoi ne pas fuir ? ; … Je ne vais pas fuir. ; Moi, je suis venu mourir. ; … Qu’est-ce que tu racontes / ? ; Hé, attends un peu ! ; Laisse-le. Ce ne sont pas / les yeux d’un homme / qui souhaite mourir. ; Oh ! Vous n’en faites tous / qu’à votre tête ! ; <FF53><FF30><FF30><FF30><FF30><FF30><FF30> ! / Ils vont nous devancer !<FF20>Tu as choisi le nom / de notre unité ?. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 40 — Services des crédits et suivi du corpus
+
+<FF16>Service du son ; <FF16>Service de localisation ; <FF16>Assurance qualité ; <FF16>Communauté et services ; <FF16>Service de classification ; <FF16>Service juridique ; <FF16>Ventes et marketing ; <FF16>Service de promotion ; <FF16>Remerciements. Choix provisoires à valider en contexte visuel.
