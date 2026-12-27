@@ -33,3 +33,6 @@ Alpha 41 à 50 ajoute 418 traductions. Les écrans de menu, équipement, compét
 
 
 Alpha 51 à 60 ajoute 249 traductions. Les écrans de menu, équipement, compétences, sauvegardes, connexion, bilans et consultation restent à vérifier par le mainteneur. Les abréviations et titres peuvent nécessiter une adaptation après retour visuel. Les erreurs de sauvegarde sont seulement traduites, leur gestion n’est pas modifiée. Alpha 20 n’est pas une validation de jouabilité complète.
+
+
+Alpha 61 à 65 ajoute 102 traductions. Les écrans de menu, équipement, compétences, sauvegardes, connexion, bilans et consultation restent à vérifier par le mainteneur. Les abréviations et titres peuvent nécessiter une adaptation après retour visuel. Les erreurs de sauvegarde sont seulement traduites, leur gestion n’est pas modifiée. Alpha 20 n’est pas une validation de jouabilité complète.
