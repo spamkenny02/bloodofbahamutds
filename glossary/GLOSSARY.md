@@ -482,3 +482,8 @@ Nef de Durga ; Une plaque de cuivre aux / somptueux ornements. ; Poitrine de Dur
 Alpha 103 — Matériaux de Shin-Bahamut I
 
 Âme de Shin-Bahamut ; Un concentré de la vie de / Shin-Bahamut, créateur du / purgatoire. ; Œil de Shin-Bahamut ; L’œil du dieu qui veille depuis / toujours sur le cycle du / purgatoire. ; Poitrine de Shin-Bahamut ; Un cristal de la poitrine du / dieu, marqué d’innombrables / traces de sang. ; Aile de Shin-Bahamut ; Le sable d’une aile sacrée, / brûlé par le soleil et / resplendissant. ; Dos de Shin-Bahamut ; Un fragment du dos divin, / appelé paradis céleste. ; Bras D de Shin-Bahamut ; Le bras droit du dieu, qui / aurait porté les humains lors / de la destruction. ; Bras G de Shin-Bahamut ; Le bras gauche du dieu, qui / aurait sauvé un continent en / le soulevant. ; Genou de Shin-Bahamut ; Le genou du dieu, qui ne céda / pas même sous le poids d’un / continent.. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 104 — Matériaux de Shin-Bahamut II
+
+Queue de Shin-Bahamut ; La queue du dieu, qui régit / les ondulations de la mer de / nuages. ; Corne de Shin-Bahamut ; La corne du dieu, que nul n’a / touchée, pas même un géant. ; Forteresse de Shin-Bahamut ; La forteresse divine où / vivaient des prêtres appelés / anges. ; Peau de Shin-Bahamut ; La peau du dieu, qui renferme / le pouvoir de la lumière / sacrée. ; Carapace de Shin-Bahamut ; La carapace du dieu, qui / serait née du néant. ; Armure de Shin-Bahamut ; Un blindage couvrant les / épaules du dieu, qui portent / lumière et ténèbres. ; Cendres de Shin-Bahamut ; Une coque impure restée / après le passage des flammes / sacrées. ; Lame de Shin-Bahamut ; L’épée du dieu, qui graverait / leur destin sur les géants.. Choix provisoires à valider en contexte visuel.
