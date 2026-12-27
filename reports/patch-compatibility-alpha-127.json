@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "correctif": "Relier les accents au corps pour activer le contour du moteur",
+  "patch_octets": 203109,
+  "patch_sha256": "b9870cf0d35b935ff5719db9bd59e9b073780f1950aa0ee2f5e53cd3abad45a7",
+  "base_jp_crc32": "1306A2ED",
+  "cible_crc32": "0E53207B",
+  "cible_sha256": "855ac26163ad0f3b3b5706f3863cde3e56a1e820d99d0397e7c10f494aff7fda",
+  "roundtrip": true
+}

@@ -91,6 +91,12 @@ def draw(char, width, height, size):
         else:
             top = start if base.isupper() else start + 2
             rows[top - 3:top - 1] = ["." + row for row in MARKS[marks[0]]]
+            # The renderer outlines connected components. Lowercase accents
+            # otherwise float one empty row above the body and stay unoutlined.
+            if not base.isupper():
+                bridge = list(rows[top - 1])
+                bridge[min(2, len(bridge) - 1)] = "#"
+                rows[top - 1] = "".join(bridge)
     pixels = [2 if ch == "#" else 0 for row in rows for ch in row.ljust(width, ".")]
     if len(pixels) != width * height or ink >= width:
         raise ValueError("Bitmap trop grand pour la cellule NFTR")
