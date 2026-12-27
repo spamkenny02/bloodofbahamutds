@@ -1,6 +1,6 @@
-# Progression · Alpha 118
+# Progression · Alpha 119
 
-4681 entrées renseignées en français : 2 763 conservées d’Alpha 110 et 1918 nouvelles entrées provisoires à relire. Restent 479 entrées à renseigner dans le périmètre « à traduire » d’Alpha 110, ainsi que 192 crédits à revoir.
+4921 entrées renseignées en français : 2 763 conservées d’Alpha 110 et 2158 nouvelles entrées provisoires à relire. Restent 239 entrées à renseigner dans le périmètre « à traduire » d’Alpha 110, ainsi que 192 crédits à revoir.
 
 Les 835 champs vides, 725 contrôles seuls et 730 cellules du clavier japonais conservées ne comptent pas comme traductions. Le catalogue comporte 7 642 entrées. Le statut « traduit » signifie qu’un champ FR est renseigné, sans validation linguistique ou visuelle implicite.
 
