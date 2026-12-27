@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 66
+
+32 textes pour haches et marteaux ii, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 65
 
 10 textes pour bestiaire et suivi du corpus, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.

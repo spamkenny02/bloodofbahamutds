@@ -1,21 +1,21 @@
-# Blood of Bahamut FR · Alpha 65
+# Blood of Bahamut FR · Alpha 66
 
-Projet de localisation française pour Nintendo DS. Le lot Alpha 61–65 ajoute 102 traductions : 70 champs d’armes et 32 pages d’aide et de bestiaire. Le manifeste cumulatif compte 1596 champs DTX, 39 champs événementiels et 76 champs de crédits, soit 1711 entrées. Contrôles automatiques vérifiés, essais en émulateur à effectuer par le mainteneur.
+Projet de localisation française pour Nintendo DS. Alpha 66 ajoute 32 textes pour haches et marteaux ii. Le manifeste cumulatif compte 1628 champs DTX, 39 champs événementiels et 76 champs de crédits, soit 1743 entrées. Contrôles automatiques vérifiés, essais en émulateur à effectuer par le mainteneur.
 
 ## Appliquer le patch
 
 Décompresser l’image japonaise de 64 Mio, **CYJJ, révision 00**, CRC32 **1306A2ED**, puis utiliser xdelta3. Les commandes ci-dessous partent de la racine du dossier.
 
 ```powershell
-xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-65.xdelta build/fr-alpha-65.nds
-Get-FileHash -Algorithm SHA256 build/fr-alpha-65.nds
+xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-66.xdelta build/fr-alpha-66.nds
+Get-FileHash -Algorithm SHA256 build/fr-alpha-66.nds
 ```
 
 - SHA-256 JP attendu `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`
-- CRC32 FR attendu `B1539749`
-- SHA-256 FR attendu `56314e94ae6da5a17adfde02b336e9dbfbad14bf3c30a5c38ef30364a8b901d6`
+- CRC32 FR attendu `3D16DC18`
+- SHA-256 FR attendu `f59c897020ef864b498dfc93ba46447e846e2204a64efa1fa6ce4c4335547303`
 
-Ouvrir la ROM de test et lancer **NEW GAME**, puis confirmer les noms par défaut. Les invites et la première réplique en français sont observées dans melonDS pour Alpha 05. Les nouveaux écrans restent à parcourir. Voir la [fiche de tests manuels Alpha 61–65](docs/TEST_MANUEL_ALPHA_61_65.md).
+Ouvrir la ROM de test et lancer **NEW GAME**, puis confirmer les noms par défaut. Les invites et la première réplique en français sont observées dans melonDS pour Alpha 05. Les nouveaux écrans restent à parcourir. Voir la [fiche de tests manuels Alpha 66–70](docs/TEST_MANUEL_ALPHA_66_70.md).
 
 ## Extraire et reconstruire
 
@@ -23,14 +23,14 @@ Python 3.11 ou ultérieur. Les outils Python utilisent la bibliothèque standard
 
 ```powershell
 python tools/bahamut.py survey jp.nds en.nds extracted/local
-python tools/build_localization.py jp.nds translations/alpha-65.json build/fr-reconstruit.nds
-python tests/check_release.py 65 jp.nds build/fr-reconstruit.nds
+python tools/build_localization.py jp.nds translations/alpha-66.json build/fr-reconstruit.nds
+python tests/check_release.py 66 jp.nds build/fr-reconstruit.nds
 python tools/build_patch.py jp.nds build/fr-reconstruit.nds patches/fr-reconstruit.xdelta
 ```
 
 `build_patch.py` accepte `--xdelta` pour indiquer le chemin de l’exécutable xdelta3. L’option `extract` de `bahamut.py` extrait individuellement les fichiers NitroFS. Les catalogues complets sont générés avec les images locales.
 
-[Manifeste Alpha 65](translations/alpha-65.json) · [Rapport Alpha 65](docs/ALPHA_65.md) · [Rapports précédents](docs/ALPHA_08.md) · [Feuille de route](ROADMAP.md)
+[Manifeste Alpha 66](translations/alpha-66.json) · [Rapport Alpha 66](docs/ALPHA_66.md) · [Rapports précédents](docs/ALPHA_08.md) · [Feuille de route](ROADMAP.md)
 
 [Traduction en un lot et audit de couverture](docs/TRADUCTION_EN_LOT.md)
 
