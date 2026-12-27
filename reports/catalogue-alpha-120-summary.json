@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "entrees": 7642,
+  "statuts": {
+    "traduit": 5160,
+    "vide_ou_espace": 835,
+    "controle_seul_conserve": 725,
+    "clavier_japonais_conserve": 730,
+    "credit_non_traduit_a_revoir": 192
+  },
+  "nouveaux_brouillons_a_relire": 2397,
+  "hauteur_nouveaux_textes_validee": false,
+  "test_emulateur": false,
+  "couverture_complete": false
+}
