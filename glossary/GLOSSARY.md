@@ -47,3 +47,8 @@ Aucun ; Épée à deux mains ; Katana ; Bâton ; Marteau ; Fusil ; Lance ; Armur
 Alpha 16 — Gestion des compétences
 
 Compétence 1 ; Compétence 2 ; Compétence 3 ; Apprendre / Améliorer ; Choisis la compétence / à modifier. ; Apprends ou améliore / une compétence. ; Choisis la compétence / à assigner. ; Apprendre la compétence ? / Confirmer ? ; Améliorer la compétence ? / Confirmer ? ; Choisis la compétence / à apprendre ou à améliorer. ; <FF17>Objets insuffisants !<FF1F> ; <FF17>Compétence maîtrisée !<FF1F>. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 17 — Sauvegarde et chargement
+
+Sauvegarde en cours… ; Sauvegarde terminée. ; Chargement en cours… ; Chargement terminé. ; Lecture impossible. / Éteins la console et / réinsère la carte de jeu. ; Initialisation des données. ; Sauvegarder ; Revenir à l’écran titre ? / Confirmer ? ; Sauvegarde ces données. ; Charge ces données. ; Sauvegarder les données ? / Confirmer ? ; Charger cette partie ? ; Écriture impossible. / Éteins la console et / réinsère la carte de jeu. ; Données corrompues. / Elles ont été effacées. ; Charger. Choix provisoires à valider en contexte visuel.
