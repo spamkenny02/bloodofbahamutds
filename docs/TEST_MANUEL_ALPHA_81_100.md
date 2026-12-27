@@ -22,3 +22,4 @@ Fiche à renseigner par le mainteneur. Les tests automatiques ne valident pas la
 | Alpha 96 | Matériaux de Bahamut : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
 | Alpha 97 | Matériaux de Gladion I : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
 | Alpha 98 | Matériaux de Gladion II : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
+| Alpha 99 | Matériaux de Vanargand : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
