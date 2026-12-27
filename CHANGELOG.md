@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 62
+
+34 textes pour bâtons avancés et premières haches, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 61
 
 36 textes pour bâtons avancés i, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
