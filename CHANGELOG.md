@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 39
+
+21 textes pour compagnons et début du récit, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 38
 
 28 textes pour tablettes et loterie, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
