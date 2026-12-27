@@ -18,7 +18,7 @@ def check(jp_path,en_path,target_path,version=30):
     before=list(credit_rows(jp.file(CREDITS)));after=list(credit_rows(target.file(CREDITS)))
     assert len(jp.file(CREDITS))==len(target.file(CREDITS))
     assert all(a[:4]==z[:4] for a,z in zip(before,after))
-    assert sum(a[4]!=z[4] for a,z in zip(before,after))==(76 if version==40 else 67)
+    assert sum(a[4]!=z[4] for a,z in zip(before,after))==(76 if version>=40 else 67)
     with tempfile.TemporaryDirectory() as tmp:
         out=Path(tmp)/'roundtrip.nds';build(jp,compiled,out);assert out.read_bytes()==target.data
         for mutation in ('duplicate','missing','source'):

@@ -29,3 +29,6 @@ Alpha 30 atteint 349 traductions et fournit un catalogue unifié de 7 642 entré
 
 
 Alpha 40 atteint 942 entrées cumulées. Les dix lots Alpha 31 à 40 ont des patches et tags distincts. La prochaine étape est l’intégration des retours de jeu, puis la traduction des missions et du récit au-delà du bloc initial. Aucun statut de première version entièrement jouable n’est acquis sans parcours réel.
+
+
+Alpha 50 atteint 1 360 entrées cumulées. Les dix lots Alpha 41 à 50 ont des patches et tags distincts. La prochaine étape est l’intégration des retours de jeu, puis la traduction des missions et du récit au-delà du bloc initial. Aucun statut de première version entièrement jouable n’est acquis sans parcours réel.
