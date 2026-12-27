@@ -22,3 +22,6 @@ Fiche à renseigner par le mainteneur. Les tests automatiques ne valident pas la
 
 
 | Alpha 18 | Connexion et groupe : vérifier lisibilité, accents, largeur des onglets et boutons, retours à la ligne, validation et annulation | À renseigner |
+
+
+| Alpha 19 | Bilans et alertes de mission : vérifier lisibilité, accents, largeur des onglets et boutons, retours à la ligne, validation et annulation | À renseigner |

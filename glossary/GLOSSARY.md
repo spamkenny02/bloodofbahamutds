@@ -57,3 +57,8 @@ Sauvegarde en cours… ; Sauvegarde terminée. ; Chargement en cours… ; Charge
 Alpha 18 — Connexion et groupe
 
 Choisis l’hôte à rejoindre. ; En attente de l’hôte… ; Commencer ; Établir la connexion ? / Confirmer ? ; Erreur de communication. ; Communication sans fil DS / impossible. ; En attente des joueurs… ; Erreur de communication. / Tu as dissous le groupe. ; Erreur de communication. / Le groupe a été dissous. ; Erreur de communication. / Tu as quitté le groupe. ; Erreur de communication. / Un membre est parti. ; L’hôte a abandonné. ; Un membre est parti.. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 19 — Bilans et alertes de mission
+
+Bonus d’exp. ; Dégâts ; Exp. de base ; Temps réalisé ; Bonus d’alliés ; Il reste 10 minutes ! ; Il reste 5 minutes ! ; Il reste <FF17>3 minutes !<FF1F> ; Il reste <FF17>1 minute !<FF1F> ; Poursuis l’histoire. ; Choisis le géant à affronter. ; Rejoue une mission / de l’histoire. ; Aucune mission disponible ! ; <FF16>Missions terminées<FF1F> ; <FF16>Rang S :<FF1F> ; <FF16>Objets créés :<FF1F> ; <FF16>Titres obtenus :<FF1F>. Choix provisoires à valider en contexte visuel.
