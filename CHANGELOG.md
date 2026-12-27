@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 61
+
+36 textes pour bâtons avancés i, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 60
 
 16 textes pour aide aux combats et suivi, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
