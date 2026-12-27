@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 73
+
+26 textes pour lances élémentaires, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 72
 
 26 textes pour lances de chasse et tridents, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
