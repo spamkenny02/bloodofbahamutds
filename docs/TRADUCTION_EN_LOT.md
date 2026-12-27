@@ -119,3 +119,15 @@ python tests/check_workspace.py jp.nds en.nds build/fr-alpha-110.nds 110
 ```
 
 L’aller-retour des 7 642 entrées est vérifié. Le catalogue complet reste local ; les limites de couverture restent applicables. Aucun test en émulateur effectué.
+
+## Alpha 120 — passe provisoire
+
+Les 2 397 entrées restantes d’Alpha 110 sont renseignées. Total : 5 160 entrées FR, dont 2 397 brouillons à relire. Les autres statuts restent séparés : 835 vides, 725 contrôles seuls, 730 cellules du clavier japonais et 192 crédits à revoir. La traduction complète du jeu n’est pas établie.
+
+```powershell
+python tools/translation_workspace.py export jp.nds en.nds translations/alpha-120.json catalogue-complet-alpha120.json
+python tests/check_alpha120_drafts.py jp.nds en.nds
+python tests/check_workspace.py jp.nds en.nds fr-alpha-120.nds 120
+```
+
+Le catalogue complet reste local. `reports/relecture-alpha-120.json` expose les 2 397 entrées à relire sans publier le catalogue source complet. Les hauteurs ne sont pas validées.

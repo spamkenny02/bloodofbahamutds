@@ -50,3 +50,5 @@ Alpha 81 à 100 ajoute 390 traductions. Les écrans d’inventaire, boutique, é
 Alpha 101 à 110 ajoute 214 traductions. Les écrans d’inventaire, boutique, équipement et consultation restent à vérifier par le mainteneur. Les abréviations et titres peuvent nécessiter une adaptation après retour visuel. Les erreurs de sauvegarde sont seulement traduites, leur gestion n’est pas modifiée. Alpha 20 n’est pas une validation de jouabilité complète.
 
 Alpha 101–110 : D et G désignent droite et gauche ; av. et arr. désignent avant et arrière ; U désigne ultime dans certains noms longs. Ces abréviations et le rendu des nouveaux matériaux restent à vérifier en inventaire et en synthèse.
+
+Alpha 111–120 : 2 397 brouillons locaux à relire intégralement. Corrections ponctuelles seulement. Les textes longs, noms sur plusieurs lignes, descriptions, fragments autour des contrôles dynamiques et pages FF20 peuvent exiger une nouvelle adaptation. Les limites de hauteur ne sont pas établies. Aucun test en émulateur ; 192 crédits et les ressources hors catalogue restent à revoir.
