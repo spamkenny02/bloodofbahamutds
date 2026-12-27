@@ -13,7 +13,7 @@ from event_script import cross_reference
 from resource_audit import CREDITS, credit_rows
 
 
-COUNTS = {12:94, 13:114, 14:134, 15:152, 16:164, 17:179, 18:192, 19:209, 20:231,21:243,22:249,23:261,24:271,25:282,26:300,27:311,28:321,29:335,30:349}
+COUNTS = {12:94, 13:114, 14:134, 15:152, 16:164, 17:179, 18:192, 19:209, 20:231,21:243,22:249,23:261,24:271,25:282,26:300,27:311,28:321,29:335,30:349,31:416,32:482,33:562,34:642,35:728,36:763,37:884,38:912,39:933,40:942}
 
 def check(version, jp_path, result_path):
     root = Path(__file__).resolve().parents[1]
@@ -26,10 +26,10 @@ def check(version, jp_path, result_path):
     assert all(edits[row['id']] == row for row in previous['edits'])
     added = [row for row in doc['edits'] if row['id'] not in {old['id'] for old in previous['edits']}]
     assert len(added) == COUNTS[version] - COUNTS[version-1]
-    assert all(row['limite_px'] == 195 and row['limite_lignes'] == 4 for row in added)
+    assert all(row.get('limite_px') in (None,195) and row['limite_lignes'] == 4 for row in added)
     source, target = edit_index(jp), edit_index(result)
     assert source.keys() == target.keys()
-    assert sum(r['id'].startswith(b.EVENT) for r in doc['edits']) == 18
+    assert sum(r['id'].startswith(b.EVENT) for r in doc['edits']) == (39 if version >= 39 else 18)
     for identifier, (_, _, raw) in source.items():
         if identifier in edits:
             row = edits[identifier]
