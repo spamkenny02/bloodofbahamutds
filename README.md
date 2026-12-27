@@ -1,26 +1,27 @@
-# Blood of Bahamut FR · Alpha 137
+# Blood of Bahamut FR · Alpha 138
 
 Version expérimentale française : **192 crédits relus**, dont 188 entrées conservées et quatre mentions traduites ; **164 champs d’objets relus** et corrections ciblées des brouillons. Le catalogue contient 5 164 entrées FR. Les autres brouillons, les images et le rendu en jeu restent à vérifier.
 
 ## Appliquer le patch
 
-[Télécharger le dernier patch — Alpha 137](patches/bahamut-fr-alpha-137.xdelta), **sans compression secondaire LZMA**. Le dossier `patches/` conserve uniquement cette version ; les anciennes restent accessibles dans les tags historiques.
+[Télécharger le dernier patch — Alpha 138](patches/bahamut-fr-alpha-138.xdelta), **sans compression secondaire LZMA**. Le dossier `patches/` conserve uniquement cette version ; les anciennes restent accessibles dans les tags historiques.
 
 Utiliser la ROM japonaise CYJJ révision 00 de 64 Mio, CRC32 `1306A2ED`, SHA-256 `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`.
 
 ```powershell
-xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-137.xdelta fr-alpha-137.nds
-Get-FileHash -Algorithm SHA256 fr-alpha-137.nds
+xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-138.xdelta fr-alpha-138.nds
+Get-FileHash -Algorithm SHA256 fr-alpha-138.nds
 ```
 
-Résultat attendu : CRC32 `9EC0A808`, SHA-256 `030db6acc78cde1ecb5c00ce781ffa738d170cf76d61d9cca9a9e985d69da31f`.
+Résultat attendu : CRC32 `3014922E`, SHA-256 `102ce57b81a7953decbb84a16baec4361eeee95e46fcb63374558a980ef49cb9`.
 
-## Nouveautés Alpha 137
+## Nouveautés Alpha 138
 
-Corrections de texte sur l’écran du clavier de saisie (voir [docs/ALPHA_137.md](docs/ALPHA_137.md)) :
-- `data/text/txt_menu.dtx/18261980/0` : `AlphaNum.` (`63 px`) → `A/1` (`26 px`), rentre dans l’onglet gauche.
-- `data/text/txt_menu.dtx/1823cf6d/0` : `Valider` (`45 px`) → `OK` (`18 px`), rentre proprement dans le bouton.
-- `SPACE`, `BACK` et les 4 touches grises (`゛`, `゜`, `カナ`, `小字`) sont des **éléments graphiques** (sprites/tuiles) et non des chaînes `.dtx`.
+Corrections de texte sur l’écran de sauvegarde (voir [docs/ALPHA_138.md](docs/ALPHA_138.md)) :
+- `data/text/txt_menu.dtx/18255662/0` : `Sauvegarder` (`80 px`) → `Sauv.` (`36 px`).
+- `data/text/txt_menu.dtx/1823cf72/0` : `Retour` (`43 px`) → `Ret.` (`27 px`).
+- `data/text/txt_quest.dtx/1814b424/0` : `1-2 Le départ d’un héros` (`167 px`) → `1-2 Le héros part` (`121 px`).
+- `- SAVE DATA -` et `- NEXT MISSION -` sont des en-têtes **graphiques 2D** (hors `.dtx`).
 
 ## Correctif graphique conservé (Alpha 129)
 

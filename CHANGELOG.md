@@ -527,3 +527,7 @@ Abaissement du glyphe natif `a` (`0x8281`) dans NFTR clé `1` (de `rows 3..9` à
 ## Alpha 137
 
 Raccourcissement des libellés texte du clavier de saisie : `AlphaNum.` (`63 px`) → `A/1` (`26 px`) et `Valider` (`45 px`) → `OK` (`18 px`). Documentation du fait que `SPACE`, `BACK` et les 4 touches grises (`゛`, `゜`, `カナ`, `小字`) sont intégrés aux ressources graphiques du clavier et non aux `.dtx`. Patch `xdelta3` VCDIFF sans compression secondaire (`203 139` octets) vérifié octet par octet.
+
+## Alpha 138
+
+Corrections sur l’écran de sauvegarde : `Sauvegarder` (`18255662/0`, `80 px`) → `Sauv.` (`36 px`), `Retour` (`1823cf72/0`, `43 px`) → `Ret.` (`27 px`) et `1-2 Le départ d’un héros` (`167 px`) → `1-2 Le héros part` (`121 px`). `- SAVE DATA -` et `- NEXT MISSION -` sont des en-têtes graphiques 2D hors `.dtx`. Patch `xdelta3` VCDIFF sans compression secondaire (`203 169` octets) vérifié octet par octet.

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "data/text/txt_menu.dtx/1823cf72/0",
+    "raison": "bouton_retour_trop_large_43px_vers_27px",
+    "ancien": "Retour",
+    "nouveau": "Ret.",
+    "ancien_px": 43,
+    "nouveau_px": 27
+  },
+  {
+    "id": "data/text/txt_menu.dtx/18255662/0",
+    "raison": "bouton_save_screen_trop_large_80px_vers_36px",
+    "ancien": "Sauvegarder",
+    "nouveau": "Sauv.",
+    "ancien_px": 80,
+    "nouveau_px": 36
+  },
+  {
+    "id": "data/text/txt_quest.dtx/1814b424/0",
+    "raison": "titre_1_2_trop_large_167px_vers_116px",
+    "ancien": "1-2 Le départ d’un héros",
+    "nouveau": "1-2 Le héros part",
+    "ancien_px": 167,
+    "nouveau_px": 121
+  }
+]
