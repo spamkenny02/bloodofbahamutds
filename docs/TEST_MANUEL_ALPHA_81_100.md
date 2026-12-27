@@ -15,3 +15,4 @@ Fiche à renseigner par le mainteneur. Les tests automatiques ne valident pas la
 | Alpha 89 | Matériaux de Fenrir : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
 | Alpha 90 | Matériaux d’Ifrit I : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
 | Alpha 91 | Matériaux d’Ifrit II : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
+| Alpha 92 | Matériaux de Gilgamesh I : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
