@@ -10,9 +10,10 @@ import bahamut as b
 import french_font as f
 from build_localization import build, edit_index, encode
 from event_script import cross_reference
+from resource_audit import CREDITS, credit_rows
 
 
-COUNTS = {12:94, 13:114, 14:134, 15:152, 16:164, 17:179, 18:192, 19:209, 20:231}
+COUNTS = {12:94, 13:114, 14:134, 15:152, 16:164, 17:179, 18:192, 19:209, 20:231,21:243,22:249,23:261,24:271,25:282,26:300,27:311,28:321,29:335,30:349}
 
 def check(version, jp_path, result_path):
     root = Path(__file__).resolve().parents[1]
@@ -38,7 +39,7 @@ def check(version, jp_path, result_path):
         else:
             assert target[identifier][2] == raw
     assert {a['path'] for a, z in zip(jp.map(), result.map())
-            if a['sha256'] != z['sha256']} == {b.FONT, b.MENU, b.EVENT}
+            if a['sha256'] != z['sha256']} == ({b.FONT} | {source[row['id']][0] for row in doc['edits']})
     for section in ('ARM9', 'ARM7', 'OV9', 'OV7', 'FNT'):
         assert jp.inventory()['sections'][section] == result.inventory()['sections'][section]
     assert len(cross_reference(result)[0]) == 1245

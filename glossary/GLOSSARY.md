@@ -67,3 +67,8 @@ Bonus d’exp. ; Dégâts ; Exp. de base ; Temps réalisé ; Bonus d’alliés ;
 Alpha 20 — Personnages et consultation
 
 Puissance ; Puissance ; Recette ; Informations ; Infos de combat ; Histoire ; Attaque spéciale ; Techniques ; Points faibles ; <FF17>Niveau insuffisant !<FF1F> ; <FF17>Équipement impossible !<FF1F> ; Tablettes scellées ; Résous les énigmes / des tablettes. ; Choisis ton personnage. ; Renommer ; Choisis une tablette / à desceller. ; Touche les symboles / dans le bon ordre. ; Réessayer ; Cette tablette est descellée. ; Choisis un objet à consulter. ; Choisis un titre à consulter. ; Choisis un guide à consulter.. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 21 — Noms et identité
+
+Nom du joueur ; Ibuki ; Ren ; Yui ; Kamo ; Ryuma ; Santiago ; Aslan ; Musca ; Yukine ; Santiago ; Soldat d’Ifrit. Choix provisoires à valider en contexte visuel.

@@ -1,0 +1,9 @@
+# Tests manuels · Alpha 21 à 30
+
+Fiche à renseigner par le mainteneur. Les tests automatiques ne valident pas la mise en page réelle. Utiliser une sauvegarde d’essai et vérifier la version appliquée. Les fiches Alpha 11 et 12 restent applicables.
+
+| Version | Parcours | Résultat |
+| --- | --- | --- |
+
+
+| Alpha 21 | Noms et identité : vérifier lisibilité, accents, largeur des onglets et boutons, retours à la ligne, validation et annulation | À renseigner |
