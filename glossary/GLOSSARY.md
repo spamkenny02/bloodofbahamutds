@@ -92,3 +92,8 @@ Gigant le manchot ; Fenrir le loup d’argent ; Ifrit l’ardent ; Gilgamesh aux
 Alpha 25 — Géants ultimes
 
 Gigant ultime ; Fenrir ultime ; Ifrit ultime ; Gilgamesh ultime ; Shiva ultime ; Bahamut ultime ; Gladion ultime ; Vanargand ultime ; Belzébuth ultime ; Durga ultime ; Chaos-Bahamut. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 26 — Crédits de création
+
+<FF17>Réalisation ; <FF17>Coréalisation ; <FF17>Conception du jeu ; <FF17>Illustration des personnages ; <FF17>Direction artistique ; <FF17>Responsable graphique ; <FF17>Personnages en pixels 2D ; <FF17>Musique ; <FF17>Direction du développement ; <FF17>Conception principale ; <FF17>Conception ; <FF17>Programmation principale ; <FF17>Programmation ; <FF17>Effets graphiques ; <FF17>Animation ; <FF17>Graphismes des cartes ; <FF17>Graphismes 2D ; <FF17>Remerciements. Choix provisoires à valider en contexte visuel.
