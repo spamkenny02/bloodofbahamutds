@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "correctif": "Reflow de toutes les répliques visibles dans la vidéo",
+  "patch_octets": 200578,
+  "patch_sha256": "a733ecfbbffff2868966a703c8de31ba5994f7882b6a1859a9e8fa40bdea51ef",
+  "base_jp_crc32": "1306A2ED",
+  "cible_crc32": "9371D930",
+  "cible_sha256": "a9ec5e412d4251b66f4efadb58d7875de8eb202f7ecd47888c0525a662d37461",
+  "entete_hex": "d6c3c40000",
+  "compresseur_secondaire": null
+}
