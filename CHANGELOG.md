@@ -447,3 +447,7 @@ Inventaire des images JP et EN v1.07, carte NitroFS, lecture des DTX et échanti
 ## Alpha 112
 
 240 entrées provisoires ajoutées ; 3243 entrées cumulées. Brouillons à relire, hauteurs non validées. Contrôles de conservation, reconstruction déterministe et patch réappliqué vérifiés. Aucun essai en émulateur.
+
+## Alpha 113
+
+240 entrées provisoires ajoutées ; 3483 entrées cumulées. Brouillons à relire, hauteurs non validées. Contrôles de conservation, reconstruction déterministe et patch réappliqué vérifiés. Aucun essai en émulateur.
