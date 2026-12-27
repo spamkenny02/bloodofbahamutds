@@ -499,3 +499,7 @@ Correction réelle du contour noir manquant sur les 36 glyphes français dans le
 ## Alpha 130
 
 52 corrections linguistiques et techniques sur le manifeste cumulatif (5 846 entrées) : traduction de 5 dialogues encore en anglais et réécriture d’une réplique cassée dans `data/event/event_txt.dpk/123d4215/` (`103`–`106`, `108`, `110`), réduction du libellé de menu `txt_menu.dtx/182492c2/0` (`208 px` → `168 px`), réécriture depuis le japonais de 11 dialogues à balise de nom corrompue (dont `11f0e92a/43/1` et `11f0e92a/45/1`), et ajout de l’espace manquant autour de 34 balises `<FF5X><FF30>...`. Correctif de contour NFTR d’Alpha 129 conservé intact. Patch `xdelta3` VCDIFF sans compression secondaire (`203 169` octets) vérifié octet par octet.
+
+## Alpha 131
+
+Correction des 3 débordements observés dans MelonDS sur l’écran **MISSION CLEAR!** : titre `1-1 L’invocateur du destin` (`176 px`) raccourci en `1-1 L’élu du destin` (`125 px`), `Temps réalisé` (`85 px`) raccourci en `Temps` (`38 px`), et `Prochain niveau` (`102 px`) raccourci en `Niv. suiv.` (`61 px`). Rendu du contour noir des accents (`é`, `à`, `ê`…) confirmé en jeu dans MelonDS. Patch `xdelta3` VCDIFF sans compression secondaire (`203 075` octets) vérifié octet par octet.

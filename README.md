@@ -1,27 +1,26 @@
-# Blood of Bahamut FR · Alpha 130
+# Blood of Bahamut FR · Alpha 131
 
 Version expérimentale française : **192 crédits relus**, dont 188 entrées conservées et quatre mentions traduites ; **164 champs d’objets relus** et corrections ciblées des brouillons. Le catalogue contient 5 164 entrées FR. Les autres brouillons, les images et le rendu en jeu restent à vérifier.
 
 ## Appliquer le patch
 
-[Télécharger le dernier patch — Alpha 130](patches/bahamut-fr-alpha-130.xdelta), **sans compression secondaire LZMA**. Le dossier `patches/` conserve uniquement cette version ; les anciennes restent accessibles dans les tags historiques.
+[Télécharger le dernier patch — Alpha 131](patches/bahamut-fr-alpha-131.xdelta), **sans compression secondaire LZMA**. Le dossier `patches/` conserve uniquement cette version ; les anciennes restent accessibles dans les tags historiques.
 
 Utiliser la ROM japonaise CYJJ révision 00 de 64 Mio, CRC32 `1306A2ED`, SHA-256 `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`.
 
 ```powershell
-xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-130.xdelta fr-alpha-130.nds
-Get-FileHash -Algorithm SHA256 fr-alpha-130.nds
+xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-131.xdelta fr-alpha-131.nds
+Get-FileHash -Algorithm SHA256 fr-alpha-131.nds
 ```
 
-Résultat attendu : CRC32 `5D0FDAB0`, SHA-256 `97b887136cbb8fc73a0fcd44f31fbcd0f9e215bff6b7d9694d3cd8a2a122da59`.
+Résultat attendu : CRC32 `EA776761`, SHA-256 `7bfc66633be0c8cb0836656c81eb330af5315117ec7d7479e6f459d1f146cbd2`.
 
-## Nouveautés Alpha 130
+## Nouveautés Alpha 131
 
-52 entrées corrigées depuis Alpha 129 (voir [docs/ALPHA_130.md](docs/ALPHA_130.md) et [reports/corrections-alpha-130.json](reports/corrections-alpha-130.json)) :
-- **5 dialogues encore en anglais** dans `data/event/event_txt.dpk/123d4215/` (`103`, `104`, `105`, `106`, `110`) traduits depuis le japonais + **1 réplique réécrite** (`108`).
-- **1 libellé de menu dépassant 200 px** corrigé (`txt_menu.dtx/182492c2/0` : `208 px` → `168 px`).
-- **11 dialogues à balise de nom corrompue** relus et réécrits depuis le japonais (dont `11f0e92a/43/1` et `11f0e92a/45/1` de l’introduction).
-- **34 espacements manquants** rétablis autour des balises de nom `<FF5X><FF30>...`.
+Corrections de mise en page observées sur l’écran **MISSION CLEAR!** dans MelonDS (voir [docs/ALPHA_131.md](docs/ALPHA_131.md) et [reports/corrections-alpha-131.json](reports/corrections-alpha-131.json)) :
+- `data/text/txt_quest.dtx/1814b41a/0` : `1-1 L’invocateur du destin` (`176 px`) → `1-1 L’élu du destin` (`125 px`), ne déborde plus du cadre supérieur.
+- `data/text/txt_menu.dtx/1824448e/0` : `Temps réalisé` (`85 px`) → `Temps` (`38 px`), ne chevauche plus le chrono `01:26`.
+- `data/text/txt_menu.dtx/1823cffe/0` : `Prochain niveau` (`102 px`) → `Niv. suiv.` (`61 px`), ne chevauche plus la barre de progression.
 
 ## Correctif graphique conservé (Alpha 129)
 

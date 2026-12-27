@@ -1,0 +1,20 @@
+[
+  {
+    "id": "data/text/txt_menu.dtx/1823cffe/0",
+    "raison": "label_mission_clear_chevauche_barre_102px_vers_61px",
+    "ancien": "Prochain niveau",
+    "nouveau": "Niv. suiv."
+  },
+  {
+    "id": "data/text/txt_menu.dtx/1824448e/0",
+    "raison": "label_mission_clear_chevauche_0126_85px_vers_38px",
+    "ancien": "Temps réalisé",
+    "nouveau": "Temps"
+  },
+  {
+    "id": "data/text/txt_quest.dtx/1814b41a/0",
+    "raison": "titre_mission_clear_debordement_176px_vers_125px",
+    "ancien": "1-1 L’invocateur du destin",
+    "nouveau": "1-1 L’élu du destin"
+  }
+]
