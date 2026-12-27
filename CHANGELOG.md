@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 109
+
+22 textes pour matériaux de shiva ultime, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 108
 
 30 textes pour matériaux de gilgamesh ultime, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
