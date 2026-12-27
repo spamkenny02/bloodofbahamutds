@@ -11,3 +11,4 @@
 | Alpha 115 | Noms et descriptions, récit et missions du lot, accents, pages FF20, retours à la ligne, débordements horizontaux et verticaux, contrôles dynamiques | À vérifier |
 | Alpha 116 | Noms et descriptions, récit et missions du lot, accents, pages FF20, retours à la ligne, débordements horizontaux et verticaux, contrôles dynamiques | À vérifier |
 | Alpha 117 | Noms et descriptions, récit et missions du lot, accents, pages FF20, retours à la ligne, débordements horizontaux et verticaux, contrôles dynamiques | À vérifier |
+| Alpha 118 | Noms et descriptions, récit et missions du lot, accents, pages FF20, retours à la ligne, débordements horizontaux et verticaux, contrôles dynamiques | À vérifier |

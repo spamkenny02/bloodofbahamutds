@@ -585,3 +585,7 @@ Le test check_workspace.py Alpha 110 passe : 7 642 sources, catalogue vers manif
 ## Alpha 117
 
 4441 entrées du manifeste vérifiées : sources et contrôles préservés, champs non modifiés identiques, conservation du cumul, reconstruction déterministe et patch réappliqué identique. Les 1678 nouvelles entrées depuis Alpha 110 sont provisoires et leur hauteur n’est pas validée. Voir ALPHA_117.md.
+
+## Alpha 118
+
+4681 entrées du manifeste vérifiées : sources et contrôles préservés, champs non modifiés identiques, conservation du cumul, reconstruction déterministe et patch réappliqué identique. Les 1918 nouvelles entrées depuis Alpha 110 sont provisoires et leur hauteur n’est pas validée. Voir ALPHA_118.md.
