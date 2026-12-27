@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 71
+
+22 textes pour dernières armes à feu, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 70
 
 32 textes pour armes à feu avancées, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
