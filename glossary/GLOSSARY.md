@@ -107,3 +107,8 @@ Alpha 27 — Crédits du récit et du son
 Alpha 28 — Crédits techniques
 
 <FF17>Conception ; <FF17>Coordination ; <FF17>Coordination adjointe ; <FF17>Ingénierie technique ; <FF17>Assistance technique ; <FF17>Tests ; <FF17>Responsable ; <FF17>Responsable principal ; <FF17>Direction générale ; <FF17>Responsable. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 29 — Crédits de soutien et production
+
+<FF17>Service client ; <FF17>Centre d’information ; <FF17>Équipe de soutien ; <FF17>Conseil en classification ; <FF17>Responsable classification ; <FF17>Équipe juridique ; <FF17>Vice-présidence principale ; <FF17>Direction générale ; <FF17>Responsable principal ; <FF17>Responsables ; <FF17>Équipe ; <FF17>Coproduction ; <FF17>Production ; <FF17>Direction de production. Choix provisoires à valider en contexte visuel.
