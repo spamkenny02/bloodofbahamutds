@@ -35,11 +35,8 @@ BASES = {
     "Æ": ".########/#...#..../#...#..../########./#...#..../#...#..../#...#####",
     "Œ": ".###.####/#...#..../#...#..../#...####./#...#..../#...#..../.###.####",
 }
-# Accents use thicker strokes so the DS text renderer gives them the same dark
-# edge as the connected body of the letter. Single diagonal pixels render as
-# isolated white dots in dialogue text.
-MARKS = {"\u0300": (".##..", "..##."), "\u0301": ("..##.", "...##"),
-         "\u0302": (".###.", "..#.."), "\u0308": (".##.#", ".....")}
+MARKS = {"\u0300": (".#...", "..#.."), "\u0301": ("...#.", "..#.."),
+         "\u0302": ("..#..", ".#.#."), "\u0308": (".#.#.", ".....")}
 
 
 @dataclass(frozen=True)
@@ -87,22 +84,33 @@ def draw(char, width, height, size):
     rows[start:start + len(graphic)] = ["." + row for row in graphic]
     if marks:
         if marks[0] == "\u0327":
-            rows[10 + shift_y:12 + shift_y] = ["..##", ".##."]
+            rows[10 + shift_y:12 + shift_y] = ["...#", "..#"]
         else:
             top = start if base.isupper() else start + 2
-            # Keep lowercase marks inside the renderer's outlined vertical
-            # band; the two leading rows are not outlined by melonDS.
-            mark_start = top - 2 if not base.isupper() else top - 3
-            rows[mark_start:mark_start + 2] = ["." + row for row in MARKS[marks[0]]]
-            # The renderer outlines connected components. Lowercase accents
-            # otherwise float one empty row above the body and stay unoutlined.
-            if not base.isupper():
-                bridge = list(rows[top - 1])
-                bridge[min(2, len(bridge) - 1)] = "#"
-                rows[top - 1] = "".join(bridge)
+            rows[top - 3:top - 1] = ["." + row for row in MARKS[marks[0]]]
     pixels = [2 if ch == "#" else 0 for row in rows for ch in row.ljust(width, ".")]
     if len(pixels) != width * height or ink >= width:
         raise ValueError("Bitmap trop grand pour la cellule NFTR")
+    # Bake the 1-pixel 8-neighbor outline (value 1) directly into the 2bpp NFTR
+    # bitmap, matching every native glyph in the three fonts.
+    outlined = list(pixels)
+    for y in range(height):
+        for x in range(width):
+            if pixels[y * width + x] == 2:
+                continue
+            for dy in (-1, 0, 1):
+                ny = y + dy
+                if not 0 <= ny < height:
+                    continue
+                for dx in (-1, 0, 1):
+                    nx = x + dx
+                    if 0 <= nx < width and pixels[ny * width + nx] == 2:
+                        outlined[y * width + x] = 1
+                        break
+                else:
+                    continue
+                break
+    pixels = outlined
     pixels.extend([0] * ((-len(pixels)) % 4))
     packed = bytes(sum(pixels[i + x] << (6 - 2 * x) for x in range(4))
                    for i in range(0, len(pixels), 4))

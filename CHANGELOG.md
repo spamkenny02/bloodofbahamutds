@@ -491,3 +491,7 @@ Patch régénéré au format VCDIFF sans compression secondaire (`-S none`) et s
 ## Alpha 128
 
 Accents minuscules abaissés et reliés au corps du glyphe pour conserver le contour noir dans MelonDS. Reconstruction, patch xdelta et réapplication vérifiés ; test visuel effectué dans MelonDS.
+
+## Alpha 129
+
+Correction réelle du contour noir manquant sur les 36 glyphes français dans les trois NFTR (`data/font.dpk`). Le moteur DS ne génère pas les contours dynamiquement : les glyphes natifs encodent le contour noir directement dans le bitmap `PLGC` 2 bpp avec la valeur de pixel `1` en voisinage 8-connexe autour du blanc (`2`). `tools/french_font.py` rétablit les accents fins d’Alpha 05 et génère désormais ce contour `1` pour chaque glyphe français, tout en conservant les largeurs et les glyphes natifs intacts. Patch `xdelta3` VCDIFF sans compression secondaire (`203 358` octets) vérifié octet par octet.
