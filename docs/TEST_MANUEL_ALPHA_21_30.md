@@ -10,3 +10,6 @@ Fiche à renseigner par le mainteneur. Les tests automatiques ne valident pas la
 
 
 | Alpha 22 | Profils des personnages : vérifier lisibilité, accents, largeur des onglets et boutons, retours à la ligne, validation et annulation | À renseigner |
+
+
+| Alpha 23 | Types de combat : vérifier lisibilité, accents, largeur des onglets et boutons, retours à la ligne, validation et annulation | À renseigner |

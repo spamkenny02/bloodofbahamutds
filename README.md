@@ -1,21 +1,21 @@
-# Blood of Bahamut FR · Alpha 22
+# Blood of Bahamut FR · Alpha 23
 
-Projet de localisation française pour Nintendo DS. Alpha 22 ajoute 6 textes pour profils des personnages. Le manifeste cumulatif compte 231 champs DTX, 18 champs événementiels et 0 champs de crédits, et 0 rubriques de crédits, soit 249 entrées. Contrôles automatiques vérifiés, essais en émulateur à effectuer par le mainteneur.
+Projet de localisation française pour Nintendo DS. Alpha 23 ajoute 12 textes pour types de combat. Le manifeste cumulatif compte 243 champs DTX, 18 champs événementiels et 0 champs de crédits, et 0 rubriques de crédits, soit 261 entrées. Contrôles automatiques vérifiés, essais en émulateur à effectuer par le mainteneur.
 
 ## Appliquer le patch
 
 Décompresser l’image japonaise de 64 Mio, **CYJJ, révision 00**, CRC32 **1306A2ED**, puis utiliser xdelta3. Les commandes ci-dessous partent de la racine du dossier.
 
 ```powershell
-xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-22.xdelta build/fr-alpha-22.nds
-Get-FileHash -Algorithm SHA256 build/fr-alpha-22.nds
+xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-23.xdelta build/fr-alpha-23.nds
+Get-FileHash -Algorithm SHA256 build/fr-alpha-23.nds
 ```
 
 - SHA-256 JP attendu `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`
-- CRC32 FR attendu `D1FB469D`
-- SHA-256 FR attendu `73c5c244beb53f6194809e2f2e64855785a72058b6b1e91931dabe5168bb1b0a`
+- CRC32 FR attendu `F37A10E2`
+- SHA-256 FR attendu `75b88e1e9515572fd3ed2ed234f7b95388d762e67f20c81e4296f8f5677b4e21`
 
-Ouvrir la ROM de test et lancer **NEW GAME**, puis confirmer les noms par défaut. Les invites et la première réplique en français sont observées dans melonDS pour Alpha 05. Les nouveaux écrans restent à parcourir. Voir la fiche de tests manuels Alpha 22 dans docs/TEST_MANUEL_ALPHA_13_20.md.
+Ouvrir la ROM de test et lancer **NEW GAME**, puis confirmer les noms par défaut. Les invites et la première réplique en français sont observées dans melonDS pour Alpha 05. Les nouveaux écrans restent à parcourir. Voir la fiche de tests manuels Alpha 23 dans docs/TEST_MANUEL_ALPHA_13_20.md.
 
 ## Extraire et reconstruire
 
@@ -23,11 +23,11 @@ Python 3.11 ou ultérieur. Les outils Python utilisent la bibliothèque standard
 
 ```powershell
 python tools/bahamut.py survey jp.nds en.nds extracted/local
-python tools/build_localization.py jp.nds translations/alpha-22.json build/fr-reconstruit.nds
-python tests/check_release.py 22 jp.nds build/fr-reconstruit.nds
+python tools/build_localization.py jp.nds translations/alpha-23.json build/fr-reconstruit.nds
+python tests/check_release.py 23 jp.nds build/fr-reconstruit.nds
 python tools/build_patch.py jp.nds build/fr-reconstruit.nds patches/fr-reconstruit.xdelta
 ```
 
 `build_patch.py` accepte `--xdelta` pour indiquer le chemin de l’exécutable xdelta3. L’option `extract` de `bahamut.py` extrait individuellement les fichiers NitroFS. Les catalogues complets sont générés avec les images locales.
 
-[Manifeste Alpha 22](translations/alpha-22.json) · [Rapport Alpha 22](docs/ALPHA_22.md) · [Rapports précédents](docs/ALPHA_08.md) · [Feuille de route](ROADMAP.md)
+[Manifeste Alpha 23](translations/alpha-23.json) · [Rapport Alpha 23](docs/ALPHA_23.md) · [Rapports précédents](docs/ALPHA_08.md) · [Feuille de route](ROADMAP.md)
