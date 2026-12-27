@@ -119,7 +119,39 @@ def draw(char, width, height, size):
     return packed, bytes((0, ink, ink + 1))
 
 
-def patch_nftr(data):
+# Lower the overly tall native fullwidth 'a' (0x8281) in NFTR key=1 from rows
+# 3..9 to rows 5..9 so it aligns cleanly with the x-height of c/e/m/n/o/s/u/x.
+# Original width/advance (0, 8, 8) is preserved so no text layout shifts.
+LOWER_A_KEY1 = (
+    "...........",
+    "...........",
+    "...........",
+    "...........",
+    ".------....",
+    "--####--...",
+    "-----##-...",
+    "--#####-...",
+    "-#---##-...",
+    "--#####-...",
+    ".-------...",
+    "...........",
+)
+
+
+def pack_ascii_glyph(rows, width, height, size):
+    palette = {".": 0, "-": 1, "#": 2}
+    pixels = [palette[ch] for row in rows for ch in row.ljust(width, ".")]
+    if len(pixels) != width * height:
+        raise ValueError("Bitmap incompatible avec la cellule NFTR")
+    pixels.extend([0] * ((-len(pixels)) % 4))
+    packed = bytes(sum(pixels[i + x] << (6 - 2 * x) for x in range(4))
+                   for i in range(0, len(pixels), 4))
+    if len(packed) != size:
+        raise ValueError("Encodage de cellule NFTR incompatible")
+    return packed
+
+
+def patch_nftr(data, key=None):
     blocks = list(b.sections_nftr(data))
     finf, bitmap, metrics = [bytearray(block) for _, block in blocks[:3]]
     if data[:4] != b"RTFN" or [blk[:4] for blk in (finf, bitmap, metrics)] != [b"FNIF", b"PLGC", b"HDWC"]:
@@ -134,6 +166,10 @@ def patch_nftr(data):
     total = last + 1
     del bitmap[16 + total * size:]
     del metrics[16 + total * 3:]
+    if key == 1 and 0x8281 in known and (width, height) == (11, 12):
+        gid_a = known[0x8281]
+        start_a = 16 + gid_a * size
+        bitmap[start_a:start_a + size] = pack_ascii_glyph(LOWER_A_KEY1, width, height, size)
     maps = [bytearray(block) for _, block in blocks[3:]]
     scan = maps[-1]
     if struct.unpack_from("<HHH", scan, 8) != (0, 0xffff, 2):
@@ -166,7 +202,7 @@ def package(data):
     header = bytearray(data[:members[0][1]])
     output = bytearray()
     for i, (key, _, font) in enumerate(members):
-        raw = patch_nftr(font)
+        raw = patch_nftr(font, key=key)
         raw += b"\xee" * ((-len(raw)) % 16)
         struct.pack_into("<III", header, 4 + 12 * i, key, len(header) + len(output), len(raw))
         output.extend(raw)

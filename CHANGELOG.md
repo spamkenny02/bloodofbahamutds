@@ -519,3 +519,7 @@ Contournement du bug de superposition `<FF20>` sur `data/event/event_txt.dpk/11f
 ## Alpha 135
 
 Reflow ciblé des 69 narrations flottantes (`opcode 0x10`, type de boîte `args[0] == 5` uniquement, sur 98 entrées) avec découpage propre aux espaces ≤ `175 px` (balises de nom estimées prudemment à `64 px`). Aucun dialogue standard (`args[0] != 5`) modifié. Corrige la coupure `org / ueil` de `11f0e92a/47/1`, les lignes de fin non découpées (`633–964 px`), et 4 coquilles (`=Ouga`, `L’héros`, `brandillé`, `seul j ai`). Patch `xdelta3` VCDIFF sans compression secondaire (`203 149` octets) vérifié octet par octet.
+
+## Alpha 136
+
+Abaissement du glyphe natif `a` (`0x8281`) dans NFTR clé `1` (de `rows 3..9` à `rows 5..9`) pour aligner sa hauteur d’x sur `c/e/m/n/o/s/u/x`, avec contour noir 8-connexe (valeur `1`) et largeur `(0, 8, 8)` inchangée. Patch `xdelta3` VCDIFF sans compression secondaire (`203 168` octets) vérifié octet par octet.
