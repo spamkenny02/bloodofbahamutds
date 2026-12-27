@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 93
+
+18 textes pour matériaux de gilgamesh ii, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 92
 
 20 textes pour matériaux de gilgamesh i, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
