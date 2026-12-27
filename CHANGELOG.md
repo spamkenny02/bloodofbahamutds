@@ -515,3 +515,7 @@ Corrections sur l’écran **Détails / MATERIALS** : `Conditions d’obtention`
 ## Alpha 134
 
 Contournement du bug de superposition `<FF20>` sur `data/event/event_txt.dpk/11f0e92a/28/1` : réplique regroupée sur une seule page de 3 lignes courtes (`[131, 127, 132] px`), via une exception explicite (`autoriser_suppression_ff20: true`) dans `tools/build_localization.py`. Les 86 autres occurrences de `<FF20>` restent intactes. Patch `xdelta3` VCDIFF sans compression secondaire (`203 092` octets) vérifié octet par octet.
+
+## Alpha 135
+
+Reflow ciblé des 69 narrations flottantes (`opcode 0x10`, type de boîte `args[0] == 5` uniquement, sur 98 entrées) avec découpage propre aux espaces ≤ `175 px` (balises de nom estimées prudemment à `64 px`). Aucun dialogue standard (`args[0] != 5`) modifié. Corrige la coupure `org / ueil` de `11f0e92a/47/1`, les lignes de fin non découpées (`633–964 px`), et 4 coquilles (`=Ouga`, `L’héros`, `brandillé`, `seul j ai`). Patch `xdelta3` VCDIFF sans compression secondaire (`203 149` octets) vérifié octet par octet.

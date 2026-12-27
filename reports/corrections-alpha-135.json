@@ -1,0 +1,416 @@
+[
+  {
+    "id": "data/event/event_txt.dpk/11f0e929/3/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Les peuples vivaient sur\nles <FF1F><FF16>géants<FF1F><FF11> endormis,\noù ils bâtirent des royaumes.<FF1F>",
+    "nouveau": "<FF11>Les peuples vivaient sur\nles <FF1F><FF16>géants<FF1F><FF11> endormis, où ils\nbâtirent des royaumes.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/11f0e929/6/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>La guerre embrasa le monde.\nLes peuples fuirent,\nlaissant leurs royaumes.<FF1F>",
+    "nouveau": "<FF11>La guerre embrasa le\nmonde. Les peuples fuirent,\nlaissant leurs royaumes.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/11f0e929/7/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Certains défièrent le destin\net continuèrent\nd’affronter les géants.<FF1F>",
+    "nouveau": "<FF11>Certains défièrent le\ndestin et continuèrent\nd’affronter les géants.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/11f0e92a/42/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF16><FF53><FF30><FF30><FF30><FF30><FF30><FF30><FF1F><FF11>... Rêver de devenir\nun héros pour\nreconquérir sa patrie.<FF1F>",
+    "nouveau": "<FF16><FF53><FF30><FF30><FF30><FF30><FF30><FF30><FF1F><FF11>... Rêver de\ndevenir un héros pour\nreconquérir sa patrie.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/11f0e92a/44/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF16><FF57><FF30><FF30><FF30><FF30><FF30><FF30><FF1F><FF11>... Pour exprimer à\nnouveau ses sentiments\nà l’être aimé autrefois.<FF1F>",
+    "nouveau": "<FF16><FF57><FF30><FF30><FF30><FF30><FF30><FF30><FF1F><FF11>... Pour\nexprimer à nouveau ses\nsentiments à l’être aimé\nautrefois.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/11f0e92a/47/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF16><FF56><FF30><FF30><FF30><FF30><FF30><FF30>=Ouga<FF1F><FF11>... En portant l’orgueil\nde sa lignée comme une\ncolère envers lui-même.<FF1F>",
+    "nouveau": "<FF16><FF56><FF30><FF30><FF30><FF30><FF30><FF30>-Ouga<FF1F><FF11>... En\nportant l’orgueil de sa\nlignée comme une colère\nenvers lui-même.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/12002781/3/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Récupérer la patrie perdue ...\nLa guerre désespérée n’est\npas terminée.<FF1F>",
+    "nouveau": "<FF11>Récupérer la patrie perdue\n... La guerre désespérée\nn’est pas terminée.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/12002781/4/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>De petits humains qui défient\nle géant. Croyant en l’espoir\net fidèles à leur volonté, ils\ncontinuent de brandir leur\népée.<FF1F>",
+    "nouveau": "<FF11>De petits humains qui\ndéfient le géant. Croyant\nen l’espoir et fidèles à\nleur volonté, ils continuent\nde brandir leur épée.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/12002781/5/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Qu’attend-on à l’issue de la\nbataille ? Il ne reste qu’à\navancer ...<FF1F>",
+    "nouveau": "<FF11>Qu’attend-on à l’issue de\nla bataille ? Il ne reste\nqu’à avancer ...<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/12002b69/16/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Là, Fenrir s’effondra et\ns’endormit pour une longue éternité...<FF1F><FF20><FF11>J’ai perdu mon épouse, seul j ai survécu...<FF1F>",
+    "nouveau": "<FF11>Là, Fenrir s’effondra et\ns’endormit pour une longue\néternité...<FF1F><FF20><FF11>J’ai perdu mon épouse,\nseul j’ai survécu...<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/120f69c1/4/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Le peuple d’Ifrit a relevé le\ndéfi du géant réveillé et a\nconsumé la flamme de sa vie.\nLes braises restantes ont été\nconfiées au chef de la tribu\n...<FF1F>",
+    "nouveau": "<FF11>Le peuple d’Ifrit a relevé\nle défi du géant réveillé\net a consumé la flamme de\nsa vie. Les braises\nrestantes ont été confiées\nau chef de la tribu ...<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/121eac01/3/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>« purgatoire » Le gardien\nGilgamesh ... Celui qui brise\nles règles ne peut échapper à\nses six lames funestes.<FF1F>",
+    "nouveau": "<FF11>« purgatoire » Le gardien\nGilgamesh ... Celui qui brise\nles règles ne peut\néchapper à ses six lames\nfunestes.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/121eac01/4/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>La folie qui hante la lame du\njugement fait trembler les\ngens ; même pendant le long\nsommeil, personne n’osait\ns’approcher ...<FF1F>",
+    "nouveau": "<FF11>La folie qui hante la lame\ndu jugement fait trembler\nles gens ; même pendant le\nlong sommeil, personne\nn’osait s’approcher ...<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/121eb7b9/53/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11><FF53><FF30><FF30><FF30><FF30><FF30><FF30>...Ton dos est trop grand pour toi.<FF1F>",
+    "nouveau": "<FF11><FF53><FF30><FF30><FF30><FF30><FF30><FF30>...Ton dos est\ntrop grand pour toi.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/121eb81d/59/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11><FF53><FF30><FF30><FF30><FF30><FF30><FF30> Je n’ai pas de pouvoir comme le tien.<FF1F>",
+    "nouveau": "<FF11><FF53><FF30><FF30><FF30><FF30><FF30><FF30> Je n’ai pas de\npouvoir comme le tien.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/121eb81d/60/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Mais je peux faire de toi un\nhéros.<FF1F>",
+    "nouveau": "<FF11>Mais je peux faire de toi\nun héros.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/122dee41/3/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>La Reine des Glaces Shiva ...\nEnveloppée de beautés\nenvoûtantes, elle enivre ceux\nqui s’y laissent séduire.<FF1F>",
+    "nouveau": "<FF11>La Reine des Glaces Shiva\n... Enveloppée de beautés\nenvoûtantes, elle enivre\nceux qui s’y laissent\nséduire.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/122dee41/4/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Lentement, on se laisse geler\nle cœur, sans même s’en\nrendre compte, et les gens\nont continué à vénérer le\ngéant.<FF1F>",
+    "nouveau": "<FF11>Lentement, on se laisse\ngeler le cœur, sans même\ns’en rendre compte, et les\ngens ont continué à\nvénérer le géant.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/122e01ca/131/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Je l’ai rêvé maintes fois....<FF1F>",
+    "nouveau": "<FF11>Je l’ai rêvé maintes\nfois....<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/122e01ca/132/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>La couleur du crépuscule d’un\npays lointain. Au-delà des\nnuages, pour l’éternité. Un\nciel étoilé sans aurore.<FF1F>",
+    "nouveau": "<FF11>La couleur du crépuscule\nd’un pays lointain. Au-delà\ndes nuages, pour\nl’éternité. Un ciel étoilé\nsans aurore.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/122e01ca/133/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Avec vous, qui avez réalisé\nce rêve, je passe le même\ntemps... un rêve...<FF1F>",
+    "nouveau": "<FF11>Avec vous, qui avez\nréalisé ce rêve, je passe\nle même temps... un rêve...<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/122e01ca/134/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>S’il vous plaît, n’oubliez pas.\nJ’étais à vos côtés. ...Et je\nle serai encore.<FF1F>",
+    "nouveau": "<FF11>S’il vous plaît, n’oubliez\npas. J’étais à vos côtés.\n...Et je le serai encore.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/122e01ca/149/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Le couloir scellé... Le destin\nqui tourne. Ce qui dort\nprisonnier est le souvenir\néternel .... La voie du salut\nest la lumière que le cœur\néclaire.<FF1F>",
+    "nouveau": "<FF11>Le couloir scellé... Le\ndestin qui tourne. Ce qui\ndort prisonnier est le\nsouvenir éternel .... La\nvoie du salut est la\nlumière que le cœur\néclaire.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d3081/4/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Au bout de la voie sans fin,\nattend la fin du mythe ... ou\nle début de la légende.<FF1F>",
+    "nouveau": "<FF11>Au bout de la voie sans\nfin, attend la fin du\nmythe ... ou le début de la\nlégende.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d3469/16/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Pourquoi... ?<FF1F><FF20><FF11><FF53><FF30><FF30><FF30><FF30><FF30><FF30> J’ai eu l’impression... que tout le monde s’éloignait. J’ai eu un pressentiment.<FF1F>",
+    "nouveau": "<FF11>Pourquoi... ?<FF1F><FF20><FF11><FF53><FF30><FF30><FF30><FF30><FF30><FF30> J’ai eu\nl’impression... que tout le\nmonde s’éloignait. J’ai eu\nun pressentiment.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d346a/26/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Je veux rester avec toi pour\ntoujours. Juste être à tes\ncôtés et rire, des jours\nordinaires.<FF1F>",
+    "nouveau": "<FF11>Je veux rester avec toi\npour toujours. Juste être\nà tes côtés et rire, des\njours ordinaires.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d346a/27/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Comme un soleil couchant qui\nse lève sur Gigant, un\nmoment chaleureux et doux.\n...On finira par rentrer, non\n?<FF1F>",
+    "nouveau": "<FF11>Comme un soleil couchant\nqui se lève sur Gigant, un\nmoment chaleureux et\ndoux. ...On finira par\nrentrer, non ?<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d3852/40/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Devenir un héros et sauver\nles gens. La volonté que j’ai\njurée le jour du départ.<FF20><FF1F>\n<FF11>Dis <FF53><FF30><FF30><FF30><FF30><FF30><FF30>. ......Peut-on rester inchangé pour toujours ?<FF1F>",
+    "nouveau": "<FF11>Devenir un héros et\nsauver les gens. La\nvolonté que j’ai jurée le\njour du départ.<FF20><FF1F> <FF11>Dis <FF53><FF30><FF30><FF30><FF30><FF30><FF30>.\n......Peut-on rester\ninchangé pour toujours ?<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d4021/68/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>En réalité, tout le monde s’en\ndoutait. C’est qu’on n’avait\npas envie d’y croire, qu’on\nn’avait pas envie de\nl’admettre, et qu’on avait\npeur de le dire.<FF1F>",
+    "nouveau": "<FF11>En réalité, tout le monde\ns’en doutait. C’est qu’on\nn’avait pas envie d’y\ncroire, qu’on n’avait pas\nenvie de l’admettre, et\nqu’on avait peur de le\ndire.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d4022/79/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>C’est une prière modeste ....\nSi le temps s’arrêtait ainsi,\nla tristesse ne viendrait pas,\nn’est-ce pas ?<FF1F>",
+    "nouveau": "<FF11>C’est une prière modeste\n.... Si le temps s’arrêtait\nainsi, la tristesse ne\nviendrait pas, n’est-ce\npas ?<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d4022/80/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Mais sûrement ..., même dans\nl’obscurité, <FF53><FF30><FF30><FF30><FF30><FF30><FF30> on ne s’arrête pas.<FF1F>",
+    "nouveau": "<FF11>Mais sûrement ..., même\ndans l’obscurité,\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30> on ne s’arrête\npas.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d4215/111/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>La promesse atteindra\nassurément un futur invisible\n....<FF1F>",
+    "nouveau": "<FF11>La promesse atteindra\nassurément un futur\ninvisible ....<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c76a9/2/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>« Celui qui porte le sang du\ndragon » ... invocateur.<FF20><FF11>Pour relever l’épreuve accordée par les dieux,\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30> il s’envola seul.<FF1F>",
+    "nouveau": "<FF11>« Celui qui porte le sang\ndu dragon » ... invocateur.<FF20><FF11>Pour relever l’épreuve\naccordée par les dieux,\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30> il s’envola\nseul.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c76a9/3/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Compagnons du long chemin\nparcouru ..., je consigne ici,\ncomme ordre, l’espoir qui se\ntransmet vers le lendemain\nque je ne vois pas.<FF1F>",
+    "nouveau": "<FF11>Compagnons du long chemin\nparcouru ..., je consigne\nici, comme ordre, l’espoir\nqui se transmet vers le\nlendemain que je ne vois\npas.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c76a9/4/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11><FF56><FF30><FF30><FF30><FF30><FF30><FF30>... En tant que général d’Ifrit, j’ai défendu avec fierté. Je rallumerai cette flamme de la fierté sur ma terre natale.<FF1F>",
+    "nouveau": "<FF11><FF56><FF30><FF30><FF30><FF30><FF30><FF30>... En tant que\ngénéral d’Ifrit, j’ai\ndéfendu avec fierté. Je\nrallumerai cette flamme de\nla fierté sur ma terre\nnatale.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c76a9/5/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11><FF57><FF30><FF30><FF30><FF30><FF30><FF30>... Le géant n’est pas un dieu. Sème les graines de la vérité dans le monde inconnu et les nouvelles terres.<FF1F>",
+    "nouveau": "<FF11><FF57><FF30><FF30><FF30><FF30><FF30><FF30>... Le géant\nn’est pas un dieu. Sème\nles graines de la vérité\ndans le monde inconnu et\nles nouvelles terres.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c76a9/6/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Le sage <FF58><FF30><FF30><FF30><FF30><FF30><FF30>…\nIl nous a guidés durant\nmille ans. Contemple l’aube\navec ceux qui t’attendent.<FF1F>",
+    "nouveau": "<FF11>Le sage <FF58><FF30><FF30><FF30><FF30><FF30><FF30>… Il\nnous a guidés durant mille\nans. Contemple l’aube\navec ceux qui\nt’attendent.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c76a9/7/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11><FF54><FF30><FF30><FF30><FF30><FF30><FF30>... Gigant, ma terre natale... Confions le rêve que nous avons porté ensemble. L’héros, c’est toi.<FF1F>",
+    "nouveau": "<FF11><FF54><FF30><FF30><FF30><FF30><FF30><FF30>... Gigant, ma\nterre natale... Confions le\nrêve que nous avons\nporté ensemble. Le héros,\nc’est toi.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c76a9/8/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11><FF55><FF30><FF30><FF30><FF30><FF30><FF30>... Souris toujours, même dans les moments difficiles. La pensée que j’ai juré ne s’éteindra jamais. Je continuerai à vivre dans ce cœur.<FF1F>",
+    "nouveau": "<FF11><FF55><FF30><FF30><FF30><FF30><FF30><FF30>... Souris\ntoujours, même dans les\nmoments difficiles. La\npensée que j’ai juré ne\ns’éteindra jamais. Je\ncontinuerai à vivre dans\nce cœur.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c76a9/9/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>L’attente de Bahamut est le\ndestin des invocateurs...\nC’est à moi seul de le porter.<FF1F>",
+    "nouveau": "<FF11>L’attente de Bahamut est\nle destin des invocateurs...\nC’est à moi seul de le\nporter.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c76a9/10/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Il n’y a pas de nuit qui ne\ns’illumine, même dans la\ntristesse. Reçois cette\nlumière que je verserai un\njour, même pour ma part....<FF1F>",
+    "nouveau": "<FF11>Il n’y a pas de nuit qui ne\ns’illumine, même dans la\ntristesse. Reçois cette\nlumière que je verserai un\njour, même pour ma\npart....<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c789e/39/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Les mains qui se rejoignent\ndeviennent espoir. Elles\nfortifient les cœurs fragiles.<FF20><FF11>Nous ne sommes pas seuls. C’est en nous soutenant mutuellement que nous pouvons combattre.<FF1F>",
+    "nouveau": "<FF11>Les mains qui se rejoignent\ndeviennent espoir. Elles\nfortifient les cœurs\nfragiles.<FF20><FF11>Nous ne sommes pas seuls.\nC’est en nous soutenant\nmutuellement que nous\npouvons combattre.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c8649/94/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Dans le long sommeil qui nous\nattend, le chemin parcouru\ns’effacera peu à peu.<FF1F>",
+    "nouveau": "<FF11>Dans le long sommeil qui\nnous attend, le chemin\nparcouru s’effacera peu à\npeu.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c8649/97/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Porte le vœu de l’humanité\nsur ton dos et va jusqu’au\nbout. Jusqu’au-delà des\nnuages sans fin ...<FF1F>",
+    "nouveau": "<FF11>Porte le vœu de\nl’humanité sur ton dos et\nva jusqu’au bout.\nJusqu’au-delà des nuages\nsans fin ...<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c8649/98/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Tant que c’est le cœur de\nl’homme, la flamme de l’espoir\nvacille parfois.<FF1F>",
+    "nouveau": "<FF11>Tant que c’est le cœur de\nl’homme, la flamme de\nl’espoir vacille parfois.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c8649/100/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Les invocateurs tombés par\ndestin ont confié leur dernier\nvœu à ce sang.<FF1F>",
+    "nouveau": "<FF11>Les invocateurs tombés\npar destin ont confié leur\ndernier vœu à ce sang.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c8649/101/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Souhaitez <FF53><FF30><FF30><FF30><FF30><FF30><FF30>. La fierté héritée, nos cœurs ... !<FF1F>",
+    "nouveau": "<FF11>Souhaitez <FF53><FF30><FF30><FF30><FF30><FF30><FF30>. La\nfierté héritée, nos cœurs\n... !<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c864a/124/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Au cœur de la Purgatoire\nscellée, le passé et l’avenir\nperdus.<FF1F>",
+    "nouveau": "<FF11>Au cœur de la Purgatoire\nscellée, le passé et\nl’avenir perdus.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c864a/125/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Maintenant, le chemin est\ntracé. Les gens, le rêve qu’ils\ncroient au cœur, continuent\nde marcher vers l’avenir.<FF1F>",
+    "nouveau": "<FF11>Maintenant, le chemin est\ntracé. Les gens, le rêve\nqu’ils croient au cœur,\ncontinuent de marcher\nvers l’avenir.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c864a/126/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>La volonté des perdus. Son\nsouffle est bien là, ....<FF1F>",
+    "nouveau": "<FF11>La volonté des perdus.\nSon souffle est bien là, ....<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb501/2/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>La quête du sang des dieux,\nle rideau tombe sur la lutte\ndes géants.<FF1F>",
+    "nouveau": "<FF11>La quête du sang des\ndieux, le rideau tombe sur\nla lutte des géants.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb501/3/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>La nuit du purgatoire,\nracontée par les mythes, se\nlève.<FF1F>",
+    "nouveau": "<FF11>La nuit du purgatoire,\nracontée par les mythes,\nse lève.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb501/4/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>La lune qui se noie éclaire la\nnouvelle voie des guerriers\nqui ont fini la bataille.<FF1F>\n",
+    "nouveau": "<FF11>La lune qui se noie éclaire\nla nouvelle voie des\nguerriers qui ont fini la\nbataille.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb501/6/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>L’être aimé et le rêve qu’il\nportait. Une fois perdu,\naprès un long temps, cette\nespérance a perdu sa couleur,\n....<FF1F>",
+    "nouveau": "<FF11>L’être aimé et le rêve\nqu’il portait. Une fois\nperdu, après un long\ntemps, cette espérance a\nperdu sa couleur, ....<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb501/7/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Le paysage à nouveau peint\ndans sa poitrine, le guerrier\nse tient sur la terre promise.<FF1F>",
+    "nouveau": "<FF11>Le paysage à nouveau\npeint dans sa poitrine, le\nguerrier se tient sur la\nterre promise.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb501/17/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11><FF58><FF30><FF30><FF30><FF30><FF30><FF30>... Une fois la guidance terminée, la flamme qui s’éteint ne laisse que des sentiments confiés à l’ami.<FF1F>",
+    "nouveau": "<FF11><FF58><FF30><FF30><FF30><FF30><FF30><FF30>... Une fois la\nguidance terminée, la\nflamme qui s’éteint ne\nlaisse que des sentiments\nconfiés à l’ami.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb501/18/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>C’est cela qui devient\nl’éternité unique dans la mer\nde nuages qui a obtenu une\nlimite.<FF1F>",
+    "nouveau": "<FF11>C’est cela qui devient\nl’éternité unique dans la\nmer de nuages qui a\nobtenu une limite.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb565/20/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Le recul est la mort. Portant\nla fierté d’un peuple de\nguerriers, les vies dispersées\nsous le feu du destin ...<FF1F>",
+    "nouveau": "<FF11>Le recul est la mort.\nPortant la fierté d’un\npeuple de guerriers, les\nvies dispersées sous le feu\ndu destin ...<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb565/21/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Portant ce sang sur son dos\nardent, le général qui survit\nseul ouvre une nouvelle voie.<FF1F>",
+    "nouveau": "<FF11>Portant ce sang sur son\ndos ardent, le général qui\nsurvit seul ouvre une\nnouvelle voie.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb565/29/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11><FF56><FF30><FF30><FF30><FF30><FF30><FF30>... Le général solitaire a abandonné ses armes et brandillé l’ambition de la reconstruction.<FF1F>",
+    "nouveau": "<FF11><FF56><FF30><FF30><FF30><FF30><FF30><FF30>... Le général\nsolitaire a abandonné ses\narmes et brandi l’ambition\nde la reconstruction.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb5c9/32/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Un pays de silence figé par\nle mythe. La voix qui a\ncontinué à souhaiter le repos\ndu peuple qu’elle aime, en se\nsacrifiant, s’est tue ....<FF1F>",
+    "nouveau": "<FF11>Un pays de silence figé\npar le mythe. La voix qui\na continué à souhaiter le\nrepos du peuple qu’elle\naime, en se sacrifiant,\ns’est tue ....<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb5c9/33/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>La joie de vivre pour\nl’amour, et non pour le\nchagrin, devient un poème\nsans son et caresse\ntendrement le dos du regret.<FF1F>",
+    "nouveau": "<FF11>La joie de vivre pour\nl’amour, et non pour le\nchagrin, devient un poème\nsans son et caresse\ntendrement le dos du\nregret.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb5c9/42/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11><FF57><FF30><FF30><FF30><FF30><FF30><FF30>... Le sens véritable de mon cœur reste obscur, je suis emporté sur la route errante.<FF1F>",
+    "nouveau": "<FF11><FF57><FF30><FF30><FF30><FF30><FF30><FF30>... Le sens\nvéritable de mon cœur\nreste obscur, je suis\nemporté sur la route\nerrante.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb5c9/43/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Portant un vœu lointain vers\nla goutte qui tombe dans le\nciel.<FF1F>",
+    "nouveau": "<FF11>Portant un vœu lointain\nvers la goutte qui tombe\ndans le ciel.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb62d/45/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Dans le monde englouti par la\nterre, le sang des dieux\nperpétue le cycle de la\npurgatoire. Une histoire de\ntristesse qui se tisse ....<FF1F>",
+    "nouveau": "<FF11>Dans le monde englouti par\nla terre, le sang des dieux\nperpétue le cycle de la\npurgatoire. Une histoire de\ntristesse qui se tisse ....<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb62d/46/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Maintenant, les chaînes du\ndestin sont brisées. Les vies\nqui ont combattu jusqu’au\nbout retournent vers le ciel.<FF1F>",
+    "nouveau": "<FF11>Maintenant, les chaînes\ndu destin sont brisées. Les\nvies qui ont combattu\njusqu’au bout retournent\nvers le ciel.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb691/51/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Ce qui a été perdu dans la\nterre qui s’effondre. Les\nguerriers réunis, confiant\nl’espoir à leur épée, ont juré\nun rêve unique sur un seul\ndrapeau ....<FF1F>",
+    "nouveau": "<FF11>Ce qui a été perdu dans\nla terre qui s’effondre.\nLes guerriers réunis,\nconfiant l’espoir à leur\népée, ont juré un rêve\nunique sur un seul drapeau\n....<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb691/52/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF11>Maintenant, la patrie que je\nvois à la fin du voyage. Le\ndrapeau de ce jour flotte\ndoucement.<FF1F>",
+    "nouveau": "<FF11>Maintenant, la patrie que\nje vois à la fin du\nvoyage. Le drapeau de ce\njour flotte doucement.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb6f5/63/1",
+    "raison": "reflow_narration_type5_175px",
+    "ancien": "<FF16><FF59><FF30><FF30><FF30><FF30><FF30><FF30><FF1F><FF11>San\n<FF11>Félicitations pour avoir tout\nconquis ! Et merci d’avoir\njoué jusqu’ici !<FF1F>",
+    "nouveau": "<FF16><FF59><FF30><FF30><FF30><FF30><FF30><FF30><FF1F><FF11>San\n<FF11>Félicitations pour avoir\ntout conquis ! Et merci\nd’avoir joué jusqu’ici !<FF1F>"
+  }
+]
