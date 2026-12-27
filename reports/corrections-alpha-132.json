@@ -1,0 +1,218 @@
+[
+  {
+    "id": "data/text/txt_log.dtx/183338d6/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : main gauche !",
+    "nouveau": "Cœur brisé : main gauche !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/183338e0/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : genou droit !",
+    "nouveau": "Cœur brisé : genou droit !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/183338ea/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : genou gauche\n!",
+    "nouveau": "Cœur brisé : genou gauche !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/183338f4/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : poitrine droite\n!",
+    "nouveau": "Cœur brisé : poitrine D !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/183338fe/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : poitrine\ngauche !",
+    "nouveau": "Cœur brisé : poitrine G !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/18335fe6/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : patte avant\ndroite !",
+    "nouveau": "Cœur brisé : patte av. D !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/18335ff0/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : patte avant\ngauche !",
+    "nouveau": "Cœur brisé : patte av. G !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/18335ffa/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : patte arrière\ndroite !",
+    "nouveau": "Cœur brisé : patte arr. D !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/18336004/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : patte arrière\ngauche !",
+    "nouveau": "Cœur brisé : patte arr. G !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/1833600e/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : genou droit !",
+    "nouveau": "Cœur brisé : genou droit !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/18336018/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : genou gauche\n!",
+    "nouveau": "Cœur brisé : genou gauche !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/18336036/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Le géant tombe sur le flanc !",
+    "nouveau": "Géant tombé sur le flanc !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/18336392/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Frappé par une onde de choc\n!",
+    "nouveau": "Frappé par onde de choc !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/18338700/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : genou droit !",
+    "nouveau": "Cœur brisé : genou droit !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/1833870a/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : genou gauche\n!",
+    "nouveau": "Cœur brisé : genou gauche !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/18338728/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : bras gauche !",
+    "nouveau": "Cœur brisé : bras gauche !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/1833875a/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Le géant tombe face au sol !",
+    "nouveau": "Géant face contre sol !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/18338aac/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Écrasé par un bloc volcanique\n!",
+    "nouveau": "Écrasé par de la lave !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/1833adde/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : œil droit du\ndos !",
+    "nouveau": "Cœur brisé : œil dos D !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/1833ade8/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : œil gauche du\ndos !",
+    "nouveau": "Cœur brisé : œil dos G !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/1833adfc/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : main gauche !",
+    "nouveau": "Cœur brisé : main gauche !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/1833ae06/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Bras supérieur droit tranché\n!",
+    "nouveau": "Bras sup. droit tranché !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/1833ae10/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Bras supérieur gauche\ntranché !",
+    "nouveau": "Bras sup. gauche tranché !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/1833ae1a/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Bras inférieur droit tranché !",
+    "nouveau": "Bras inf. droit tranché !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/1833ae24/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Bras inférieur gauche tranché\n!",
+    "nouveau": "Bras inf. gauche tranché !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/1833ae38/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Bras arrière gauche tranché\n!",
+    "nouveau": "Bras arr. gauche tranché !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/1833ae74/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Le géant heurte la\nplateforme !",
+    "nouveau": "Heurte la plateforme !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/1833b1bc/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Frappé par une onde de choc\n!",
+    "nouveau": "Frappé par onde de choc !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/1833d8cc/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Écrasé par un bloc de glace !",
+    "nouveau": "Écrasé par de la glace !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/1833d8e0/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Empalé sur un bloc de glace !",
+    "nouveau": "Empalé par de la glace !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/18342322/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : aile gauche !",
+    "nouveau": "Cœur brisé : aile gauche !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/1834234a/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : genou droit !",
+    "nouveau": "Cœur brisé : genou droit !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/18342354/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Cœur détruit : genou gauche\n!",
+    "nouveau": "Cœur brisé : genou gauche !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/18342372/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Forteresse droite effondrée !",
+    "nouveau": "Forteresse D effondrée !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/1834237c/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Forteresse gauche effondrée\n!",
+    "nouveau": "Forteresse G effondrée !"
+  },
+  {
+    "id": "data/text/txt_log.dtx/183426f6/0",
+    "raison": "combat_log_1_ligne_184px",
+    "ancien": "Frappé par une onde de choc\n!",
+    "nouveau": "Frappé par onde de choc !"
+  }
+]

@@ -503,3 +503,7 @@ Correction réelle du contour noir manquant sur les 36 glyphes français dans le
 ## Alpha 131
 
 Correction des 3 débordements observés dans MelonDS sur l’écran **MISSION CLEAR!** : titre `1-1 L’invocateur du destin` (`176 px`) raccourci en `1-1 L’élu du destin` (`125 px`), `Temps réalisé` (`85 px`) raccourci en `Temps` (`38 px`), et `Prochain niveau` (`102 px`) raccourci en `Niv. suiv.` (`61 px`). Rendu du contour noir des accents (`é`, `à`, `ê`…) confirmé en jeu dans MelonDS. Patch `xdelta3` VCDIFF sans compression secondaire (`203 075` octets) vérifié octet par octet.
+
+## Alpha 132
+
+Audit et raccourcissement des 36 entrées de `data/text/txt_log.dtx` qui dépassaient `184 px` ou passaient sur 2 lignes avec un `!` orphelin. Les **133/133** journaux de combat tiennent désormais sur **1 seule ligne ≤ 184 px** (budget vérifié sur capture MelonDS). Patch `xdelta3` VCDIFF sans compression secondaire (`203 131` octets) vérifié octet par octet.

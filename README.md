@@ -1,26 +1,24 @@
-# Blood of Bahamut FR · Alpha 131
+# Blood of Bahamut FR · Alpha 132
 
 Version expérimentale française : **192 crédits relus**, dont 188 entrées conservées et quatre mentions traduites ; **164 champs d’objets relus** et corrections ciblées des brouillons. Le catalogue contient 5 164 entrées FR. Les autres brouillons, les images et le rendu en jeu restent à vérifier.
 
 ## Appliquer le patch
 
-[Télécharger le dernier patch — Alpha 131](patches/bahamut-fr-alpha-131.xdelta), **sans compression secondaire LZMA**. Le dossier `patches/` conserve uniquement cette version ; les anciennes restent accessibles dans les tags historiques.
+[Télécharger le dernier patch — Alpha 132](patches/bahamut-fr-alpha-132.xdelta), **sans compression secondaire LZMA**. Le dossier `patches/` conserve uniquement cette version ; les anciennes restent accessibles dans les tags historiques.
 
 Utiliser la ROM japonaise CYJJ révision 00 de 64 Mio, CRC32 `1306A2ED`, SHA-256 `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`.
 
 ```powershell
-xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-131.xdelta fr-alpha-131.nds
-Get-FileHash -Algorithm SHA256 fr-alpha-131.nds
+xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-132.xdelta fr-alpha-132.nds
+Get-FileHash -Algorithm SHA256 fr-alpha-132.nds
 ```
 
-Résultat attendu : CRC32 `EA776761`, SHA-256 `7bfc66633be0c8cb0836656c81eb330af5315117ec7d7479e6f459d1f146cbd2`.
+Résultat attendu : CRC32 `CC699D4F`, SHA-256 `46ece27e8f54c67052737a96b880c412ecf6a00f172920663c3e92781a7ecf8e`.
 
-## Nouveautés Alpha 131
+## Nouveautés Alpha 132
 
-Corrections de mise en page observées sur l’écran **MISSION CLEAR!** dans MelonDS (voir [docs/ALPHA_131.md](docs/ALPHA_131.md) et [reports/corrections-alpha-131.json](reports/corrections-alpha-131.json)) :
-- `data/text/txt_quest.dtx/1814b41a/0` : `1-1 L’invocateur du destin` (`176 px`) → `1-1 L’élu du destin` (`125 px`), ne déborde plus du cadre supérieur.
-- `data/text/txt_menu.dtx/1824448e/0` : `Temps réalisé` (`85 px`) → `Temps` (`38 px`), ne chevauche plus le chrono `01:26`.
-- `data/text/txt_menu.dtx/1823cffe/0` : `Prochain niveau` (`102 px`) → `Niv. suiv.` (`61 px`), ne chevauche plus la barre de progression.
+- **36 entrées de `data/text/txt_log.dtx`** raccourcies pour tenir sur **1 seule ligne ≤ 184 px** (largeur vérifiée dans MelonDS sur `Cœur détruit : main droite !`), éliminant tous les `!` orphelins sur une seconde ligne et les risques de débordement sur la barre de défilement.
+- **133/133** journaux de combat validés sur 1 ligne ≤ `184 px` (voir [docs/ALPHA_132.md](docs/ALPHA_132.md) et [reports/corrections-alpha-132.json](reports/corrections-alpha-132.json)).
 
 ## Correctif graphique conservé (Alpha 129)
 
