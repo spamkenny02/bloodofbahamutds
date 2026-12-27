@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 41
+
+55 textes pour titres de missions i, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 40
 
 9 textes pour services des crédits et suivi du corpus, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
