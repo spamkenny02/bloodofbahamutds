@@ -1,13 +1,7 @@
-# Progression · Alpha 110
+# Progression · Alpha 111
 
-| Périmètre | Extrait | FR expérimental | Réinséré | Observé en jeu |
-| --- | ---: | ---: | ---: | ---: |
-| Slots DTX | 4 364 | 2648 | 2648 | 2 |
-| Champs événementiels | 2 490 | 39 | 39 | 1 |
-| Crédits non vides | 280 | 76 | 76 | 0 |
+3003 entrées renseignées en français : 2 763 conservées d’Alpha 110 et 240 nouvelles entrées provisoires à relire. Restent 2157 entrées à renseigner dans le périmètre « à traduire » d’Alpha 110, ainsi que 192 crédits à revoir.
 
-2763 entrées cumulées. Sur les seuls champs indexés, 60.68 % des slots DTX et 1.57 % des champs événementiels sont traduits. Restent 1716 slots DTX, 2451 champs événementiels et 204 champs de crédits non vides. Des champs peuvent contenir des espaces, des marqueurs ou être vides.
+Les 835 champs vides, 725 contrôles seuls et 730 cellules du clavier japonais conservées ne comptent pas comme traductions. Le catalogue comporte 7 642 entrées. Le statut « traduit » signifie qu’un champ FR est renseigné, sans validation linguistique ou visuelle implicite.
 
-Les trois observations proviennent d’Alpha 05 et ne valident pas le build actuel. Les essais en émulateur sont à la charge du mainteneur. Les images, exécutables et contenus non indexés restent à auditer ; la couverture globale du jeu est indéterminée.
-
-Statuts des 7 642 entrées : 2 763 traduites, 2 397 à traduire, 835 vides, 725 contrôles seuls conservés, 730 cellules japonaises conservées et 192 crédits à revoir.
+Les images, exécutables et ressources non indexées restent à auditer. Aucun essai en émulateur effectué pour ce build. Le rendu et la jouabilité complète restent à vérifier.

@@ -1,0 +1,7 @@
+# Tests manuels · Alpha 111 à 120
+
+À réaliser par le mainteneur. Aucune case validée automatiquement. Vérifier la révision du patch et utiliser une sauvegarde d’essai.
+
+| Version | Contrôles | Résultat |
+| --- | --- | --- |
+| Alpha 111 | Noms et descriptions, récit et missions du lot, accents, pages FF20, retours à la ligne, débordements horizontaux et verticaux, contrôles dynamiques | À vérifier |

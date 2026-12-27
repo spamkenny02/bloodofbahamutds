@@ -557,3 +557,7 @@ Le test check_workspace.py Alpha 100 passe : 7 642 sources, catalogue vers manif
 2763 textes attendus, tous les champs non modifiés et la conservation exacte des 2739 entrées précédentes sont vérifiés. Reconstruction déterministe, références de scripts, limites et patch réappliqué passent. Aucun essai en émulateur. Voir ALPHA_110.md.
 
 Le test check_workspace.py Alpha 110 passe : 7 642 sources, catalogue vers manifeste puis ROM identiques, refus des sources altérées, doublons, entrées supprimées et débordements de crédits.
+
+## Alpha 111
+
+3003 entrées du manifeste vérifiées : sources et contrôles préservés, champs non modifiés identiques, conservation du cumul, reconstruction déterministe et patch réappliqué identique. Les 240 nouvelles entrées depuis Alpha 110 sont provisoires et leur hauteur n’est pas validée. Voir ALPHA_111.md.
