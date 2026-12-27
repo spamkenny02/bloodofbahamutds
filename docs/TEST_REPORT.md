@@ -54,3 +54,8 @@ Les 63 champs attendus et les champs non modifiés sont vérifiés. Les dialogue
 ## Alpha 11
 
 Les 78 textes attendus et tous les champs non modifiés sont vérifiés. Les 63 entrées Alpha 10 restent identiques dans le manifeste. Les 15 sources, les limites, les références et les sections exécutables passent les contrôles. Le patch décodé reproduit le build. Aucun essai melonDS effectué, conformément à la demande du mainteneur. Voir ALPHA_11.md et TEST_MANUEL_ALPHA_11.md.
+
+
+## Alpha 12
+
+Le test compare les 94 champs attendus et les champs non modifiés. Les 78 entrées Alpha 11 restent identiques. Le build est déterministe, les limites invalides sont rejetées, les références et les sections exécutables sont préservées. Le test Alpha 11 passe également. Le patch décodé reproduit le build. Aucun test en émulateur effectué. Voir ALPHA_12.md et TEST_MANUEL_ALPHA_12.md.
