@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 33
+
+80 textes pour compétences de base et techniques i, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 32
 
 66 textes pour journaux de combat ii, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
