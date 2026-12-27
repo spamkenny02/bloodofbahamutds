@@ -10,6 +10,7 @@ import bahamut as b
 from event_script import cross_reference
 from event_text import FF_CODE, parse_bank, rewrite_archive
 import french_font
+from resource_audit import CREDITS, credit_rows
 
 BREAK = b"\xff\x21"
 TOKEN = re.compile(r"(<(?:FF[\dA-F]{2}|[\dA-F]{2})>|\n)", re.ASCII | re.IGNORECASE)
@@ -84,6 +85,8 @@ def edit_index(rom):
                 address = (message.identifier, slot)
                 index[f"{b.EVENT}/{key:08x}/{message.identifier}/{slot}"] = (
                     b.EVENT, (key, address), field.raw)
+    for slot, column, offset, _, raw, _ in credit_rows(rom.file(CREDITS)):
+        index[f"{CREDITS}/{slot}/{column}"] = (CREDITS, offset, raw)
     return index
 
 
@@ -102,6 +105,7 @@ def build(rom, document, output):
     index = edit_index(rom)
     by_dtx = defaultdict(dict)
     by_bank = defaultdict(dict)
+    by_credit = {}
     seen = set()
     changed = []
     for row in document["edits"]:
@@ -128,12 +132,25 @@ def build(rom, document, output):
         if path == b.EVENT:
             key, field = address
             by_bank[key][field] = raw
+        elif path == CREDITS:
+            if len(raw) >= 0x100:
+                raise ValueError(f"{identifier}: crédit trop long pour 255 octets")
+            by_credit[address] = raw
         else:
             by_dtx[path][address] = raw
         if accented and patched_font is None:
             patched_font = build_font(original_font)
         changed.append((identifier, original, raw, row.get("limite_px"), row.get("nftr", 1), row.get("limite_lignes")))
     replacements = {path: rewrite_dtx(rom.file(path), slots) for path, slots in sorted(by_dtx.items())}
+    if by_credit:
+        credit = bytearray(rom.file(CREDITS))
+        for offset, raw in by_credit.items():
+            old = credit[offset:offset + 0x100]
+            terminator = old.index(0)
+            if any(old[terminator + 1:]):
+                raise ValueError("Résidu opaque non nul après un crédit")
+            credit[offset:offset + 0x100] = raw + bytes(0x100 - len(raw))
+        replacements[CREDITS] = bytes(credit)
     if patched_font is not None:
         replacements[b.FONT] = patched_font
     available = {key: font for key, _, font in b.dpk(patched_font or original_font)}

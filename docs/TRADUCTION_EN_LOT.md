@@ -1,0 +1,48 @@
+# Traduction en un lot · Alpha 30
+
+Le catalogue unifié contient les 7 642 champs indexés extraits des DTX, événements et crédits. Il conserve les sources JP/EN, identifiants stables, offsets, contrôles, liens script/texte, limites et traductions existantes. Les doublons partagent une empreinte de source, sans supprimer leurs emplacements ni présumer que leur contexte est identique.
+
+Les textes complets extraits restent dans les fichiers locaux. Le dépôt public fournit les outils pour les reproduire depuis les images JP et EN fournies par le mainteneur.
+
+## Exporter, traduire et reconstruire
+
+```powershell
+python tools/translation_workspace.py export jp.nds en.nds translations/alpha-30.json extracted/catalogue-complet.json
+python tools/translation_workspace.py compile jp.nds extracted/catalogue-complet.json build/manifeste-complet.json
+python tools/build_localization.py jp.nds build/manifeste-complet.json build/fr-lot.nds
+python tools/build_patch.py jp.nds build/fr-lot.nds patches/fr-lot.xdelta
+```
+
+Après export, compléter les champs `fr` du catalogue. Une valeur `null` laisse la source intacte. Ne pas changer les identifiants, les sources, `brut_hex` ou `source_sha256`. Le compilateur refuse une source divergente, des doublons et un catalogue auquel il manque une entrée. Les 349 traductions Alpha 30 sont déjà préremplies. Les 6 458 champs restant à traduire comprennent des marqueurs et du débogage : ils ne représentent pas autant de phrases destinées au joueur. Les 835 champs vides ou composés d’espaces sont explicitement classés.
+
+Les textes français doivent conserver les contrôles d’origine hors retour à la ligne. Les nouvelles lignes utilisent un retour réel ou `<FF21>`. Les options `nftr`, `limite_px` et `limite_lignes` peuvent être renseignées après connaissance des fenêtres ; une limite inconnue ne doit pas être présentée comme validée.
+
+Les crédits sont réinsérés dans des champs fixes de 256 octets, avec 255 octets maximum avant le zéro terminal. Les métadonnées et les autres champs restent intacts. Une queue opaque non nulle après le zéro est refusée. Les noms des personnes et sociétés des crédits n’ont pas été modifiés dans les lots Alpha 26–30.
+
+## Audit au-delà des index
+
+```powershell
+python -m pip install ndspy==4.2.0
+python tools/text_audit.py jp.nds extracted/audit-brut.json
+```
+
+ndspy est nécessaire à la décompression des overlays dans cet audit seulement. Le constructeur et le catalogue indexé utilisent la bibliothèque standard Python. Sans ndspy, l’outil signale que les overlays restent non décompressés.
+
+L’audit parcourt 15 270 ressources ou sous-ressources, dont 4 847 conteneurs DPK, NARC ou LZ10. Les trois overlays ARM9 sont décompressés et leurs tailles correspondent aux tailles RAM déclarées. ARM9, ARM7, les titres UTF-16 de bannière et les fichiers NitroFS sont inventoriés. Les signatures DPK sont reconnues par leur contexte de fichier, avant une éventuelle signature LZ10 ambiguë.
+
+Les 218 104 candidats bruts sont des détections heuristiques, majoritairement du bruit binaire. Ce nombre n’est pas un nombre de textes. Cinq sous-ressources ayant une signature LZ10 ambiguë sont signalées avec erreur. Les titres de bannière sont identifiés ; les autres candidats demandent un examen humain avant toute traduction ou réinsertion. Les offsets des sous-ressources sont relatifs au contenu décompressé indiqué par leur chemin, et non à la ROM.
+
+## Couverture non complète
+
+Aucun OCR ni édition de texte dessiné dans les images n’a été réalisé. Les images, les formats opaques, les textes sans zéro terminal, les encodages non CP932 hors bannière et les mécanismes dynamiques peuvent encore cacher du texte. Le scan de CP932 entre zéros a des faux positifs et des faux négatifs. Les profondeurs et volumes de décompression sont bornés. Les ressources sonores et les polices ne sont pas scannées comme corpus.
+
+Le catalogue permet une traduction en un lot de toutes les entrées indexées actuellement connues. Il ne permet pas de déclarer une extraction exhaustive, une traduction intégrale ou une validation en jeu. Les résultats graphiques et suspects restent des tâches d’audit séparées. Aucun service de traduction ni modèle tiers n’a reçu le corpus.
+
+## Contrôles disponibles
+
+```powershell
+python tests/check_release.py 30 jp.nds build/fr-alpha-30.nds
+python tests/check_workspace.py jp.nds en.nds build/fr-alpha-30.nds
+```
+
+Le second test contrôle le catalogue complet, le cycle catalogue → manifeste → ROM, les 67 rubriques de crédits et les refus de sources altérées, entrées supprimées, doublons et crédits trop longs. Les essais en émulateur restent à effectuer par le mainteneur.
