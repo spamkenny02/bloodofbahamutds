@@ -13,7 +13,7 @@ from event_script import cross_reference
 from resource_audit import CREDITS, credit_rows
 
 
-COUNTS = {12:94, 13:114, 14:134, 15:152, 16:164, 17:179, 18:192, 19:209, 20:231,21:243,22:249,23:261,24:271,25:282,26:300,27:311,28:321,29:335,30:349,31:416,32:482,33:562,34:642,35:728,36:763,37:884,38:912,39:933,40:942,41:997,42:1052,43:1104,44:1156,45:1206,46:1242,47:1276,48:1340,49:1350,50:1360,51:1371,52:1381,53:1431,54:1481,55:1509,56:1537,57:1557,58:1577,59:1593,60:1609,61:1645,62:1679,63:1690,64:1701,65:1711,66:1743,67:1775,68:1807,69:1839,70:1871,71:1893,72:1919,73:1945,74:1971,75:1995,76:2025,77:2053,78:2081,79:2111,80:2159,81:2185,82:2199,83:2211,84:2221,85:2237,86:2245,87:2257,88:2283,89:2313,90:2329,91:2347,92:2367,93:2385,94:2401,95:2417,96:2447,97:2465,98:2483,99:2515,100:2549,101:2569,102:2587,103:2603,104:2619,105:2637,106:2659,107:2687,108:2717,109:2739,110:2763,111:3003,112:3243,113:3483,114:3722,115:3962,116:4202,117:4441,118:4681,119:4921,120:5160}
+COUNTS = {12:94, 13:114, 14:134, 15:152, 16:164, 17:179, 18:192, 19:209, 20:231,21:243,22:249,23:261,24:271,25:282,26:300,27:311,28:321,29:335,30:349,31:416,32:482,33:562,34:642,35:728,36:763,37:884,38:912,39:933,40:942,41:997,42:1052,43:1104,44:1156,45:1206,46:1242,47:1276,48:1340,49:1350,50:1360,51:1371,52:1381,53:1431,54:1481,55:1509,56:1537,57:1557,58:1577,59:1593,60:1609,61:1645,62:1679,63:1690,64:1701,65:1711,66:1743,67:1775,68:1807,69:1839,70:1871,71:1893,72:1919,73:1945,74:1971,75:1995,76:2025,77:2053,78:2081,79:2111,80:2159,81:2185,82:2199,83:2211,84:2221,85:2237,86:2245,87:2257,88:2283,89:2313,90:2329,91:2347,92:2367,93:2385,94:2401,95:2417,96:2447,97:2465,98:2483,99:2515,100:2549,101:2569,102:2587,103:2603,104:2619,105:2637,106:2659,107:2687,108:2717,109:2739,110:2763,111:3003,112:3243,113:3483,114:3722,115:3962,116:4202,117:4441,118:4681,119:4921,120:5160,121:5164}
 
 def source_path(identifier):
     return identifier.rsplit('/', 2)[0]
@@ -26,16 +26,27 @@ def check(version, jp_path, result_path):
     edits = {r['id']: r for r in doc['edits']}
     assert len(edits) == len(doc['edits']) == COUNTS[version]
     assert {r['id'] for r in previous['edits']} <= edits.keys()
-    assert all(edits[row['id']] == row for row in previous['edits'])
+    if version == 121:
+        corrections = {row['id']: row for row in json.loads((root/'reports/corrections-alpha-121.json').read_text(encoding='utf-8'))}
+        assert all(edits[row['id']] == row for row in previous['edits'] if row['id'] not in corrections)
+        assert {row['id'] for row in previous['edits'] if edits[row['id']] != row} == set(corrections) & {row['id'] for row in previous['edits']}
+        for identifier, change in corrections.items():
+            assert edits[identifier]['fr'] == change['nouveau']
+            old = next((row for row in previous['edits'] if row['id'] == identifier), None)
+            assert (old['fr'] if old else None) == change['ancien']
+    else:
+        assert all(edits[row['id']] == row for row in previous['edits'])
     added = [row for row in doc['edits'] if row['id'] not in {old['id'] for old in previous['edits']}]
     assert len(added) == COUNTS[version] - COUNTS[version-1]
-    if version >= 111:
+    if version == 121:
+        assert all(row['id'].startswith(CREDITS+'/') and row.get('limite_px') == 195 and row.get('limite_lignes') == 1 for row in added)
+    elif version >= 111:
         assert all(row.get('limite_px') in (None,195) and row.get('limite_lignes') is None for row in added)
     else:
         assert all(row.get('limite_px') in (None,195) and row['limite_lignes'] == (6 if version >= 63 and source_path(row['id']) == 'data/text/txt_tutorial.dtx' else 4) for row in added)
     source, target = edit_index(jp), edit_index(result)
     assert source.keys() == target.keys()
-    assert sum(r['id'].startswith(b.EVENT) for r in doc['edits']) == ((39 + max(0, COUNTS[version]-2763-920)) if version>=111 else 39 if version>=39 else 18)
+    assert sum(r['id'].startswith(b.EVENT) for r in doc['edits']) == (1516 if version==121 else (39 + max(0, COUNTS[version]-2763-920)) if version>=111 else 39 if version>=39 else 18)
     for identifier, (_, _, raw) in source.items():
         if identifier in edits:
             row = edits[identifier]

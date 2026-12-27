@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "data/text/credit.bst/186/0",
+    "ancien": null,
+    "nouveau": "…et toute l’équipe qualité",
+    "motif": "Mention de crédit restante traduite depuis la source"
+  },
+  {
+    "id": "data/text/credit.bst/215/0",
+    "ancien": null,
+    "nouveau": "…et toute l’équipe de soutien",
+    "motif": "Mention de crédit restante traduite depuis la source"
+  },
+  {
+    "id": "data/text/credit.bst/347/0",
+    "ancien": null,
+    "nouveau": "…et l’équipe de Square Enix",
+    "motif": "Mention de crédit restante traduite depuis la source"
+  },
+  {
+    "id": "data/text/credit.bst/392/0",
+    "ancien": null,
+    "nouveau": "Tous droits réservés.",
+    "motif": "Mention de crédit restante traduite depuis la source"
+  },
+  {
+    "id": "data/text/credit.bst/203/0",
+    "ancien": "<FF17>Service client",
+    "nouveau": "<FF17>Responsable du service client",
+    "motif": "Fonction du crédit précisée après relecture"
+  },
+  {
+    "id": "data/text/credit.bst/206/0",
+    "ancien": "<FF17>Centre d’information",
+    "nouveau": "<FF17>Responsable du centre d’info",
+    "motif": "Fonction du crédit précisée après relecture"
+  },
+  {
+    "id": "data/text/credit.bst/280/0",
+    "ancien": "<FF17>Promotion principale",
+    "nouveau": "<FF17>Production publicitaire senior",
+    "motif": "Fonction du crédit précisée après relecture"
+  },
+  {
+    "id": "data/text/credit.bst/283/0",
+    "ancien": "<FF17>Promotion",
+    "nouveau": "<FF17>Production publicitaire",
+    "motif": "Fonction du crédit précisée après relecture"
+  },
+  {
+    "id": "data/text/credit.bst/297/0",
+    "ancien": "<FF17>Marketing international",
+    "nouveau": "<FF17>Direction marketing mondial",
+    "motif": "Fonction du crédit précisée après relecture"
+  },
+  {
+    "id": "data/text/credit.bst/300/0",
+    "ancien": "<FF17>Coordination internationale",
+    "nouveau": "<FF17>Coord. marketing international",
+    "motif": "Fonction du crédit précisée après relecture"
+  },
+  {
+    "id": "data/text/credit.bst/303/0",
+    "ancien": "<FF17>Assistance internationale",
+    "nouveau": "<FF17>Assistance à la coordination",
+    "motif": "Fonction du crédit précisée après relecture"
+  },
+  {
+    "id": "data/text/credit.bst/304/0",
+    "ancien": "<FF17>Coordination marketing",
+    "nouveau": "<FF17>du marketing international",
+    "motif": "Fonction du crédit précisée après relecture"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80842/0",
+    "ancien": "Âme de la Bête de Pierre\nUltime",
+    "nouveau": "Âme Gladion U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80842/1",
+    "ancien": "Cristal de l’âme de l’Ultime\nGladion scellé.",
+    "nouveau": "Cristal de l’âme de Gladion\nultime, jadis scellé.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8084c/0",
+    "ancien": "Œil de la Bête de Pierre\nUltime",
+    "nouveau": "Œil Gladion U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8084c/1",
+    "ancien": "Un œil aux reflets d’un vert\ntendre éclatant.",
+    "nouveau": "Œil aux reflets frais et\ntendres des jeunes feuilles.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80856/0",
+    "ancien": "Bouche de la Bête de Pierre\nUltime",
+    "nouveau": "Bouche Gladion U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80856/1",
+    "ancien": "Une roche qui repousse l’eau.\nUtilisée comme toit de\nchaume.",
+    "nouveau": "Roche qui repousse l’eau,\nutilisée pour fabriquer des\ntuiles.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80860/0",
+    "ancien": "Bras droit de la Bête de\nPierre Ultime",
+    "nouveau": "Bras D Gladion U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80860/1",
+    "ancien": "Le bras de l’Ultime Gladion,\nqui mesure la bonté des\nhommes.",
+    "nouveau": "Bras de Gladion ultime qui\npèserait le bien des hommes.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8086a/0",
+    "ancien": "Main droite du géant de\nroche ultime",
+    "nouveau": "Main D Gladion U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8086a/1",
+    "ancien": "Poudre utilisée comme agent\nde liaison, mélangée à de\nl’eau.",
+    "nouveau": "Poudre servant de liant\nlorsqu’on la mélange à l’eau.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80874/0",
+    "ancien": "Genou du géant de roche\nultime",
+    "nouveau": "Genou Gladion U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80874/1",
+    "ancien": "Poudre au parfum frais.\nIndispensable pour les plats\nmijotés.",
+    "nouveau": "Poudre au parfum frais,\nindispensable aux plats\nmijotés.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8087e/0",
+    "ancien": "Poumon droit du géant de\nroche ultime",
+    "nouveau": "Poumon D Gladion U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8087e/1",
+    "ancien": "Bloc de roche profondément\nfissuré. Salé à l’humage.",
+    "nouveau": "Bloc de roche très fissuré,\nsalé lorsqu’on le lèche.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80888/0",
+    "ancien": "Poumon gauche du géant de\nroche ultime",
+    "nouveau": "Poumon G Gladion U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80888/1",
+    "ancien": "Bloc de roche fragile et\nfriable. Doux à l’humage.",
+    "nouveau": "Bloc de roche friable, sucré\nlorsqu’on le lèche.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80892/0",
+    "ancien": "Hanches du géant de roche\nultime",
+    "nouveau": "Bassin Gladion U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80892/1",
+    "ancien": "Éclat de roche mince et\ntranchant. Devint le\nprototype d’une lame.",
+    "nouveau": "Éclat de roche fin et acéré\nqui inspira les premières\nlames.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f808c4/0",
+    "ancien": "Corne du géant de roche\nultime",
+    "nouveau": "Corne Gladion U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f808c4/1",
+    "ancien": "Corne qui réagit au moindre\ntrouble du flux d’air.",
+    "nouveau": "Corne sensible au moindre\nmouvement de l’air.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f808d8/0",
+    "ancien": "Bras gauche de la Bête de\nroche ultime",
+    "nouveau": "Bras G Gladion U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f808d8/1",
+    "ancien": "Le bras de l’ultime Gladion,\nqui mesure la malveillance des\nhommes.",
+    "nouveau": "Bras de Gladion ultime qui\npèserait le mal des hommes.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f808e2/0",
+    "ancien": "Main gauche de la Bête de\nroche ultime",
+    "nouveau": "Main G Gladion U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f808e2/1",
+    "ancien": "Minéral au éclat terne. Placé\nentre les planchers, il porte\nbonheur.",
+    "nouveau": "Minerai à l’éclat terne,\nporte-bonheur exposé dans\nune alcôve.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c2a/0",
+    "ancien": "Âme de la Bête électrique\nultime",
+    "nouveau": "Âme Vanargand U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c2a/1",
+    "ancien": "Cristal de l’âme de l’ultime\nVanargand, scellée.",
+    "nouveau": "Cristal de l’âme de\nVanargand ultime, jadis\nscellé.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c34/0",
+    "ancien": "Œil de la Bête électrique\nultime",
+    "nouveau": "Œil Vanargand U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c34/1",
+    "ancien": "Œil d’une couleur triste, qui\nverserait des larmes de sang\ndans la nuit sombre.",
+    "nouveau": "Œil triste qui verserait des\nlarmes de sang par nuit noire.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c3e/0",
+    "ancien": "Langue de la Bête électrique\nultime",
+    "nouveau": "Langue Vanargand U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c3e/1",
+    "ancien": "Langue couverte de\nnombreuses petites\nprotubérances. Dégoûtant.",
+    "nouveau": "Langue aux innombrables\npetites aspérités.\nRépugnante.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c48/0",
+    "ancien": "Front de la Bête électrique\nultime",
+    "nouveau": "Front Vanargand U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c48/1",
+    "ancien": "Fragment de cristal\nrpurgatoiremant une obscurité\nsans fond.",
+    "nouveau": "Éclat de cristal renfermant\ndes ténèbres sans fond.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c52/0",
+    "ancien": "Corne droite de l’ultime bête\nélectrique",
+    "nouveau": "Corne D Vanargand U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c52/1",
+    "ancien": "La corne droite qui a percé\nle ciel de le purgatoire.",
+    "nouveau": "Corne droite qui aurait percé\nle ciel du purgatoire.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c5c/0",
+    "ancien": "Corne gauche de l’ultime bête\nélectrique",
+    "nouveau": "Corne G Vanargand U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c5c/1",
+    "ancien": "La corne gauche qui a\nretourné la terre engloutie.",
+    "nouveau": "Corne gauche qui aurait\nretourné la terre engloutie.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c66/0",
+    "ancien": "Patte avant droite de\nl’ultime bête électrique",
+    "nouveau": "Patte av. D Vanargand U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c66/1",
+    "ancien": "Gemme portée par le\nfonctionnaire. Invoque le vent\nrapide.",
+    "nouveau": "Joyau porté par un officier,\nqui appelle les bourrasques.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c70/0",
+    "ancien": "Patte avant gauche de\nl’ultime bête électrique",
+    "nouveau": "Patte av. G Vanargand U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c70/1",
+    "ancien": "Gemme portée par la\nfonctionnaire. Invoque l’éclair\nfulminant.",
+    "nouveau": "Joyau porté par une dame de\ncour, qui appelle la foudre.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c7a/0",
+    "ancien": "Patte arrière de l’ultime bête\nélectrique",
+    "nouveau": "Patte arr. Vanargand U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c7a/1",
+    "ancien": "Poudre qui, une fois ingérée,\nfait bouillir le sang et rend\nbelliqueux.",
+    "nouveau": "Poudre qui fait bouillir le\nsang et rend belliqueux si on\nla boit.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c84/0",
+    "ancien": "Genou de l’ultime bête\nélectrique",
+    "nouveau": "Genou Vanargand U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c84/1",
+    "ancien": "Fragment de roche chargé de\nmagnétisme. Effet de\npromotion de la circulation\nsanguine.",
+    "nouveau": "Roche aimantée qui favorise\nla circulation sanguine.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c8e/0",
+    "ancien": "Queue de la Bête ultime",
+    "nouveau": "Queue Vanargand U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80c8e/1",
+    "ancien": "Une queue noire et luisante.\nElle contient une substance\nhuileuse de qualité supérieure.",
+    "nouveau": "Queue d’un noir luisant, riche\nen huile de grande qualité.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80cc0/0",
+    "ancien": "Corne de la Bête ultime",
+    "nouveau": "Corne-lame Vanargand U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f80cc0/1",
+    "ancien": "Corne de la Bête ultime\naiguisée et polie au sang des\ngéants.",
+    "nouveau": "Corne-lame ultime, aiguisée et\npolie dans le sang des géants.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81012/0",
+    "ancien": "Âme de la Bête ultime",
+    "nouveau": "Âme Belzébuth U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81012/1",
+    "ancien": "Cristal de l’âme de Belzébuth,\nla Bête ultime scellée.",
+    "nouveau": "Cristal de l’âme de Belzébuth\nultime, jadis scellé.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8101c/0",
+    "ancien": "Œil de la Bête ultime",
+    "nouveau": "Œil Belzébuth U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8101c/1",
+    "ancien": "Un œil qui, selon la légende, a\nperdu la vue à cause de son\npropre poison mortel.",
+    "nouveau": "Œil que son propre venin\naurait rendu aveugle.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81026/0",
+    "ancien": "Tête de la Bête ultime",
+    "nouveau": "Cou Belzébuth U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81026/1",
+    "ancien": "Un fragment de gemme qui\nbrille d’autant plus qu’il\ncontient un poison puissant.",
+    "nouveau": "Éclat de joyau d’autant plus\nbrillant que son venin est\npuissant.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81030/0",
+    "ancien": "Dos de la Bête ultime",
+    "nouveau": "Dos Belzébuth U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81030/1",
+    "ancien": "Un fragment de lave qui, lors\nde son écoulement, a\nentraîné les habitants dans\nsa chute.",
+    "nouveau": "Éclat d’une coulée de lave qui\na englouti des habitants.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8103a/0",
+    "ancien": "Bras droit de l’ultime Bête de\nFeu",
+    "nouveau": "Bras D Belzébuth U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8103a/1",
+    "ancien": "Bras droit de l’ultime\nBelzébuth qui invoque les\nnuages d’acide.",
+    "nouveau": "Bras droit de Belzébuth\nultime, qui appelle les pluies\nacides.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81044/0",
+    "ancien": "Bras gauche de l’ultime Bête\nde Feu",
+    "nouveau": "Bras G Belzébuth U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81044/1",
+    "ancien": "Bras gauche de l’ultime\nBelzébuth qui soulève les\nvents chauds.",
+    "nouveau": "Bras gauche de Belzébuth\nultime, qui soulève des vents\nbrûlants.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8104e/0",
+    "ancien": "Nuque de l’ultime Bête de Feu",
+    "nouveau": "Nuque Belzébuth U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8104e/1",
+    "ancien": "Poudre vert-jaune. Dégage\nune odeur piquante.",
+    "nouveau": "Poudre jaune-vert à l’odeur\npiquante.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81058/0",
+    "ancien": "Genou de l’ultime Bête de Feu",
+    "nouveau": "Genou Belzébuth U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81058/1",
+    "ancien": "Poudre grasse. Noircit au\ncontact.",
+    "nouveau": "Poudre collante qui noircit au\ntoucher.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81062/0",
+    "ancien": "Ventre de l’ultime Bête de\nFeu",
+    "nouveau": "Ventre Belzébuth U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81062/1",
+    "ancien": "Bloc de roche aux bulles\nouvertes. Dégage une brume\ntoxique en chauffant.",
+    "nouveau": "Roche poreuse qui dégage une\nbrume toxique à la chaleur.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8106c/0",
+    "ancien": "Avant-bras de l’ultime Bête\nde Feu",
+    "nouveau": "Avant-bras Belzébuth U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8106c/1",
+    "ancien": "Roche recouverte d’une fine\ncouche translucide.",
+    "nouveau": "Roche couverte d’une mince\ncouche translucide.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81076/0",
+    "ancien": "Corne de l’ultime Bête de Feu",
+    "nouveau": "Corne Belzébuth U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81076/1",
+    "ancien": "Corne en alliage spécial,\ninsensible même aux brumes\nacides.",
+    "nouveau": "Corne en alliage spécial qui\nrésiste même aux brumes\nacides.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81080/0",
+    "ancien": "Bombe de l’ultime Bête de\nFeu",
+    "nouveau": "Bombe Belzébuth U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81080/1",
+    "ancien": "Bombe dégradée et percée.\nManipulation dangereuse.",
+    "nouveau": "Bombe usée et trouée. À\nmanipuler avec précaution.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8108a/0",
+    "ancien": "Volcan de l’ultime Bête de\nFeu",
+    "nouveau": "Volcan Belzébuth U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8108a/1",
+    "ancien": "Volcan de la mort qui\ncontinue de faire remonter\ndes cendres toxiques.",
+    "nouveau": "Volcan mortel qui crache\nsans cesse des cendres\ntoxiques.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f810a8/0",
+    "ancien": "Armure de l’ultime Bête de\nFeu",
+    "nouveau": "Armure Belzébuth U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f810a8/1",
+    "ancien": "Armure tellement fondue\nqu’on ne reconnaît plus le\nmodèle d’origine.",
+    "nouveau": "Armure si fondue que sa\nforme d’origine est\nméconnaissable.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f813fa/0",
+    "ancien": "Âme de l’ultime Bête\nMécanique",
+    "nouveau": "Âme Durga U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f813fa/1",
+    "ancien": "Cristal de l’âme de l’ultime\nDurga scellée.",
+    "nouveau": "Cristal de l’âme de Durga\nultime, jadis scellé.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81404/0",
+    "ancien": "Œil de l’ultime Bête\nMécanique",
+    "nouveau": "Œil Durga U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81404/1",
+    "ancien": "Œil du surveillant qui domine\nquiconque le touche jusqu’à la\nmort.",
+    "nouveau": "Œil de gardien qui asservit\njusqu’à la mort celui qui le\ntouche.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8140e/0",
+    "ancien": "Yeux multiples de l’ultime\nmachine",
+    "nouveau": "Œil composé Durga U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8140e/1",
+    "ancien": "Yeux multiples qui détectent\nles mensonges et changent de\ncouleur. Un type d’objet de\nsorcellerie.",
+    "nouveau": "Œil composé qui change de\ncouleur face au mensonge.\nObjet rituel.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81418/0",
+    "ancien": "Main de l’ultime machine",
+    "nouveau": "Main Durga U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81418/1",
+    "ancien": "Masse de pierre qui explose\nsoudain. Imprévisible.",
+    "nouveau": "Bloc de pierre qui éclate\nsoudain, sans aucun signe\nannonciateur.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81422/0",
+    "ancien": "Nodachi de l’ultime machine",
+    "nouveau": "Nodachi Durga U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81422/1",
+    "ancien": "Épée redoutable qui a protégé\nceux qu’elle aime.",
+    "nouveau": "Puissante épée qui protégea\njusqu’au bout un être cher.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8142c/0",
+    "ancien": "Daito de l’ultime machine",
+    "nouveau": "Odachi Durga U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8142c/1",
+    "ancien": "Épée mélancolique qui a pleuré\nun amour impossible.",
+    "nouveau": "Épée empreinte du chagrin\nd’un amour impossible.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81436/0",
+    "ancien": "Daito enflammé de l’ultime\nmachine",
+    "nouveau": "Lame de feu Durga U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81436/1",
+    "ancien": "Épée passionnée qui a\ntraversé la fureur de la\ntrahison.",
+    "nouveau": "Épée ardente animée par la\ncolère d’une trahison.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81440/0",
+    "ancien": "Daito glacé de l’ultime\nmachine",
+    "nouveau": "Lame de glace Durga U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81440/1",
+    "ancien": "Épée impitoyable qui a\ntranché un sentiment\nimpardonnable.",
+    "nouveau": "Épée impitoyable qui trancha\ndes sentiments\nimpardonnables.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8144a/0",
+    "ancien": "Lame foudroyante de l’ultime\nbête mécanique",
+    "nouveau": "Lame de foudre Durga U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8144a/1",
+    "ancien": "Épée tragique forgée d’une\njalousie ardente.",
+    "nouveau": "Épée terrible brandie avec\nune jalousie dévorante.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81454/0",
+    "ancien": "Lame ténébreuse de l’ultime\nbête mécanique",
+    "nouveau": "Lame d’ombre Durga U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81454/1",
+    "ancien": "Épée d’un amour tragique où\ndeux âmes liées ont perdu la\nvie.",
+    "nouveau": "Épée avec laquelle deux\namants séparés se donnèrent\nla mort.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8145e/0",
+    "ancien": "Navire flottant de l’ultime\nbête mécanique",
+    "nouveau": "Nef Durga U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8145e/1",
+    "ancien": "Éclat de gemme qui brille de\nla souffrance des hommes.",
+    "nouveau": "Éclat de joyau dont la\nlumière se nourrit des plaintes\nhumaines.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81468/0",
+    "ancien": "Poitrine de l’ultime bête\nmécanique",
+    "nouveau": "Torse Durga U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81468/1",
+    "ancien": "Poudre au parfum sucré qui\ndevient de plus en plus aigre.",
+    "nouveau": "Poudre au doux parfum qui\ndevient peu à peu aigre.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81472/0",
+    "ancien": "Dos de l’ultime bête\nmécanique",
+    "nouveau": "Dos Durga U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81472/1",
+    "ancien": "Minéral couvert de fissures\nqui ne se brise pourtant pas.",
+    "nouveau": "Minerai couvert de fissures\nqui, étrangement, ne se brise\npas.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8147c/0",
+    "ancien": "Corne de l’ultime bête\nmécanique",
+    "nouveau": "Corne Durga U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8147c/1",
+    "ancien": "Corne tordue de façon\nsinistre qui s’étend depuis le\ncasque.",
+    "nouveau": "Corne sinistrement tordue qui\ndépasse d’un casque.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81486/0",
+    "ancien": "Canon de l’ultime bête\nmécanique",
+    "nouveau": "Canon Durga U",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81486/1",
+    "ancien": "Canon ultime capable de\ntranspercer même une bête\ngéante morte.",
+    "nouveau": "Canon ultime qui\ntranspercerait même les\ngéants morts.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81fb2/0",
+    "ancien": "Âme de l’ultime bête divine",
+    "nouveau": "Âme Chaos-Bahamut",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81fb2/1",
+    "ancien": "Cristal de l’âme de\nChaos-Bahamut, dieu du\nchaos.",
+    "nouveau": "Cristal de l’âme de\nChaos-Bahamut, dieu du\nchaos.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81fbc/0",
+    "ancien": "Œil de l’ultime bête divine",
+    "nouveau": "Œil Chaos-Bahamut",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81fbc/1",
+    "ancien": "Œil divin capable de discerner\nl’au-delà du bien et du mal.",
+    "nouveau": "Œil divin qui discernerait ce\nqui dépasse le bien et le mal.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81fc6/0",
+    "ancien": "Poitrine de l’ultime bête\ndivine",
+    "nouveau": "Torse Chaos-Bahamut",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81fc6/1",
+    "ancien": "Cristal de l’esprit ayant\nengendré les ténèbres\nd’Altair.",
+    "nouveau": "Cristal du cœur qui engendra\nles ténèbres d’Altair.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81fd0/0",
+    "ancien": "Ailes de l’ultime bête divine",
+    "nouveau": "Aile Chaos-Bahamut",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81fd0/1",
+    "ancien": "Sable contenu dans l’horloge\nde sable mesurant le temps\ndes âges.",
+    "nouveau": "Sable d’un sablier qui mesure\nle temps depuis des âges.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81fda/0",
+    "ancien": "Dos de l’ultime bête divine",
+    "nouveau": "Dos Chaos-Bahamut",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81fda/1",
+    "ancien": "Dos divin ayant déterminé la\nprofondeur de la couleur des\nténèbres.",
+    "nouveau": "Dos divin qui aurait fixé la\nprofondeur des ténèbres.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81fe4/0",
+    "ancien": "Bras droit de la bête divine\nultime",
+    "nouveau": "Bras D Chaos-Bahamut",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81fe4/1",
+    "ancien": "Bras droit de la damnation\nqui a chassé la tête du\ngéant défiant les dieux.",
+    "nouveau": "Bras droit du jugement, qui\ndécapita les géants défiant\nles dieux.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81fee/0",
+    "ancien": "Bras gauche de la bête\ndivine ultime",
+    "nouveau": "Bras G Chaos-Bahamut",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81fee/1",
+    "ancien": "Bras gauche du Chaos qui\ndéchaîne les turbulences du\nchaos.",
+    "nouveau": "Bras gauche de Chaos, qui\ndéchaîne les tourbillons du\nchaos.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81ff8/0",
+    "ancien": "Genou de la bête divine\nultime",
+    "nouveau": "Genou Chaos-Bahamut",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f81ff8/1",
+    "ancien": "Fragment du genou qui a\ndétruit le continent en un\ninstant.",
+    "nouveau": "Fragment d’un genou qui\nanéantit jadis un continent\nen un instant.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f82002/0",
+    "ancien": "Queue de la bête divine\nultime",
+    "nouveau": "Queue Chaos-Bahamut",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f82002/1",
+    "ancien": "Queue du destin qui a séparé\nla lumière et les ténèbres à\nl’aube des temps.",
+    "nouveau": "Queue du destin qui sépara\nlumière et ténèbres à l’origine\ndu temps.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8200c/0",
+    "ancien": "Corne de la bête divine\nultime",
+    "nouveau": "Corne Chaos-Bahamut",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8200c/1",
+    "ancien": "Corne divine bannie au-delà\nde l’autre dimension.",
+    "nouveau": "Corne divine exposée aux\nconfins d’une autre dimension.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f82016/0",
+    "ancien": "Forteresse de la bête divine\nultime",
+    "nouveau": "Forteresse Chaos-Bahamut",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f82016/1",
+    "ancien": "Mur extérieur de la\nforteresse où sont gravés les\nsouvenirs de l’histoire des\nténèbres.",
+    "nouveau": "Mur de forteresse où sont\ngravés les souvenirs d’un\nsombre passé.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f82034/0",
+    "ancien": "Armure de la bête divine\nultime",
+    "nouveau": "Armure Chaos-Bahamut",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f82034/1",
+    "ancien": "Armure recouverte pour que\nle chaos ne se manifeste pas.",
+    "nouveau": "Blindage qui empêche le chaos\nde s’échapper.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f82048/0",
+    "ancien": "Lame de la bête divine ultime",
+    "nouveau": "Lame Chaos-Bahamut",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f82048/1",
+    "ancien": "Épée forgée par un dieu lassé\ndes jeux, destiné à mettre\nfin aux vies.",
+    "nouveau": "Épée dont un dieu las de\njouer se sert pour ôter la\nvie.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f82f52/0",
+    "ancien": "Lumière de l’amitié",
+    "nouveau": "Lumière de l’amitié",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f82f52/1",
+    "ancien": "Lumière obtenue par un\nguerrier lié par un profond\nlien avec ses compagnons.",
+    "nouveau": "Lumière reçue par les\nguerriers liés à leurs\ncompagnons.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f82f5c/0",
+    "ancien": "Lumière de l’effort",
+    "nouveau": "Lumière de l’effort",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f82f5c/1",
+    "ancien": "Lumière obtenue par un\nguerrier qui croit en son\nchemin et continue de se\nbattre.",
+    "nouveau": "Lumière reçue par les\nguerriers qui suivent sans\nrelâche leur voie.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f82f66/0",
+    "ancien": "Lumière de la victoire",
+    "nouveau": "Lumière de la victoire",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f82f66/1",
+    "ancien": "Lumière obtenue par un\nguerrier qui surmonte même le\ndestin.",
+    "nouveau": "Lumière reçue par les\nguerriers qui triomphent même\ndu destin.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8333a/0",
+    "ancien": "Ancien livre Famitsu",
+    "nouveau": "Codex Famitsu",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8333a/1",
+    "ancien": "Mystique livre d’un autre\nmonde apparu au-delà du\ntemps et de l’espace.",
+    "nouveau": "Livre mystérieux d’un autre\nmonde, apparu par-delà\nl’espace-temps.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f83344/0",
+    "ancien": "Gabas de Famitsu",
+    "nouveau": "Gabas Famitsu",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f83344/1",
+    "ancien": "Joyau d’un autre monde. On\ndit qu’il est utile à garder.",
+    "nouveau": "Joyau d’un autre monde. En\naccumuler apporterait des\navantages.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f83722/0",
+    "ancien": "Éclair de l’ancien texte",
+    "nouveau": "Codex Dengeki",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f83722/1",
+    "ancien": "Mystique livre d’un autre\nmonde apparu au-delà du\ntemps et de l’espace.",
+    "nouveau": "Livre mystérieux d’un autre\nmonde, apparu par-delà\nl’espace-temps.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8372c/0",
+    "ancien": "Politan de l’éclair",
+    "nouveau": "Politan Dengeki",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f8372c/1",
+    "ancien": "Ours d’un autre monde. Jaune\net mignon.",
+    "nouveau": "Ours jaune et bruyant venu\nd’un autre monde.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f83b0a/0",
+    "ancien": "L’Are de Shiva",
+    "nouveau": "Truc de Shiva",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f83b0a/1",
+    "ancien": "Preuve d’être fan de Square\nEnix. Ça sent bon.",
+    "nouveau": "Signe de reconnaissance des\nfans de Square Enix. Sent\nbon.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f83b14/0",
+    "ancien": "Points membres",
+    "nouveau": "Points membres",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f83b14/1",
+    "ancien": "Pièce d’un autre monde. Elle\nbrille et scintille.",
+    "nouveau": "Pièce d’un autre monde qui\nbrille de mille feux.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f83ef2/0",
+    "ancien": "L’âme de Goliath",
+    "nouveau": "Âme de Goliath",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f83ef2/1",
+    "ancien": "L’âme ardente de Goliath, le\ncabot du monde des géants.",
+    "nouveau": "Âme ardente de Goliath, le\nbagarreur du monde des\ngéants.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f83efc/0",
+    "ancien": "Aile de Levant",
+    "nouveau": "Aile revenante",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f83efc/1",
+    "ancien": "La gemme légendaire aux ailes\nde l’immortalité.",
+    "nouveau": "Joyau légendaire célébré\ncomme l’aile de l’immortalité.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/1803c421/0",
+    "ancien": "Pierre d’aptitude",
+    "nouveau": "Pierre d’aptitude",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/1803c421/1",
+    "ancien": "Gemme pour entraîner les\naptitudes. Le rouge est la\ncouleur de la force.",
+    "nouveau": "Joyau qui renforce les\naptitudes. Rouge, couleur de\nla force.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/1803c422/0",
+    "ancien": "Ombre d’aptitude",
+    "nouveau": "Ombre d’aptitude",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/1803c422/1",
+    "ancien": "Gemme pour entraîner les\naptitudes. Le vert est la\ncouleur de la vie.",
+    "nouveau": "Joyau qui renforce les\naptitudes. Vert, couleur de la\nvie.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/1803c423/0",
+    "ancien": "Orbe d’aptitude",
+    "nouveau": "Orbe d’aptitude",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/1803c423/1",
+    "ancien": "Gemme pour entraîner les\naptitudes. Le bleu est la\ncouleur de l’esprit.",
+    "nouveau": "Joyau qui renforce les\naptitudes. Bleu, couleur de\nl’esprit.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/1803c484/0",
+    "ancien": "Fragment de vie",
+    "nouveau": "Fragment de vie",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/1803c484/1",
+    "ancien": "Gemme étrange qui restaure\nles PV.",
+    "nouveau": "Joyau mystérieux qui restaure\nles PV.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_item.dtx/1803c48e/0",
+    "ancien": "Fragment de magie",
+    "nouveau": "Fragment de magie",
+    "motif": "Nom de matériau relu depuis le japonais, espèce rétablie et affichage sur une ligne"
+  },
+  {
+    "id": "data/text/txt_item.dtx/1803c48e/1",
+    "ancien": "Gemme étrange qui restaure\nles PM.",
+    "nouveau": "Joyau mystérieux qui restaure\nles PM.",
+    "motif": "Description relue et reformulée depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519604/3",
+    "ancien": "<FF16>Technique fatale<FF1F> Explosion\nfinale\n<FF16>Technique d’attaque<FF1F> Poing de\ngriffe de fer\n<FF16>À longue portée<FF1F> Obus au\nnapalm\n<FF16>À longue portée<FF1F> Flammes de le\npurgatoire",
+    "nouveau": "<FF16>Technique fatale<FF1F> Explosion\nfinale\n<FF16>Technique d’attaque<FF1F> Poing de\ngriffe de fer\n<FF16>À longue portée<FF1F> Obus au\nnapalm\n<FF16>À longue portée<FF1F> Flammes\ninfernales",
+    "motif": "地獄 traduit par enfer ; distinction avec 煉獄, purgatoire"
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519607/1",
+    "ancien": "La déesse Shiva,\npurgatoiremée dans l’aurore\ndu royaume de glace. À\nl’époque de la paix, elle\ndansait gracieusement\nau-dessus de la mer de\nnuages. Les prêtres, appelés\nmiko, lui offrent leur\ndévotion.",
+    "nouveau": "Shiva règne sur un royaume\nde glace ceint d’aurores. En\ntemps de paix, elle dansait\nsur la mer de nuages. Des\nprêtresses nommées miko lui\nvouent un culte.",
+    "motif": "Description relue depuis le japonais : vocabulaire et contresens corrigés"
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519609/1",
+    "ancien": "Les volcans qu’il porte sur le\ndos émettent des fumées\nempoisonnées. Né des\nprofondeurs de la terre,\nau-delà de la mer de nuages,\nBelzébuth est un démon\nredouté comme l’envoyé de le\npurgatoire chargé de\nprononcer les jugements sur\nles hommes.",
+    "nouveau": "Belzébuth est né dans les\nenfers, sous la terre morte\nnoyée dans les nuages. Ses\nvolcans crachent des fumées\ntoxiques. Cet envoyé infernal\nest redouté pour le jugement\nqu’il inflige aux hommes.",
+    "motif": "Description relue depuis le japonais : vocabulaire et contresens corrigés"
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519609/3",
+    "ancien": "<FF16>Technique fatale<FF1F> Explosion\nfinale\n<FF16>Technique d’attaque<FF1F> Impact\nexplosif\n<FF16>À longue portée<FF1F> Canon\nvolcanique\n<FF16>À longue portée<FF1F> Flammes de le\npurgatoire",
+    "nouveau": "<FF16>Technique fatale<FF1F> Explosion\nfinale\n<FF16>Technique d’attaque<FF1F> Impact\nexplosif\n<FF16>À longue portée<FF1F> Canon\nvolcanique\n<FF16>À longue portée<FF1F> Flammes\ninfernales",
+    "motif": "地獄 traduit par enfer ; distinction avec 煉獄, purgatoire"
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960f/3",
+    "ancien": "<FF16>Technique fatale<FF1F> Explosion\nfinale\n<FF16>Technique d’attaque<FF1F> Poing de\ngriffe de fer\n<FF16>À longue portée<FF1F> Obus au\nnapalm\n<FF16>À longue portée<FF1F> Flammes de le\npurgatoire",
+    "nouveau": "<FF16>Technique fatale<FF1F> Explosion\nfinale\n<FF16>Technique d’attaque<FF1F> Poing de\ngriffe de fer\n<FF16>À longue portée<FF1F> Obus au\nnapalm\n<FF16>À longue portée<FF1F> Flammes\ninfernales",
+    "motif": "地獄 traduit par enfer ; distinction avec 煉獄, purgatoire"
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519615/3",
+    "ancien": "<FF16>Technique fatale<FF1F> Explosion\nfinale\n<FF16>Technique d’attaque<FF1F> Impact\nexplosif\n<FF16>À longue portée<FF1F> Canon\nvolcanique\n<FF16>À longue portée<FF1F> Flammes de le\npurgatoire",
+    "nouveau": "<FF16>Technique fatale<FF1F> Explosion\nfinale\n<FF16>Technique d’attaque<FF1F> Impact\nexplosif\n<FF16>À longue portée<FF1F> Canon\nvolcanique\n<FF16>À longue portée<FF1F> Flammes\ninfernales",
+    "motif": "地獄 traduit par enfer ; distinction avec 煉獄, purgatoire"
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519619/3",
+    "ancien": "<FF16>Technique fatale<FF1F> Explosion\nfinale\n<FF16>Technique d’attaque<FF1F> Impact\nexplosif\n<FF16>À longue portée<FF1F> Canon\nvolcanique\n<FF16>À longue portée<FF1F> Flammes de le\npurgatoire",
+    "nouveau": "<FF16>Technique fatale<FF1F> Explosion\nfinale\n<FF16>Technique d’attaque<FF1F> Impact\nexplosif\n<FF16>À longue portée<FF1F> Canon\nvolcanique\n<FF16>À longue portée<FF1F> Flammes\ninfernales",
+    "motif": "地獄 traduit par enfer ; distinction avec 煉獄, purgatoire"
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961f/3",
+    "ancien": "<FF16>Technique fatale<FF1F> Explosion\nfinale\n<FF16>Technique d’attaque<FF1F> Poing de\ngriffe de fer\n<FF16>À longue portée<FF1F> Obus au\nnapalm\n<FF16>À longue portée<FF1F> Flammes de le\npurgatoire",
+    "nouveau": "<FF16>Technique fatale<FF1F> Explosion\nfinale\n<FF16>Technique d’attaque<FF1F> Poing de\ngriffe de fer\n<FF16>À longue portée<FF1F> Obus au\nnapalm\n<FF16>À longue portée<FF1F> Flammes\ninfernales",
+    "motif": "地獄 traduit par enfer ; distinction avec 煉獄, purgatoire"
+  },
+  {
+    "id": "data/text/txt_quest.dtx/18161b8e/1",
+    "ancien": "La tour qui s’élève sur le dos\nde Fenrir abrite d’immenses\nlivres. Parmi les ouvrages\nhistoriques rassemblés du\nmonde entier, certains\nracontent le début de le\npurgatoire. Ne laissez pas ce\ntrésor de savoir s’éteindre !",
+    "nouveau": "La tour sur le dos de Fenrir\nabrite d’innombrables livres.\nCes chroniques du monde\nentier racontent parfois les\norigines du purgatoire.\nProtégez ce trésor de savoir\n!",
+    "motif": "Description relue depuis le japonais : vocabulaire et contresens corrigés"
+  },
+  {
+    "id": "data/text/txt_quest.dtx/18162386/1",
+    "ancien": "Le rôle du Gardien de le\npurgatoire est de maintenir\nl’équilibre des conflits entre\nles géants. On dit qu’il a\nreçu cette mission de\nBahamut pour surveiller les\ngéants. Abats-le et un\nnouvel émissaire arrivera !",
+    "nouveau": "Le rôle du Gardien du\npurgatoire est de maintenir\nl’équilibre des conflits entre\nles géants. On dit qu’il a\nreçu cette mission de\nBahamut pour surveiller les\ngéants. Abats-le et un\nnouvel émissaire arrivera !",
+    "motif": "Correction des contractions ou mots corrompus de la passe précédente"
+  },
+  {
+    "id": "data/text/txt_quest.dtx/18162b24/1",
+    "ancien": "L’État de Shiva est\npurgatoiremé dans le corps de\nglace de la déesse et coupé\ndes relations diplomatiques\navec les autres pays.\nAdorant la beauté de Shiva\net les géants, leur culture\nrejette les autres pays, d’où\nle surnom de « Pays mystique\n».",
+    "nouveau": "Le royaume de Shiva vit\ndans le corps glacé de la\ndéesse, à l’écart de toute\ndiplomatie. Le culte de sa\nbeauté et des géants, ainsi\nque le rejet des étrangers,\nlui valent le nom de pays du\nmystère.",
+    "motif": "Description relue depuis le japonais : vocabulaire et contresens corrigés"
+  },
+  {
+    "id": "data/text/txt_quest.dtx/18162f02/1",
+    "ancien": "Qu’est-ce que Fenrir a que\nVanargand n’a pas ? ...\nC’est le collier. La loyauté\nenvers les dieux. Même en\nbrisant le joug, il est\nimpossible de défier le\nseigneur de le purgatoire.",
+    "nouveau": "Qu’est-ce que Fenrir a que\nVanargand n’a pas ? ...\nC’est le collier. La loyauté\nenvers les dieux. Même en\nbrisant le joug, il est\nimpossible de défier le\nseigneur du purgatoire.",
+    "motif": "Correction des contractions ou mots corrompus de la passe précédente"
+  },
+  {
+    "id": "data/text/txt_quest.dtx/181632ea/1",
+    "ancien": "L’envoyé de le purgatoire,\nBelzébuth, se déchaîne avec\nfureur. Il semble détruire les\ngéants apaisés. Si nous ne\nl’abattons pas au plus vite,\nles dégâts ne feront que\ns’étendre.",
+    "nouveau": "Belzébuth, l’envoyé des\nenfers, se déchaîne et\ndétruit les géants apaisés.\nAbattez-le vite pour limiter\nles dégâts !",
+    "motif": "Description relue depuis le japonais : vocabulaire et contresens corrigés"
+  },
+  {
+    "id": "data/event/event_txt.dpk/121eb3d1/31/1",
+    "ancien": "Un géant... possédant une\npuissance trop grande pour se\nmaîtriser. C’est le gardien de\nle purgatoire.",
+    "nouveau": "Un géant... possédant une\npuissance trop grande pour se\nmaîtriser. C’est le gardien du\npurgatoire.",
+    "motif": "Correction des contractions ou mots corrompus de la passe précédente"
+  },
+  {
+    "id": "data/event/event_txt.dpk/121ebad9/78/1",
+    "ancien": "Tu as du mal face au gardien\nde le purgatoire.",
+    "nouveau": "Tu as du mal face au gardien\ndu purgatoire.",
+    "motif": "Correction des contractions ou mots corrompus de la passe précédente"
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d4215/92/1",
+    "ancien": "Le roi de le purgatoire,\nBahamut. Le dieu de ce\nmonde...",
+    "nouveau": "Le roi du purgatoire,\nBahamut. Le dieu de ce\nmonde...",
+    "motif": "Correction des contractions ou mots corrompus de la passe précédente"
+  },
+  {
+    "id": "data/event/event_txt.dpk/125bb501/3/1",
+    "ancien": "<FF11>La nuit de le purgatoire,\nracontée par les mythes, se\nlève.<FF1F>",
+    "nouveau": "<FF11>La nuit du purgatoire,\nracontée par les mythes, se\nlève.<FF1F>",
+    "motif": "Correction des contractions ou mots corrompus de la passe précédente"
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519613/1",
+    "ancien": "La sous-espèce de forme\nétrange portant le titre\nd’ultime dans son nom. Il fut\nle maître de la guerre des\ngéants et fut scellé par\nBahamut, mais la défaite du\ndieu des géants a brisé le\nsceau, le renvoyant dans les\npurgatoires !",
+    "nouveau": "Sous-espèce monstrueuse dite\nultime. Jadis vainqueur de la\nguerre des géants, elle fut\nscellée par Bahamut. La\ndéfaite du dieu a brisé le\nsceau : elle est revenue au\npurgatoire !",
+    "motif": "Description répétée relue depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519614/1",
+    "ancien": "La sous-espèce de forme\nétrange portant le titre\nd’ultime dans son nom. Il fut\nle maître de la guerre des\ngéants et fut scellé par\nBahamut, mais la défaite du\ndieu des géants a brisé le\nsceau, le renvoyant dans les\npurgatoires !",
+    "nouveau": "Sous-espèce monstrueuse dite\nultime. Jadis vainqueur de la\nguerre des géants, elle fut\nscellée par Bahamut. La\ndéfaite du dieu a brisé le\nsceau : elle est revenue au\npurgatoire !",
+    "motif": "Description répétée relue depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519615/1",
+    "ancien": "La sous-espèce de forme\nétrange portant le titre\nd’ultime dans son nom. Il fut\nle maître de la guerre des\ngéants et fut scellé par\nBahamut, mais la défaite du\ndieu des géants a brisé le\nsceau, le renvoyant dans les\npurgatoires !",
+    "nouveau": "Sous-espèce monstrueuse dite\nultime. Jadis vainqueur de la\nguerre des géants, elle fut\nscellée par Bahamut. La\ndéfaite du dieu a brisé le\nsceau : elle est revenue au\npurgatoire !",
+    "motif": "Description répétée relue depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519616/1",
+    "ancien": "La sous-espèce de forme\nétrange portant le titre\nd’ultime dans son nom. Il fut\nle maître de la guerre des\ngéants et fut scellé par\nBahamut, mais la défaite du\ndieu des géants a brisé le\nsceau, le renvoyant dans les\npurgatoires !",
+    "nouveau": "Sous-espèce monstrueuse dite\nultime. Jadis vainqueur de la\nguerre des géants, elle fut\nscellée par Bahamut. La\ndéfaite du dieu a brisé le\nsceau : elle est revenue au\npurgatoire !",
+    "motif": "Description répétée relue depuis le japonais"
+  },
+  {
+    "id": "data/text/txt_menu.dtx/18264072/0",
+    "ancien": "<FF17>(À propos du magasin)<FF1F>\nC’est un magasin tenu par un\ncouple de marchands\nmystérieux qui fait son\ncommerce dans un coin reculé\ndu monde. On y effectue la\nsynthèse, le lottérie et la vente.<FF20><FF17>(Synthèse)<FF1F>\nPermet de créer des\néquipements et des potions.\nLa synthèse nécessite des\nmatériaux et de l’argent. Les\nrecettes se débloquent grâce\naux matériaux.<FF20><FF17>(Lottérie)<FF1F>\nUn tirage au sort qui permet\nd’obtenir des matériaux. Ce\nque vous gagnerez dépend de\nla chance !<FF20><FF17>(Vente)<FF1F>\nPermet de vendre vos\nobjets. Dans ce monde, on ne\ngagne d’argent qu’en vendant\ndes matériaux et autres\nobjets.",
+    "nouveau": "<FF17>(Boutique)<FF1F>\nUn marchand et son enfant\ntiennent cette boutique à\nl’écart du monde. Ils\nproposent synthèse, loterie et\nvente.<FF20><FF17>(Synthèse)<FF1F>\nCrée des équipements et des\nélixirs avec des matériaux et\nde l’argent. Les matériaux\ndébloquent de nouvelles\nrecettes.<FF20><FF17>(Loterie)<FF1F>\nUn tirage au sort pour\ngagner des matériaux. Le lot\ndépend de ta chance !<FF20><FF17>(Vente)<FF1F>\nVends tes objets. Ici, seul le\ncommerce des matériaux et\nautres objets rapporte de\nl’argent.",
+    "motif": "Aide boutique relue : lien parent-enfant, orthographe et français naturel"
+  }
+]

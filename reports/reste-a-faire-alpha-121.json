@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "couverture_complete": false,
+  "perimetre": "Audit précédent relu et rapproché de la base JP ; aucun nouvel audit visuel exhaustif",
+  "banniere": {
+    "champs": 6,
+    "texte": "BLOOD of BAHAMUT / SQUARE ENIX",
+    "decision": "conserver_titre_et_marque"
+  },
+  "ressources_graphiques_prioritaires": [
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27aca",
+      "statut": "difference_reference_en_a_inspecter_visuellement",
+      "sha256_decompresse_jp": null
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27ad4",
+      "statut": "difference_reference_en_a_inspecter_visuellement",
+      "sha256_decompresse_jp": null
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27ade",
+      "statut": "difference_reference_en_a_inspecter_visuellement",
+      "sha256_decompresse_jp": null
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27b2e",
+      "statut": "difference_reference_en_a_inspecter_visuellement",
+      "sha256_decompresse_jp": null
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27b38",
+      "statut": "difference_reference_en_a_inspecter_visuellement",
+      "sha256_decompresse_jp": null
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27b42",
+      "statut": "difference_reference_en_a_inspecter_visuellement",
+      "sha256_decompresse_jp": null
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27b4c",
+      "statut": "difference_reference_en_a_inspecter_visuellement",
+      "sha256_decompresse_jp": null
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27b56",
+      "statut": "difference_reference_en_a_inspecter_visuellement",
+      "sha256_decompresse_jp": null
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27b60",
+      "statut": "difference_reference_en_a_inspecter_visuellement",
+      "sha256_decompresse_jp": null
+    },
+    {
+      "fichier": "data/ui/ui_eve/ui_eve.dpk",
+      "cle": "04f27b6a",
+      "statut": "difference_reference_en_a_inspecter_visuellement",
+      "sha256_decompresse_jp": null
+    },
+    {
+      "fichier": "data/ui/ui_nam/ui_nam_narc.dpk",
+      "cle": "0af924a1",
+      "statut": "difference_reference_en_a_inspecter_visuellement",
+      "sha256_decompresse_jp": null
+    },
+    {
+      "fichier": "data/ui/ui_nam/ui_nam_ncg.dpk",
+      "cle": "0af79e02",
+      "statut": "difference_reference_en_a_inspecter_visuellement",
+      "sha256_decompresse_jp": "b68e25e70512bd5d8b7211d83c02f698c920e9010a9f92cdc10e26379e60c71d"
+    }
+  ],
+  "diagnostics_probables": [
+    {
+      "ressource": "OV9-decompresse/0",
+      "offset": 342436,
+      "source": ">>振動カメラマトリクス取得に失敗",
+      "statut": "diagnostic_probable_affichage_non_confirme"
+    },
+    {
+      "ressource": "OV9-decompresse/0",
+      "offset": 342472,
+      "source": ">>振動カメラマトリクス取得に失敗",
+      "statut": "diagnostic_probable_affichage_non_confirme"
+    },
+    {
+      "ressource": "OV9-decompresse/0",
+      "offset": 342508,
+      "source": ">>振動カメラマトリクス取得に失敗",
+      "statut": "diagnostic_probable_affichage_non_confirme"
+    },
+    {
+      "ressource": "OV9-decompresse/1",
+      "offset": 261048,
+      "source": "文字列エラー",
+      "statut": "diagnostic_probable_affichage_non_confirme"
+    },
+    {
+      "ressource": "OV9-decompresse/1",
+      "offset": 261096,
+      "source": "文字列エラー",
+      "statut": "diagnostic_probable_affichage_non_confirme"
+    },
+    {
+      "ressource": "OV9-decompresse/1",
+      "offset": 261112,
+      "source": "文字列エラー",
+      "statut": "diagnostic_probable_affichage_non_confirme"
+    }
+  ],
+  "clavier_japonais": {
+    "cellules_conservees": 730,
+    "clavier_latin_integre": false
+  },
+  "brouillons_initials": 2397,
+  "champs_objets_relus": 164,
+  "autres_champs_a_relecture_complete": 2233,
+  "champs_avec_page_de_plus_de_4_lignes": 327,
+  "champs_a_expansion_de_largeur_inconnue": 209,
+  "test_emulateur": false,
+  "limites": [
+    "Les différences JP/EN ne prouvent pas la présence de texte dans toutes les images",
+    "218104 candidats heuristiques ne sont pas un décompte de textes à traduire",
+    "Pas de reconstruction des cellules graphiques ni OCR exhaustif",
+    "Les usages réels des polices 2 et 3, sauvegardes, combats et multijoueur restent à tester"
+  ]
+}

@@ -52,3 +52,5 @@ Alpha 100 atteint 2 549 entrées cumulées. Les vingt lots Alpha 81 à 100 ont d
 Alpha 110 atteint 2 763 entrées cumulées. Les dix lots Alpha 101 à 110 ont des patches et tags distincts. La prochaine étape est l’intégration des retours de jeu, puis la traduction des missions et du récit au-delà du bloc initial. Aucun statut de première version entièrement jouable n’est acquis sans parcours réel.
 
 Alpha 120 : les 2 397 entrées restantes du catalogue sont renseignées par une passe provisoire. Priorité à la révision linguistique complète, aux essais des fenêtres et du récit, puis aux 192 crédits et aux ressources hors catalogue. La jouabilité de bout en bout n’est pas validée.
+
+Alpha 121 clôt la relecture des 192 crédits et reprend les 164 champs des 82 objets restants d’Alpha 120. Poursuivre la relecture des 2 233 autres entrées de cette passe, inspecter les images et tester les fenêtres, sauvegardes, combats et multijoueur. La jouabilité complète reste non validée.

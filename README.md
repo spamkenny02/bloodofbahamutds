@@ -1,28 +1,29 @@
-# Blood of Bahamut FR · Alpha 120
+# Blood of Bahamut FR · Alpha 121
 
-Projet de localisation française pour Nintendo DS. **Version provisoire à relire** : 5160 entrées renseignées en français, dont 2397 brouillons ajoutés depuis Alpha 110. Les 2 763 entrées précédentes sont conservées exactement. Les nouveaux textes ne sont pas validés en jeu et leurs hauteurs de fenêtre restent inconnues.
+Version expérimentale française : **192 crédits relus**, dont 188 entrées conservées et quatre mentions traduites ; **164 champs d’objets relus** et corrections ciblées des brouillons. Le catalogue contient 5 164 entrées FR. Les autres brouillons, les images et le rendu en jeu restent à vérifier.
 
 ## Appliquer le patch
 
-Base requise : ROM japonaise CYJJ révision 00 de 64 Mio, CRC32 `1306A2ED`, SHA-256 `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`. Le patch s’applique à cette base japonaise.
+Utiliser la ROM japonaise CYJJ révision 00 de 64 Mio, CRC32 `1306A2ED`, SHA-256 `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`.
 
 ```powershell
-xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-120.xdelta fr-alpha-120.nds
-Get-FileHash -Algorithm SHA256 fr-alpha-120.nds
+xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-121.xdelta fr-alpha-121.nds
+Get-FileHash -Algorithm SHA256 fr-alpha-121.nds
 ```
 
-Résultat attendu : CRC32 `19CB88B2`, SHA-256 `04128fb729a1045e06b12af391a9650f5132ac31796b0c94b9d79a8dc772256b`.
+Résultat attendu : CRC32 `72037C81`, SHA-256 `1508a54d2daac3843edb8f71d80ea53d7389bfa53d38f94fb39df81b4a98ca6f`.
 
 ## Reconstruire et vérifier
 
-Python 3.11 ou ultérieur ; outils Python utilisant la bibliothèque standard. Fournir localement les images JP et EN v1.07 pour les contrôles du catalogue.
+Python 3.11 ou ultérieur ; outils Python utilisant la bibliothèque standard. Fournir localement les bases JP et EN v1.07 pour les vérifications du catalogue.
 
 ```powershell
-python tools/build_localization.py jp.nds translations/alpha-120.json fr-reconstruit.nds
-python tests/check_release.py 120 jp.nds fr-reconstruit.nds
-python tests/check_workspace.py jp.nds en.nds fr-reconstruit.nds 120
+python tools/build_localization.py jp.nds translations/alpha-121.json fr-reconstruit.nds
+python tests/check_release.py 121 jp.nds fr-reconstruit.nds
+python tests/check_alpha121_review.py jp.nds en.nds fr-reconstruit.nds
+python tests/check_workspace.py jp.nds en.nds fr-reconstruit.nds 121
 ```
 
-[Manifeste Alpha 120](translations/alpha-120.json) · [Rapport Alpha 120](docs/ALPHA_120.md) · [État de progression](docs/TRANSLATION_PROGRESS.md) · [Tests manuels](docs/TEST_MANUEL_ALPHA_111_120.md) · [Traduction en lot](docs/TRADUCTION_EN_LOT.md)
+[Récapitulatif et limites](docs/ALPHA_121.md) · [Relecture des crédits](docs/CREDITS_RELECTURE_ALPHA_121.md) · [Manifeste](translations/alpha-121.json) · [Progression](docs/TRANSLATION_PROGRESS.md) · [Traduction en lot](docs/TRADUCTION_EN_LOT.md)
 
-Les contrôles automatiques vérifient les données et la reconstruction ; aucun test en émulateur de ces versions n’a été effectué. Les observations d’Alpha 05 ne valident pas ce build. Les archives publiques ne contiennent aucune ROM ni sauvegarde.
+Contrôles automatiques réussis, **aucun essai en émulateur pour ce build**. Les observations d’Alpha 05 ne valident pas cette version. Archives publiques sans ROM ni sauvegarde.

@@ -1,5 +1,7 @@
 # Points ouverts
 
+État Alpha 121 : les 192 crédits précédemment à revoir sont relus ; 188 sont conservés et quatre mentions traduites. Les 164 champs d’objets repris dans cette version sont relus depuis le japonais. Les autres brouillons, images, clavier français et essais de jeu restent ouverts. Les mentions de crédits à traiter dans les notes historiques ci-dessous décrivent les anciennes versions.
+
 - Les 36 caractères sont intégrés dans les trois NFTR et observés avec la police principale. Les usages réels des polices 2 et 3 restent à vérifier.
 - La réinsertion par manifeste agrandit les DTX et les banques événementielles. Les limites de RAM et d’affichage restent à mesurer sur les différents écrans.
 - Le rôle détaillé du champ A et la sémantique de certains codes de contrôle restent à vérifier.

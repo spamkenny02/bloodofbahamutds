@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "entrees": 7642,
+  "statuts": {
+    "traduit": 5164,
+    "vide_ou_espace": 835,
+    "controle_seul_conserve": 725,
+    "clavier_japonais_conserve": 730,
+    "credit_revu_conserve": 188
+  },
+  "credits_revus": 192,
+  "credits_conserves_sans_modification": 188,
+  "mentions_credits_ajoutees": 4,
+  "intitules_credits_precises": 8,
+  "champs_objets_relus": 164,
+  "entrees_corrigees": 198,
+  "couverture_complete": false,
+  "test_emulateur": false
+}

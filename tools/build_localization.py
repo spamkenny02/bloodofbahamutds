@@ -10,7 +10,7 @@ import bahamut as b
 from event_script import cross_reference
 from event_text import FF_CODE, parse_bank, rewrite_archive
 import french_font
-from resource_audit import CREDITS, credit_rows
+from resource_audit import CREDITS, credit_rows, validate_credit_reviews
 
 BREAK = b"\xff\x21"
 TOKEN = re.compile(r"(<(?:FF[\dA-F]{2}|[\dA-F]{2})>|\n)", re.ASCII | re.IGNORECASE)
@@ -98,6 +98,7 @@ def build(rom, document, output):
     profile = document.get("font", "fr-legacy")
     if profile not in ("fr-legacy", "fr-complete"):
         raise ValueError(f"Profil de police inconnu: {profile}")
+    validate_credit_reviews(rom, document)
     glyphs = french_font.CODES if profile == "fr-complete" else LEGACY
     original_font = rom.file(b.FONT)
     build_font = french_font.package if profile == "fr-complete" else b.font_package
