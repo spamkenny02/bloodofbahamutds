@@ -13,7 +13,10 @@ from event_script import cross_reference
 from resource_audit import CREDITS, credit_rows
 
 
-COUNTS = {12:94, 13:114, 14:134, 15:152, 16:164, 17:179, 18:192, 19:209, 20:231,21:243,22:249,23:261,24:271,25:282,26:300,27:311,28:321,29:335,30:349,31:416,32:482,33:562,34:642,35:728,36:763,37:884,38:912,39:933,40:942,41:997,42:1052,43:1104,44:1156,45:1206,46:1242,47:1276,48:1340,49:1350,50:1360,51:1371,52:1381,53:1431,54:1481,55:1509,56:1537,57:1557,58:1577,59:1593,60:1609}
+COUNTS = {12:94, 13:114, 14:134, 15:152, 16:164, 17:179, 18:192, 19:209, 20:231,21:243,22:249,23:261,24:271,25:282,26:300,27:311,28:321,29:335,30:349,31:416,32:482,33:562,34:642,35:728,36:763,37:884,38:912,39:933,40:942,41:997,42:1052,43:1104,44:1156,45:1206,46:1242,47:1276,48:1340,49:1350,50:1360,51:1371,52:1381,53:1431,54:1481,55:1509,56:1537,57:1557,58:1577,59:1593,60:1609,61:1645,62:1679,63:1690,64:1701,65:1711}
+
+def source_path(identifier):
+    return identifier.rsplit('/', 2)[0]
 
 def check(version, jp_path, result_path):
     root = Path(__file__).resolve().parents[1]
@@ -26,7 +29,7 @@ def check(version, jp_path, result_path):
     assert all(edits[row['id']] == row for row in previous['edits'])
     added = [row for row in doc['edits'] if row['id'] not in {old['id'] for old in previous['edits']}]
     assert len(added) == COUNTS[version] - COUNTS[version-1]
-    assert all(row.get('limite_px') in (None,195) and row['limite_lignes'] == 4 for row in added)
+    assert all(row.get('limite_px') in (None,195) and row['limite_lignes'] == (6 if version >= 63 and source_path(row['id']) == 'data/text/txt_tutorial.dtx' else 4) for row in added)
     source, target = edit_index(jp), edit_index(result)
     assert source.keys() == target.keys()
     assert sum(r['id'].startswith(b.EVENT) for r in doc['edits']) == (39 if version >= 39 else 18)
