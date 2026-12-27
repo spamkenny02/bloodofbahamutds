@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 86
+
+8 textes pour élixirs de butin et de rareté, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 85
 
 16 textes pour protection et attaques spéciales, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.

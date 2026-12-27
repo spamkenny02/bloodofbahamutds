@@ -392,3 +392,8 @@ Alpha 84 — Élixirs de ténèbres et du saint
 Alpha 85 — Protection et attaques spéciales
 
 Élixir de sacrifice ; Un élixir qui imprègne le corps / d’une odeur sauvage dont / raffolent les géants. ; Élixir du stratège niv. 1 ; Un élixir conçu par un / stratège légendaire pour / renforcer les attaques / spéciales. ; Élixir du stratège MAX ; Un élixir conçu par un / stratège légendaire pour / renforcer les attaques / spéciales. ; Collyre du tireur ; Rien de tel pour les yeux / fatigués d’avoir trop utilisé / les canons ! ; Élixir anti-érosion ; Un élixir qui empêche l’érosion / de réduire progressivement les / PV. ; Élixir anti-stop ; Un élixir qui empêche l’effet / stop d’immobiliser les actions. ; Élixir anti-lenteur ; Un élixir qui empêche l’effet / lenteur de ralentir les / actions. ; Élixir de protection totale ; Un élixir qui prévient toutes / les altérations d’état.. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 86 — Élixirs de butin et de rareté
+
+Élixir d’auto-vie ; Un élixir rassurant en cas de / mise hors de combat / accidentelle. ; Cordial draconique ; Un élixir qui permettrait de / ramasser du butin à / profusion. ; Élixir de rareté niv. 1 ; Un élixir qui permettrait / d’obtenir des matériaux rares. ; Élixir de rareté MAX ; Un élixir qui permettrait / d’obtenir des matériaux rares.. Choix provisoires à valider en contexte visuel.
