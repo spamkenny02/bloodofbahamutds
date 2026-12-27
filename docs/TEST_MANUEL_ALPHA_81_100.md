@@ -6,3 +6,4 @@ Fiche à renseigner par le mainteneur. Les tests automatiques ne valident pas la
 | --- | --- | --- |
 | Alpha 81 | Élixirs de vitalité, attaque et défense : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
 | Alpha 82 | Élixirs de vitesse et de feu : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
+| Alpha 83 | Élixirs de glace et de foudre : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
