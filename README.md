@@ -1,19 +1,19 @@
-# Blood of Bahamut FR · Alpha 99
+# Blood of Bahamut FR · Alpha 100
 
-Projet de localisation française pour Nintendo DS. Alpha 99 ajoute 32 textes pour matériaux de vanargand. Le manifeste cumulatif compte 2400 champs DTX, 39 champs événementiels et 76 champs de crédits, soit 2515 entrées. Contrôles automatiques vérifiés, essais en émulateur à effectuer par le mainteneur.
+Projet de localisation française pour Nintendo DS. Le lot Alpha 81–100 ajoute 390 champs : les noms et descriptions de 195 consommables, essences et matériaux de géants. Le manifeste cumulatif compte 2434 champs DTX, 39 champs événementiels et 76 champs de crédits, soit 2549 entrées. Contrôles automatiques vérifiés, essais en émulateur à effectuer par le mainteneur.
 
 ## Appliquer le patch
 
 Décompresser l’image japonaise de 64 Mio, **CYJJ, révision 00**, CRC32 **1306A2ED**, puis utiliser xdelta3. Les commandes ci-dessous partent de la racine du dossier.
 
 ```powershell
-xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-99.xdelta build/fr-alpha-99.nds
-Get-FileHash -Algorithm SHA256 build/fr-alpha-99.nds
+xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-100.xdelta build/fr-alpha-100.nds
+Get-FileHash -Algorithm SHA256 build/fr-alpha-100.nds
 ```
 
 - SHA-256 JP attendu `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`
-- CRC32 FR attendu `D59FD907`
-- SHA-256 FR attendu `d1cd38dba837f9e9d4c1121c81658d54244e47d988d2f8c5442d4eaba7f481c5`
+- CRC32 FR attendu `AE846BBF`
+- SHA-256 FR attendu `e49f600f78002caa8ed77f830d79ea602e86dd39ceaf4798a922e6171c62a717`
 
 Ouvrir la ROM de test et lancer **NEW GAME**, puis confirmer les noms par défaut. Les invites et la première réplique en français sont observées dans melonDS pour Alpha 05. Les nouveaux écrans restent à parcourir. Voir la [fiche de tests manuels Alpha 81–100](docs/TEST_MANUEL_ALPHA_81_100.md).
 
@@ -23,14 +23,14 @@ Python 3.11 ou ultérieur. Les outils Python utilisent la bibliothèque standard
 
 ```powershell
 python tools/bahamut.py survey jp.nds en.nds extracted/local
-python tools/build_localization.py jp.nds translations/alpha-99.json build/fr-reconstruit.nds
-python tests/check_release.py 99 jp.nds build/fr-reconstruit.nds
+python tools/build_localization.py jp.nds translations/alpha-100.json build/fr-reconstruit.nds
+python tests/check_release.py 100 jp.nds build/fr-reconstruit.nds
 python tools/build_patch.py jp.nds build/fr-reconstruit.nds patches/fr-reconstruit.xdelta
 ```
 
 `build_patch.py` accepte `--xdelta` pour indiquer le chemin de l’exécutable xdelta3. L’option `extract` de `bahamut.py` extrait individuellement les fichiers NitroFS. Les catalogues complets sont générés avec les images locales.
 
-[Manifeste Alpha 99](translations/alpha-99.json) · [Rapport Alpha 99](docs/ALPHA_99.md) · [Rapports précédents](docs/ALPHA_08.md) · [Feuille de route](ROADMAP.md)
+[Manifeste Alpha 100](translations/alpha-100.json) · [Rapport Alpha 100](docs/ALPHA_100.md) · [Rapports précédents](docs/ALPHA_08.md) · [Feuille de route](ROADMAP.md)
 
 [Traduction en un lot et audit de couverture](docs/TRADUCTION_EN_LOT.md)
 
@@ -45,3 +45,5 @@ Alpha 61–65 ajoute 102 traductions et porte le total à 1 711. Restent 3 449 e
 Alpha 66–70 porte le total à 1 871 traductions. Restent 3 289 entrées à traduire et 192 crédits à revoir. Les champs vides, contrôles seuls et cellules du clavier japonais conservées ne sont pas comptés comme traduits.
 
 Alpha 71–80 porte le total à 2 159 traductions. Restent 3 001 entrées à traduire et 192 crédits à revoir.
+
+Alpha 81–100 porte le total à 2 549 traductions. Restent 2 611 entrées à traduire et 192 crédits à revoir. Les champs vides, contrôles seuls et cellules japonaises conservées ne sont pas comptés comme traduits.
