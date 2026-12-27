@@ -1,21 +1,21 @@
-# Blood of Bahamut FR · Alpha 79
+# Blood of Bahamut FR · Alpha 80
 
-Projet de localisation française pour Nintendo DS. Alpha 79 ajoute 30 textes pour robes et tenues draconiques. Le manifeste cumulatif compte 1996 champs DTX, 39 champs événementiels et 76 champs de crédits, soit 2111 entrées. Contrôles automatiques vérifiés, essais en émulateur à effectuer par le mainteneur.
+Projet de localisation française pour Nintendo DS. Le lot Alpha 71–80 ajoute 288 champs : les noms et descriptions de 144 armes, vêtements, armures et accessoires. Le manifeste cumulatif compte 2044 champs DTX, 39 champs événementiels et 76 champs de crédits, soit 2159 entrées. Contrôles automatiques vérifiés, essais en émulateur à effectuer par le mainteneur.
 
 ## Appliquer le patch
 
 Décompresser l’image japonaise de 64 Mio, **CYJJ, révision 00**, CRC32 **1306A2ED**, puis utiliser xdelta3. Les commandes ci-dessous partent de la racine du dossier.
 
 ```powershell
-xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-79.xdelta build/fr-alpha-79.nds
-Get-FileHash -Algorithm SHA256 build/fr-alpha-79.nds
+xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-80.xdelta build/fr-alpha-80.nds
+Get-FileHash -Algorithm SHA256 build/fr-alpha-80.nds
 ```
 
 - SHA-256 JP attendu `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`
-- CRC32 FR attendu `BC406FC2`
-- SHA-256 FR attendu `93cf80f519681f4faf3ec276a489fb02f05b3299010191d5553367f6a6c55004`
+- CRC32 FR attendu `308A2EF5`
+- SHA-256 FR attendu `344a335810fbce679e91f8f31eb1e8c46278527f84c57d34b92ff1ae1322a859`
 
-Ouvrir la ROM de test et lancer **NEW GAME**, puis confirmer les noms par défaut. Les invites et la première réplique en français sont observées dans melonDS pour Alpha 05. Les nouveaux écrans restent à parcourir. Voir la [fiche de tests manuels Alpha 66–70](docs/TEST_MANUEL_ALPHA_79_80.md).
+Ouvrir la ROM de test et lancer **NEW GAME**, puis confirmer les noms par défaut. Les invites et la première réplique en français sont observées dans melonDS pour Alpha 05. Les nouveaux écrans restent à parcourir. Voir la [fiche de tests manuels Alpha 71–80](docs/TEST_MANUEL_ALPHA_71_80.md).
 
 ## Extraire et reconstruire
 
@@ -23,14 +23,14 @@ Python 3.11 ou ultérieur. Les outils Python utilisent la bibliothèque standard
 
 ```powershell
 python tools/bahamut.py survey jp.nds en.nds extracted/local
-python tools/build_localization.py jp.nds translations/alpha-79.json build/fr-reconstruit.nds
-python tests/check_release.py 79 jp.nds build/fr-reconstruit.nds
+python tools/build_localization.py jp.nds translations/alpha-80.json build/fr-reconstruit.nds
+python tests/check_release.py 80 jp.nds build/fr-reconstruit.nds
 python tools/build_patch.py jp.nds build/fr-reconstruit.nds patches/fr-reconstruit.xdelta
 ```
 
 `build_patch.py` accepte `--xdelta` pour indiquer le chemin de l’exécutable xdelta3. L’option `extract` de `bahamut.py` extrait individuellement les fichiers NitroFS. Les catalogues complets sont générés avec les images locales.
 
-[Manifeste Alpha 79](translations/alpha-79.json) · [Rapport Alpha 79](docs/ALPHA_79.md) · [Rapports précédents](docs/ALPHA_08.md) · [Feuille de route](ROADMAP.md)
+[Manifeste Alpha 80](translations/alpha-80.json) · [Rapport Alpha 80](docs/ALPHA_80.md) · [Rapports précédents](docs/ALPHA_08.md) · [Feuille de route](ROADMAP.md)
 
 [Traduction en un lot et audit de couverture](docs/TRADUCTION_EN_LOT.md)
 
@@ -43,3 +43,5 @@ Alpha 51–60 ajoute 249 traductions : 21 résumés de l’histoire principale, 
 Alpha 61–65 ajoute 102 traductions et porte le total à 1 711. Restent 3 449 entrées à traduire et 192 crédits à revoir. Les 835 champs vides, 725 contrôles seuls et 730 cellules du clavier japonais conservées ne sont pas comptés comme traduits. Les nouvelles pages d’aide utilisent au maximum six lignes, selon les sources ; leur rendu reste à vérifier en jeu.
 
 Alpha 66–70 porte le total à 1 871 traductions. Restent 3 289 entrées à traduire et 192 crédits à revoir. Les champs vides, contrôles seuls et cellules du clavier japonais conservées ne sont pas comptés comme traduits.
+
+Alpha 71–80 porte le total à 2 159 traductions. Restent 3 001 entrées à traduire et 192 crédits à revoir.

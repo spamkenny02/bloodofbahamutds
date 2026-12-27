@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 80
+
+48 textes pour accessoires et protections, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 79
 
 30 textes pour robes et tenues draconiques, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.

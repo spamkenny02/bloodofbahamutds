@@ -84,3 +84,14 @@ python tests/check_workspace.py jp.nds en.nds build/fr-alpha-70.nds 70
 ```
 
 L’aller-retour des 7 642 entrées vers le manifeste puis la ROM Alpha 70 est vérifié. Le catalogue complet reste local. Les limites de couverture décrites plus haut restent applicables. Aucun test en émulateur effectué.
+
+## Mise à jour Alpha 80
+
+Exporter avec translations/alpha-80.json pour préremplir 2 159 traductions. Restent 3 001 entrées à traduire et 192 crédits à revoir.
+
+```powershell
+python tools/translation_workspace.py export jp.nds en.nds translations/alpha-80.json extracted/catalogue-complet-alpha80.json
+python tests/check_workspace.py jp.nds en.nds build/fr-alpha-80.nds 80
+```
+
+Les limites de couverture restent applicables. Aucun test en émulateur effectué.
