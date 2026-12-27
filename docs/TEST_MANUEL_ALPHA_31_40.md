@@ -22,3 +22,6 @@ Fiche à renseigner par le mainteneur. Les tests automatiques ne valident pas la
 
 
 | Alpha 36 | Objectifs de l’histoire : vérifier lisibilité, accents, largeur des onglets et boutons, retours à la ligne, validation et annulation | À renseigner |
+
+
+| Alpha 37 | Objectifs des missions annexes : vérifier lisibilité, accents, largeur des onglets et boutons, retours à la ligne, validation et annulation | À renseigner |
