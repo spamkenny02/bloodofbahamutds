@@ -477,3 +477,8 @@ Alpha 101 — Matériaux de Durga I
 Alpha 102 — Matériaux de Durga II
 
 Nef de Durga ; Une plaque de cuivre aux / somptueux ornements. ; Poitrine de Durga ; Une poudre grattée sur sa / poitrine, utilisée pour / fabriquer des explosifs. ; Dos de Durga ; Une roche prélevée sur son / dos, contenant un joyau en / son centre. ; Corne de Durga ; Une corne tordue marquée / d’innombrables blessures. ; Canon de Durga ; Un canon dont les rayons / percent jusqu’aux confins de / la mer de nuages. ; Peau de Durga ; La peau de Durga, lisse au / toucher. ; Carapace de Durga ; Une carapace légère / couvrant les bras, idéale pour / les armures féminines. ; Armure de Durga ; Une armure aux mille / blessures gravées par la / folie. ; Cendres de Durga ; Des restes embrasés par la / malédiction de Durga.. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 103 — Matériaux de Shin-Bahamut I
+
+Âme de Shin-Bahamut ; Un concentré de la vie de / Shin-Bahamut, créateur du / purgatoire. ; Œil de Shin-Bahamut ; L’œil du dieu qui veille depuis / toujours sur le cycle du / purgatoire. ; Poitrine de Shin-Bahamut ; Un cristal de la poitrine du / dieu, marqué d’innombrables / traces de sang. ; Aile de Shin-Bahamut ; Le sable d’une aile sacrée, / brûlé par le soleil et / resplendissant. ; Dos de Shin-Bahamut ; Un fragment du dos divin, / appelé paradis céleste. ; Bras D de Shin-Bahamut ; Le bras droit du dieu, qui / aurait porté les humains lors / de la destruction. ; Bras G de Shin-Bahamut ; Le bras gauche du dieu, qui / aurait sauvé un continent en / le soulevant. ; Genou de Shin-Bahamut ; Le genou du dieu, qui ne céda / pas même sous le poids d’un / continent.. Choix provisoires à valider en contexte visuel.

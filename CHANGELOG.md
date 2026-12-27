@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 103
+
+16 textes pour matériaux de shin-bahamut i, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 102
 
 18 textes pour matériaux de durga ii, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
