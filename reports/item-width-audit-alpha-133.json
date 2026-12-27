@@ -1,0 +1,1681 @@
+{
+  "budget_cadre_haut_px": 120,
+  "total_depassements": 335,
+  "entrees": [
+    {
+      "id": "data/text/txt_item.dtx/17f79f1a/0",
+      "largeur_px": 192,
+      "fr": "Sabre de foudre de Gilgamesh"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f615dc/0",
+      "largeur_px": 191,
+      "fr": "Hache du commandant de feu"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7be5a/0",
+      "largeur_px": 191,
+      "fr": "Pattes arrière de Vanargand"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e556/0",
+      "largeur_px": 190,
+      "fr": "Patte av. D de Fenrir ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e560/0",
+      "largeur_px": 190,
+      "fr": "Patte av. G de Fenrir ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ed26/0",
+      "largeur_px": 189,
+      "fr": "Sabre de feu de Gilgamesh U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ed3a/0",
+      "largeur_px": 188,
+      "fr": "Sabre de foudre Gilgamesh U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f610b4/0",
+      "largeur_px": 185,
+      "fr": "Sceptre de poussière d’étoile"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f6144c/0",
+      "largeur_px": 185,
+      "fr": "Hache de la brigade ardente"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e15a/0",
+      "largeur_px": 185,
+      "fr": "Main droite de Gigant ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ed30/0",
+      "largeur_px": 185,
+      "fr": "Sabre de gel de Gilgamesh U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7d1f6/0",
+      "largeur_px": 184,
+      "fr": "Forteresse de Shin-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79f10/0",
+      "largeur_px": 183,
+      "fr": "Sabre de givre de Gilgamesh"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7be3c/0",
+      "largeur_px": 183,
+      "fr": "Corne gauche de Vanargand"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e56a/0",
+      "largeur_px": 183,
+      "fr": "Pattes arr. de Fenrir ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ed1c/0",
+      "largeur_px": 182,
+      "fr": "Grand sabre de Gilgamesh U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79740/0",
+      "largeur_px": 181,
+      "fr": "Patte av. gauche de Fenrir"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79ede/0",
+      "largeur_px": 180,
+      "fr": "Yeux composés de Gilgamesh"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7be46/0",
+      "largeur_px": 179,
+      "fr": "Patte av. D de Vanargand"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7be50/0",
+      "largeur_px": 179,
+      "fr": "Patte av. G de Vanargand"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f63b52/0",
+      "largeur_px": 178,
+      "fr": "Tenue du dragon ascendant"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e150/0",
+      "largeur_px": 178,
+      "fr": "Bras droit de Gigant ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61460/0",
+      "largeur_px": 177,
+      "fr": "Hache de la brigade foudre"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7be32/0",
+      "largeur_px": 177,
+      "fr": "Corne droite de Vanargand"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7d20a/0",
+      "largeur_px": 177,
+      "fr": "Carapace de Shin-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f63b70/0",
+      "largeur_px": 176,
+      "fr": "Tenue du dragon de foudre"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61226/0",
+      "largeur_px": 175,
+      "fr": "Goutte écarlate de Shakra"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61456/0",
+      "largeur_px": 175,
+      "fr": "Hache de la brigade glacée"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61dc0/0",
+      "largeur_px": 175,
+      "fr": "Ouroboros, lance de foudre"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f656be/0",
+      "largeur_px": 175,
+      "fr": "Habit du dragon ascendant"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79736/0",
+      "largeur_px": 175,
+      "fr": "Patte av. droite de Fenrir"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ecfe/0",
+      "largeur_px": 175,
+      "fr": "Yeux comp. de Gilgamesh U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f8b6/0",
+      "largeur_px": 175,
+      "fr": "Poitrine de Bahamut ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f80c66/0",
+      "largeur_px": 175,
+      "fr": "Patte av. D Vanargand U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f80c70/0",
+      "largeur_px": 175,
+      "fr": "Patte av. G Vanargand U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f82016/0",
+      "largeur_px": 175,
+      "fr": "Forteresse Chaos-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e16e/0",
+      "largeur_px": 174,
+      "fr": "Poumon D de Gigant ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e178/0",
+      "largeur_px": 174,
+      "fr": "Poumon G de Gigant ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f62fea/0",
+      "largeur_px": 172,
+      "fr": "Combinaison de caoutchouc"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79f06/0",
+      "largeur_px": 172,
+      "fr": "Sabre de feu de Gilgamesh"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f8d4/0",
+      "largeur_px": 171,
+      "fr": "Bras D de Bahamut ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f8de/0",
+      "largeur_px": 171,
+      "fr": "Bras G de Bahamut ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f633b4/0",
+      "largeur_px": 170,
+      "fr": "Grande armure des brumes"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c62a/0",
+      "largeur_px": 170,
+      "fr": "Sabre de foudre de Durga"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ed44/0",
+      "largeur_px": 170,
+      "fr": "Sabre noir de Gilgamesh U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f924/0",
+      "largeur_px": 170,
+      "fr": "Armure de Bahamut ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7bea0/0",
+      "largeur_px": 169,
+      "fr": "Corne-lame de Vanargand"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f682ec/0",
+      "largeur_px": 168,
+      "fr": "Élixir de protection totale"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ba68/0",
+      "largeur_px": 168,
+      "fr": "Poumon gauche de Gladion"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c224/0",
+      "largeur_px": 168,
+      "fr": "Bras gauche de Belzébuth"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ed76/0",
+      "largeur_px": 168,
+      "fr": "Canon de Gilgamesh ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f63b66/0",
+      "largeur_px": 167,
+      "fr": "Tenue du dragon de glace"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f906/0",
+      "largeur_px": 167,
+      "fr": "Forteresse de Bahamut U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f615f0/0",
+      "largeur_px": 166,
+      "fr": "Onimaru, hache de foudre"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f633be/0",
+      "largeur_px": 166,
+      "fr": "Cuirasse du démon de feu"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7d1a6/0",
+      "largeur_px": 166,
+      "fr": "Poitrine de Shin-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7d21e/0",
+      "largeur_px": 166,
+      "fr": "Cendres de Shin-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e934/0",
+      "largeur_px": 166,
+      "fr": "Bras gauche d’Ifrit ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ed6c/0",
+      "largeur_px": 166,
+      "fr": "Corne de Gilgamesh ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61df2/0",
+      "largeur_px": 165,
+      "fr": "Fourche barbe-de-dragon"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79358/0",
+      "largeur_px": 165,
+      "fr": "Poumon gauche de Gigant"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79efc/0",
+      "largeur_px": 165,
+      "fr": "Grand sabre de Gilgamesh"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c24c/0",
+      "largeur_px": 165,
+      "fr": "Avant-bras de Belzébuth"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f8f2/0",
+      "largeur_px": 165,
+      "fr": "Queue de Bahamut ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f80cc0/0",
+      "largeur_px": 165,
+      "fr": "Corne-lame Vanargand U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f608a8/0",
+      "largeur_px": 164,
+      "fr": "Lame de foudre sans nom"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f618c0/0",
+      "largeur_px": 164,
+      "fr": "Obusier d’assaut type 43"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f615fa/0",
+      "largeur_px": 163,
+      "fr": "Grand marteau de Benkei"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e95c/0",
+      "largeur_px": 163,
+      "fr": "Avant-bras d’Ifrit ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f8e8/0",
+      "largeur_px": 163,
+      "fr": "Genou de Bahamut ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f6146a/0",
+      "largeur_px": 162,
+      "fr": "Hache des troupes noires"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7aabe/0",
+      "largeur_px": 162,
+      "fr": "Bras gauche de Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7d1c4/0",
+      "largeur_px": 162,
+      "fr": "Bras D de Shin-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7d1ce/0",
+      "largeur_px": 162,
+      "fr": "Bras G de Shin-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f8fc/0",
+      "largeur_px": 162,
+      "fr": "Corne de Bahamut ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f80c7a/0",
+      "largeur_px": 162,
+      "fr": "Patte arr. Vanargand U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f608f8/0",
+      "largeur_px": 161,
+      "fr": "Lame des flammes rouges"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c620/0",
+      "largeur_px": 161,
+      "fr": "Sabre de givre de Durga"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7d214/0",
+      "largeur_px": 161,
+      "fr": "Armure de Shin-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f8106c/0",
+      "largeur_px": 161,
+      "fr": "Avant-bras Belzébuth U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f8144a/0",
+      "largeur_px": 161,
+      "fr": "Lame de foudre Durga U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e542/0",
+      "largeur_px": 160,
+      "fr": "Corne D de Fenrir ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e54c/0",
+      "largeur_px": 160,
+      "fr": "Corne G de Fenrir ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7974a/0",
+      "largeur_px": 159,
+      "fr": "Pattes arrière de Fenrir"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ed08/0",
+      "largeur_px": 159,
+      "fr": "Main de Gilgamesh ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f63774/0",
+      "largeur_px": 158,
+      "fr": "Habit de flammes rouges"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c5ee/0",
+      "largeur_px": 158,
+      "fr": "Yeux composés de Durga"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61104/0",
+      "largeur_px": 157,
+      "fr": "Bâton du chant spirituel"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f618f2/0",
+      "largeur_px": 157,
+      "fr": "Lance-roquettes RPG-7"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f68206/0",
+      "largeur_px": 157,
+      "fr": "Élixir du stratège niv. 1"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7be82/0",
+      "largeur_px": 157,
+      "fr": "Carapace de Vanargand"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f12c/0",
+      "largeur_px": 157,
+      "fr": "Éventail de Shiva ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f63b5c/0",
+      "largeur_px": 156,
+      "fr": "Tenue du dragon de feu"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f680da/0",
+      "largeur_px": 156,
+      "fr": "Élixir de ténèbres niv. 1"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f680e4/0",
+      "largeur_px": 156,
+      "fr": "Élixir de ténèbres niv. 2"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7d1e2/0",
+      "largeur_px": 156,
+      "fr": "Queue de Shin-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e146/0",
+      "largeur_px": 156,
+      "fr": "Bouche de Gigant ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f6089e/0",
+      "largeur_px": 155,
+      "fr": "Lame de glace sans nom"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f63788/0",
+      "largeur_px": 155,
+      "fr": "Habit du dieu de foudre"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67ee6/0",
+      "largeur_px": 155,
+      "fr": "Élixir de vivacité niv. 1"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ba5e/0",
+      "largeur_px": 155,
+      "fr": "Poumon droit de Gladion"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c21a/0",
+      "largeur_px": 155,
+      "fr": "Bras droit de Belzébuth"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f0e6/0",
+      "largeur_px": 155,
+      "fr": "Poitrine de Shiva ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61492/0",
+      "largeur_px": 154,
+      "fr": "Tomahawk des tempêtes"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7d1d8/0",
+      "largeur_px": 154,
+      "fr": "Genou de Shin-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79f24/0",
+      "largeur_px": 153,
+      "fr": "Sabre noir de Gilgamesh"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7d1ec/0",
+      "largeur_px": 153,
+      "fr": "Corne de Shin-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e92a/0",
+      "largeur_px": 153,
+      "fr": "Bras droit d’Ifrit ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ecea/0",
+      "largeur_px": 153,
+      "fr": "Âme de Gilgamesh ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ed4e/0",
+      "largeur_px": 153,
+      "fr": "Nef de Gilgamesh ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ed58/0",
+      "largeur_px": 153,
+      "fr": "Poitrine de Gilgamesh U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f81fe4/0",
+      "largeur_px": 153,
+      "fr": "Bras D Chaos-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f81fee/0",
+      "largeur_px": 153,
+      "fr": "Bras G Chaos-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f656a4/0",
+      "largeur_px": 152,
+      "fr": "Anneau du général ogre"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7934e/0",
+      "largeur_px": 152,
+      "fr": "Poumon droit de Gigant"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ed12/0",
+      "largeur_px": 152,
+      "fr": "Nodachi de Gilgamesh U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ed62/0",
+      "largeur_px": 152,
+      "fr": "Dos de Gilgamesh ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f81440/0",
+      "largeur_px": 152,
+      "fr": "Lame de glace Durga U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f82034/0",
+      "largeur_px": 152,
+      "fr": "Armure Chaos-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f6115e/0",
+      "largeur_px": 151,
+      "fr": "Bâton de l’oiseau rouge"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f6149c/0",
+      "largeur_px": 151,
+      "fr": "Tomahawk des ténèbres"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61d20/0",
+      "largeur_px": 151,
+      "fr": "Otegine, lance de glace"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f656a3/0",
+      "largeur_px": 151,
+      "fr": "Ras-de-cou de fluorite"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67e1e/0",
+      "largeur_px": 151,
+      "fr": "Élixir de guerrier niv. 1"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67e28/0",
+      "largeur_px": 151,
+      "fr": "Élixir de guerrier niv. 2"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67e32/0",
+      "largeur_px": 151,
+      "fr": "Élixir de guerrier niv. 3"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67e3c/0",
+      "largeur_px": 151,
+      "fr": "Élixir de guerrier niv. 4"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7972c/0",
+      "largeur_px": 151,
+      "fr": "Corne gauche de Fenrir"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7bab8/0",
+      "largeur_px": 151,
+      "fr": "Bras gauche de Gladion"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7bac2/0",
+      "largeur_px": 151,
+      "fr": "Main gauche de Gladion"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e52e/0",
+      "largeur_px": 151,
+      "fr": "Langue de Fenrir ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f0fa/0",
+      "largeur_px": 151,
+      "fr": "Ventre de Shiva ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7aae6/0",
+      "largeur_px": 150,
+      "fr": "Forteresse de Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c616/0",
+      "largeur_px": 150,
+      "fr": "Sabre de feu de Durga"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f10e/0",
+      "largeur_px": 150,
+      "fr": "Cuisses de Shiva ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f140/0",
+      "largeur_px": 150,
+      "fr": "Armure de Shiva ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f633d2/0",
+      "largeur_px": 149,
+      "fr": "Armure du ciel tonnant"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67dba/0",
+      "largeur_px": 149,
+      "fr": "Élixir de vitalité niv. 1"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67dc4/0",
+      "largeur_px": 149,
+      "fr": "Élixir de vitalité niv. 2"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67f4a/0",
+      "largeur_px": 149,
+      "fr": "Élixir de coureur niv. 1"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f68210/0",
+      "largeur_px": 149,
+      "fr": "Élixir du stratège MAX"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7aab4/0",
+      "largeur_px": 149,
+      "fr": "Bras droit de Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c27e/0",
+      "largeur_px": 149,
+      "fr": "Carapace de Belzébuth"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e164/0",
+      "largeur_px": 149,
+      "fr": "Genou de Gigant ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f8a2/0",
+      "largeur_px": 149,
+      "fr": "Âme de Bahamut ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61514/0",
+      "largeur_px": 148,
+      "fr": "Massue de l’ogre rouge"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f680ee/0",
+      "largeur_px": 148,
+      "fr": "Élixir de ténèbres MAX"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7d200/0",
+      "largeur_px": 148,
+      "fr": "Peau de Shin-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7d228/0",
+      "largeur_px": 148,
+      "fr": "Lame de Shin-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f8c0/0",
+      "largeur_px": 148,
+      "fr": "Aile de Bahamut ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f8ca/0",
+      "largeur_px": 148,
+      "fr": "Dos de Bahamut ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61d2a/0",
+      "largeur_px": 147,
+      "fr": "Kamui, lance de foudre"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67e82/0",
+      "largeur_px": 147,
+      "fr": "Élixir de gardien niv. 1"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67e8c/0",
+      "largeur_px": 147,
+      "fr": "Élixir de gardien niv. 2"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67e96/0",
+      "largeur_px": 147,
+      "fr": "Élixir de gardien niv. 3"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67ea0/0",
+      "largeur_px": 147,
+      "fr": "Élixir de gardien niv. 4"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67ef0/0",
+      "largeur_px": 147,
+      "fr": "Élixir de vivacité MAX"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79f6a/0",
+      "largeur_px": 147,
+      "fr": "Carapace de Gilgamesh"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e57e/0",
+      "largeur_px": 147,
+      "fr": "Queue de Fenrir ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ecf4/0",
+      "largeur_px": 147,
+      "fr": "Œil de Gilgamesh ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f82002/0",
+      "largeur_px": 147,
+      "fr": "Queue Chaos-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f609ac/0",
+      "largeur_px": 146,
+      "fr": "Sabre des Sept Étoiles"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7be96/0",
+      "largeur_px": 146,
+      "fr": "Cendres de Vanargand"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f81454/0",
+      "largeur_px": 146,
+      "fr": "Lame d’ombre Durga U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79722/0",
+      "largeur_px": 145,
+      "fr": "Corne droite de Fenrir"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ba4a/0",
+      "largeur_px": 145,
+      "fr": "Main droite de Gladion"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e182/0",
+      "largeur_px": 145,
+      "fr": "Taille de Gigant ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e574/0",
+      "largeur_px": 145,
+      "fr": "Genou de Fenrir ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f80c52/0",
+      "largeur_px": 145,
+      "fr": "Corne D Vanargand U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f80c5c/0",
+      "largeur_px": 145,
+      "fr": "Corne G Vanargand U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f81ff8/0",
+      "largeur_px": 145,
+      "fr": "Genou Chaos-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f60894/0",
+      "largeur_px": 144,
+      "fr": "Lame de feu sans nom"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61da2/0",
+      "largeur_px": 144,
+      "fr": "Lance du vent faucon"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f63792/0",
+      "largeur_px": 144,
+      "fr": "Habit d’ombre ardente"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f8200c/0",
+      "largeur_px": 144,
+      "fr": "Corne Chaos-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f63012/0",
+      "largeur_px": 143,
+      "fr": "Manteau du vagabond"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f6338c/0",
+      "largeur_px": 143,
+      "fr": "Cotte de mailles Fûma"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f6377e/0",
+      "largeur_px": 143,
+      "fr": "Habit du moine errant"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f65722/0",
+      "largeur_px": 143,
+      "fr": "Moustaches du dragon"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67e46/0",
+      "largeur_px": 143,
+      "fr": "Élixir de guerrier MAX"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f68076/0",
+      "largeur_px": 143,
+      "fr": "Élixir de foudre niv. 1"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f68080/0",
+      "largeur_px": 143,
+      "fr": "Élixir de foudre niv. 2"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f683a0/0",
+      "largeur_px": 143,
+      "fr": "Élixir de rareté niv. 1"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7aafa/0",
+      "largeur_px": 143,
+      "fr": "Carapace de Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c60c/0",
+      "largeur_px": 143,
+      "fr": "Grand sabre de Durga"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e538/0",
+      "largeur_px": 143,
+      "fr": "Front de Fenrir ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f118/0",
+      "largeur_px": 143,
+      "fr": "Genou de Shiva ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f8ac/0",
+      "largeur_px": 143,
+      "fr": "Œil de Bahamut ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f81fc6/0",
+      "largeur_px": 143,
+      "fr": "Torse Chaos-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61078/0",
+      "largeur_px": 142,
+      "fr": "Bâton de corail violet"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61d0c/0",
+      "largeur_px": 142,
+      "fr": "Lance en croix lunaire"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f656a1/0",
+      "largeur_px": 142,
+      "fr": "Amulette d’invocateur"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61d16/0",
+      "largeur_px": 141,
+      "fr": "Shiranui, lance de feu"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67dce/0",
+      "largeur_px": 141,
+      "fr": "Élixir de vitalité MAX"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67f54/0",
+      "largeur_px": 141,
+      "fr": "Élixir de coureur MAX"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7be8c/0",
+      "largeur_px": 141,
+      "fr": "Armure de Vanargand"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f0dc/0",
+      "largeur_px": 141,
+      "fr": "Front de Shiva ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f81436/0",
+      "largeur_px": 141,
+      "fr": "Lame de feu Durga U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f82f66/0",
+      "largeur_px": 141,
+      "fr": "Lumière de la victoire"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f60966/0",
+      "largeur_px": 140,
+      "fr": "Lame sacrée Unomaru"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61064/0",
+      "largeur_px": 140,
+      "fr": "Bâton de corail rouge"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f6147e/0",
+      "largeur_px": 140,
+      "fr": "Tomahawk de flammes"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7be1e/0",
+      "largeur_px": 140,
+      "fr": "Langue de Vanargand"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7d192/0",
+      "largeur_px": 140,
+      "fr": "Âme de Shin-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f60998/0",
+      "largeur_px": 139,
+      "fr": "Dragon azur de glace"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61636/0",
+      "largeur_px": 139,
+      "fr": "Marteau des membres"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61db6/0",
+      "largeur_px": 139,
+      "fr": "Hydre, lance de glace"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67eaa/0",
+      "largeur_px": 139,
+      "fr": "Élixir de gardien MAX"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7d1b0/0",
+      "largeur_px": 139,
+      "fr": "Aile de Shin-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7d1ba/0",
+      "largeur_px": 139,
+      "fr": "Dos de Shin-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f104/0",
+      "largeur_px": 139,
+      "fr": "Taille de Shiva ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f82048/0",
+      "largeur_px": 139,
+      "fr": "Lame Chaos-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f611d6/0",
+      "largeur_px": 138,
+      "fr": "Gratte-dos de Fenrir"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f6151e/0",
+      "largeur_px": 138,
+      "fr": "Massue de l’ogre bleu"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ba40/0",
+      "largeur_px": 138,
+      "fr": "Bras droit de Gladion"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c292/0",
+      "largeur_px": 138,
+      "fr": "Cendres de Belzébuth"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61118/0",
+      "largeur_px": 137,
+      "fr": "Bâton du sorcier noir"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61532/0",
+      "largeur_px": 137,
+      "fr": "Massue de l’ogre noir"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f63b7a/0",
+      "largeur_px": 137,
+      "fr": "Tenue du dragon noir"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79f38/0",
+      "largeur_px": 136,
+      "fr": "Poitrine de Gilgamesh"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79f7e/0",
+      "largeur_px": 136,
+      "fr": "Cendres de Gilgamesh"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7be6e/0",
+      "largeur_px": 136,
+      "fr": "Queue de Vanargand"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f80c3e/0",
+      "largeur_px": 136,
+      "fr": "Langue Vanargand U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f60d08/0",
+      "largeur_px": 135,
+      "fr": "Lame du roi immuable"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f60d62/0",
+      "largeur_px": 135,
+      "fr": "La forme est le vide"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f611cc/0",
+      "largeur_px": 135,
+      "fr": "Fléau de la panthère"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61528/0",
+      "largeur_px": 135,
+      "fr": "Massue croc-de-loup"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f637f6/0",
+      "largeur_px": 135,
+      "fr": "Gardien des ténèbres"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f656a6/0",
+      "largeur_px": 135,
+      "fr": "Plume du loup errant"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f6808a/0",
+      "largeur_px": 135,
+      "fr": "Élixir de foudre MAX"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f683aa/0",
+      "largeur_px": 135,
+      "fr": "Élixir de rareté MAX"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f78f2a/0",
+      "largeur_px": 135,
+      "fr": "Pépite d’or de géant"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79330/0",
+      "largeur_px": 135,
+      "fr": "Bras droit de Gigant"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79ef2/0",
+      "largeur_px": 135,
+      "fr": "Nodachi de Gilgamesh"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e132/0",
+      "largeur_px": 135,
+      "fr": "Âme de Gigant ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f0f0/0",
+      "largeur_px": 135,
+      "fr": "Bras de Shiva ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f8140e/0",
+      "largeur_px": 135,
+      "fr": "Œil composé Durga U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f656a2/0",
+      "largeur_px": 134,
+      "fr": "Bracelet du patriote"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f68012/0",
+      "largeur_px": 134,
+      "fr": "Élixir de glace niv. 1"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f6801c/0",
+      "largeur_px": 134,
+      "fr": "Élixir de glace niv. 2"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7be64/0",
+      "largeur_px": 134,
+      "fr": "Genou de Vanargand"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c242/0",
+      "largeur_px": 134,
+      "fr": "Ventre de Belzébuth"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7d19c/0",
+      "largeur_px": 134,
+      "fr": "Œil de Shin-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f6813e/0",
+      "largeur_px": 133,
+      "fr": "Élixir de saint niv. 1"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c288/0",
+      "largeur_px": 133,
+      "fr": "Armure de Belzébuth"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f60cea/0",
+      "largeur_px": 132,
+      "fr": "Neige, lune et fleurs"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f633dc/0",
+      "largeur_px": 132,
+      "fr": "Armure sans bouclier"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7aa96/0",
+      "largeur_px": 132,
+      "fr": "Poitrine de Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ab0e/0",
+      "largeur_px": 132,
+      "fr": "Cendres de Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ba86/0",
+      "largeur_px": 132,
+      "fr": "Carapace de Gladion"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7be28/0",
+      "largeur_px": 132,
+      "fr": "Front de Vanargand"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c26a/0",
+      "largeur_px": 132,
+      "fr": "Volcan de Belzébuth"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e952/0",
+      "largeur_px": 132,
+      "fr": "Ventre d’Ifrit ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f80c8e/0",
+      "largeur_px": 132,
+      "fr": "Queue Vanargand U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f611f4/0",
+      "largeur_px": 131,
+      "fr": "Bâton de Prométhée"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f615aa/0",
+      "largeur_px": 131,
+      "fr": "Marteau flamboyant"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f615b4/0",
+      "largeur_px": 131,
+      "fr": "Marteau fracassant"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79f74/0",
+      "largeur_px": 131,
+      "fr": "Armure de Gilgamesh"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c634/0",
+      "largeur_px": 131,
+      "fr": "Sabre noir de Durga"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e51a/0",
+      "largeur_px": 131,
+      "fr": "Âme de Fenrir ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e998/0",
+      "largeur_px": 131,
+      "fr": "Armure d’Ifrit ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f81fb2/0",
+      "largeur_px": 131,
+      "fr": "Âme Chaos-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f6106e/0",
+      "largeur_px": 130,
+      "fr": "Bâton de corail bleu"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f657d6/0",
+      "largeur_px": 130,
+      "fr": "Boucles du vent vif"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f65c86/0",
+      "largeur_px": 130,
+      "fr": "Couronne draconique"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f78f5c/0",
+      "largeur_px": 130,
+      "fr": "Essence de ténèbres"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e97a/0",
+      "largeur_px": 130,
+      "fr": "Volcan d’Ifrit ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f8087e/0",
+      "largeur_px": 130,
+      "fr": "Poumon D Gladion U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f80888/0",
+      "largeur_px": 130,
+      "fr": "Poumon G Gladion U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f80c84/0",
+      "largeur_px": 130,
+      "fr": "Genou Vanargand U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f8103a/0",
+      "largeur_px": 130,
+      "fr": "Bras D Belzébuth U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f81044/0",
+      "largeur_px": 130,
+      "fr": "Bras G Belzébuth U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f81062/0",
+      "largeur_px": 130,
+      "fr": "Ventre Belzébuth U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f81fd0/0",
+      "largeur_px": 130,
+      "fr": "Aile Chaos-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f81fda/0",
+      "largeur_px": 130,
+      "fr": "Dos Chaos-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79376/0",
+      "largeur_px": 129,
+      "fr": "Carapace de Gigant"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e13c/0",
+      "largeur_px": 129,
+      "fr": "Œil de Gigant ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f0d2/0",
+      "largeur_px": 129,
+      "fr": "Âme de Shiva ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7f122/0",
+      "largeur_px": 129,
+      "fr": "Nef de Shiva ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f810a8/0",
+      "largeur_px": 129,
+      "fr": "Armure Belzébuth U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f6098e/0",
+      "largeur_px": 128,
+      "fr": "Dragon azur de feu"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f65a92/0",
+      "largeur_px": 128,
+      "fr": "Bannière de révolte"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f65af6/0",
+      "largeur_px": 128,
+      "fr": "Anneau du stratège"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7be78/0",
+      "largeur_px": 128,
+      "fr": "Peau de Vanargand"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c260/0",
+      "largeur_px": 128,
+      "fr": "Bombe de Belzébuth"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f80c48/0",
+      "largeur_px": 128,
+      "fr": "Front Vanargand U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f8108a/0",
+      "largeur_px": 128,
+      "fr": "Volcan Belzébuth U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61d34/0",
+      "largeur_px": 127,
+      "fr": "Koumori, lance noire"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ab04/0",
+      "largeur_px": 127,
+      "fr": "Armure de Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f60d94/0",
+      "largeur_px": 126,
+      "fr": "Prêt à en découdre"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f6110e/0",
+      "largeur_px": 126,
+      "fr": "Bâton de Tsukuyomi"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61122/0",
+      "largeur_px": 126,
+      "fr": "Bâton de Mahoroba"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f6583a/0",
+      "largeur_px": 126,
+      "fr": "Chaussures d’Idaten"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f659ca/0",
+      "largeur_px": 126,
+      "fr": "Collier des ténèbres"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f68026/0",
+      "largeur_px": 126,
+      "fr": "Élixir de glace MAX"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7baae/0",
+      "largeur_px": 126,
+      "fr": "Bracelet de Gladion"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c22e/0",
+      "largeur_px": 126,
+      "fr": "Nuque de Belzébuth"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c238/0",
+      "largeur_px": 126,
+      "fr": "Genou de Belzébuth"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e970/0",
+      "largeur_px": 126,
+      "fr": "Bombe d’Ifrit ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f60cb8/0",
+      "largeur_px": 125,
+      "fr": "Lame de glace pure"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61172/0",
+      "largeur_px": 125,
+      "fr": "Sceptre de l’aurore"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f611e0/0",
+      "largeur_px": 125,
+      "fr": "Canne du chat noir"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61e06/0",
+      "largeur_px": 125,
+      "fr": "Gae Bolg électrique"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f68148/0",
+      "largeur_px": 125,
+      "fr": "Élixir de saint MAX"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79772/0",
+      "largeur_px": 125,
+      "fr": "Carapace de Fenrir"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79f56/0",
+      "largeur_px": 125,
+      "fr": "Canon de Gilgamesh"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c256/0",
+      "largeur_px": 125,
+      "fr": "Corne de Belzébuth"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7c67a/0",
+      "largeur_px": 125,
+      "fr": "Carapace de Durga"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e524/0",
+      "largeur_px": 125,
+      "fr": "Œil de Fenrir ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f81fbc/0",
+      "largeur_px": 125,
+      "fr": "Œil Chaos-Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e93e/0",
+      "largeur_px": 124,
+      "fr": "Nuque d’Ifrit ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e948/0",
+      "largeur_px": 124,
+      "fr": "Genou d’Ifrit ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f81080/0",
+      "largeur_px": 124,
+      "fr": "Bombe Belzébuth U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f60d30/0",
+      "largeur_px": 123,
+      "fr": "Amour et bravoure"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61dac/0",
+      "largeur_px": 123,
+      "fr": "Nâga, lance de feu"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67fae/0",
+      "largeur_px": 123,
+      "fr": "Élixir de feu niv. 1"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f67fb8/0",
+      "largeur_px": 123,
+      "fr": "Élixir de feu niv. 2"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79b14/0",
+      "largeur_px": 123,
+      "fr": "Bras gauche d’Ifrit"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f79f4c/0",
+      "largeur_px": 123,
+      "fr": "Corne de Gilgamesh"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7a32a/0",
+      "largeur_px": 123,
+      "fr": "Carapace de Shiva"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7e966/0",
+      "largeur_px": 123,
+      "fr": "Corne d’Ifrit ultime"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f60cf4/0",
+      "largeur_px": 122,
+      "fr": "Tambour de foudre"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f615e6/0",
+      "largeur_px": 122,
+      "fr": "Éventail de la paix"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f62ffe/0",
+      "largeur_px": 122,
+      "fr": "Tenue de bravoure"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f637ce/0",
+      "largeur_px": 122,
+      "fr": "Garde de l’assassin"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7aad2/0",
+      "largeur_px": 122,
+      "fr": "Queue de Bahamut"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f8104e/0",
+      "largeur_px": 122,
+      "fr": "Nuque Belzébuth U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f81058/0",
+      "largeur_px": 122,
+      "fr": "Genou Belzébuth U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f82f5c/0",
+      "largeur_px": 122,
+      "fr": "Lumière de l’effort"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f60e66/0",
+      "largeur_px": 121,
+      "fr": "Sora, sabre secret"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f61154/0",
+      "largeur_px": 121,
+      "fr": "Garde de princesse"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f63396/0",
+      "largeur_px": 121,
+      "fr": "Armure du guerrier"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f7ba9a/0",
+      "largeur_px": 121,
+      "fr": "Cendres de Gladion"
+    },
+    {
+      "id": "data/text/txt_item.dtx/17f81076/0",
+      "largeur_px": 121,
+      "fr": "Corne Belzébuth U"
+    },
+    {
+      "id": "data/text/txt_item.dtx/1803c48e/0",
+      "largeur_px": 121,
+      "fr": "Fragment de magie"
+    }
+  ]
+}

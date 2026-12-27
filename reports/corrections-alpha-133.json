@@ -1,0 +1,14 @@
+[
+  {
+    "id": "data/text/txt_menu.dtx/1823cfd6/0",
+    "raison": "label_conditions_chevauche_icone_140px_vers_27px",
+    "ancien": "Conditions d’obtention",
+    "nouveau": "Gain"
+  },
+  {
+    "id": "data/text/txt_item.dtx/17f7933a/0",
+    "raison": "nom_objet_depasse_cadre_142px_vers_97px",
+    "ancien": "Main droite de Gigant",
+    "nouveau": "Main D. Gigant"
+  }
+]

@@ -507,3 +507,7 @@ Correction des 3 débordements observés dans MelonDS sur l’écran **MISSION C
 ## Alpha 132
 
 Audit et raccourcissement des 36 entrées de `data/text/txt_log.dtx` qui dépassaient `184 px` ou passaient sur 2 lignes avec un `!` orphelin. Les **133/133** journaux de combat tiennent désormais sur **1 seule ligne ≤ 184 px** (budget vérifié sur capture MelonDS). Patch `xdelta3` VCDIFF sans compression secondaire (`203 131` octets) vérifié octet par octet.
+
+## Alpha 133
+
+Corrections sur l’écran **Détails / MATERIALS** : `Conditions d’obtention` (`140 px`) raccourci en `Gain` (`27 px`) et `Main droite de Gigant` (`142 px`) raccourci en `Main D. Gigant` (`97 px`). Audit des largeurs de `txt_item.dtx` (`335` noms > `120 px`) enregistré dans `reports/item-width-audit-alpha-133.json`. La bande sombre en bas de l’écran du haut n’affiche nativement que la première ligne des descriptions multi-lignes. Patch `xdelta3` VCDIFF sans compression secondaire (`203 115` octets) vérifié octet par octet.
