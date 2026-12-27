@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "correctif": "Supprimer le doublon AlphaNum et vider toutes les cellules non alphanumériques",
+  "patch_octets": 203121,
+  "patch_sha256": "3bc38cf1b1a513f4137aec112e5c9aae8d0242b83854c2a0e7e5af83f7dce4cd",
+  "base_jp_crc32": "1306A2ED",
+  "cible_crc32": "860DD528",
+  "cible_sha256": "aa711c093bac2fcb7a52469acfe0c91544f7a02ebc9bb4f08012257e81b4601c",
+  "cellules_alphanumeriques": 88,
+  "cellules_japonaises_vidées": 687,
+  "onglet_alphanum_unique": true,
+  "roundtrip": true
+}
