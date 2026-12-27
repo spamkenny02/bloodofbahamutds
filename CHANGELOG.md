@@ -495,3 +495,7 @@ Accents minuscules abaissés et reliés au corps du glyphe pour conserver le con
 ## Alpha 129
 
 Correction réelle du contour noir manquant sur les 36 glyphes français dans les trois NFTR (`data/font.dpk`). Le moteur DS ne génère pas les contours dynamiquement : les glyphes natifs encodent le contour noir directement dans le bitmap `PLGC` 2 bpp avec la valeur de pixel `1` en voisinage 8-connexe autour du blanc (`2`). `tools/french_font.py` rétablit les accents fins d’Alpha 05 et génère désormais ce contour `1` pour chaque glyphe français, tout en conservant les largeurs et les glyphes natifs intacts. Patch `xdelta3` VCDIFF sans compression secondaire (`203 358` octets) vérifié octet par octet.
+
+## Alpha 130
+
+52 corrections linguistiques et techniques sur le manifeste cumulatif (5 846 entrées) : traduction de 5 dialogues encore en anglais et réécriture d’une réplique cassée dans `data/event/event_txt.dpk/123d4215/` (`103`–`106`, `108`, `110`), réduction du libellé de menu `txt_menu.dtx/182492c2/0` (`208 px` → `168 px`), réécriture depuis le japonais de 11 dialogues à balise de nom corrompue (dont `11f0e92a/43/1` et `11f0e92a/45/1`), et ajout de l’espace manquant autour de 34 balises `<FF5X><FF30>...`. Correctif de contour NFTR d’Alpha 129 conservé intact. Patch `xdelta3` VCDIFF sans compression secondaire (`203 169` octets) vérifié octet par octet.

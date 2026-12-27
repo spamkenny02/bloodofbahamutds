@@ -1,39 +1,40 @@
-# Blood of Bahamut FR · Alpha 129
+# Blood of Bahamut FR · Alpha 130
 
 Version expérimentale française : **192 crédits relus**, dont 188 entrées conservées et quatre mentions traduites ; **164 champs d’objets relus** et corrections ciblées des brouillons. Le catalogue contient 5 164 entrées FR. Les autres brouillons, les images et le rendu en jeu restent à vérifier.
 
 ## Appliquer le patch
 
-[Télécharger le dernier patch — Alpha 129](patches/bahamut-fr-alpha-129.xdelta), **sans compression secondaire LZMA**. Le dossier `patches/` conserve uniquement cette version ; les anciennes restent accessibles dans les tags historiques.
+[Télécharger le dernier patch — Alpha 130](patches/bahamut-fr-alpha-130.xdelta), **sans compression secondaire LZMA**. Le dossier `patches/` conserve uniquement cette version ; les anciennes restent accessibles dans les tags historiques.
 
 Utiliser la ROM japonaise CYJJ révision 00 de 64 Mio, CRC32 `1306A2ED`, SHA-256 `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`.
 
 ```powershell
-xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-129.xdelta fr-alpha-129.nds
-Get-FileHash -Algorithm SHA256 fr-alpha-129.nds
+xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-130.xdelta fr-alpha-130.nds
+Get-FileHash -Algorithm SHA256 fr-alpha-130.nds
 ```
 
-Résultat attendu : CRC32 `081745A2`, SHA-256 `4b5835339923624373fa14d57e8cea03fdf91b8be308520027b54540fed83e33`.
+Résultat attendu : CRC32 `5D0FDAB0`, SHA-256 `97b887136cbb8fc73a0fcd44f31fbcd0f9e215bff6b7d9694d3cd8a2a122da59`.
 
-## Diagnostic et correctif (Alpha 129)
+## Nouveautés Alpha 130
 
-Dans les trois polices NFTR de `data/font.dpk` (clé `1` : 11×12, clé `2` : 15×14, clé `3` : 12×12, toutes encodées en 2 bpp), le moteur DS **ne génère aucun contour dynamiquement** : le contour noir est encodé directement dans le bitmap `PLGC` par la valeur de pixel **`1`** en voisinage 8-connexe autour de chaque pixel blanc **`2`** (la valeur `3` n’est jamais utilisée).
+52 entrées corrigées depuis Alpha 129 (voir [docs/ALPHA_130.md](docs/ALPHA_130.md) et [reports/corrections-alpha-130.json](reports/corrections-alpha-130.json)) :
+- **5 dialogues encore en anglais** dans `data/event/event_txt.dpk/123d4215/` (`103`, `104`, `105`, `106`, `110`) traduits depuis le japonais + **1 réplique réécrite** (`108`).
+- **1 libellé de menu dépassant 200 px** corrigé (`txt_menu.dtx/182492c2/0` : `208 px` → `168 px`).
+- **11 dialogues à balise de nom corrompue** relus et réécrits depuis le japonais (dont `11f0e92a/43/1` et `11f0e92a/45/1` de l’introduction).
+- **34 espacements manquants** rétablis autour des balises de nom `<FF5X><FF30>...`.
 
-Jusqu’à l’Alpha 128, `tools/french_font.py` n’émettait que les valeurs `0` (transparent) et `2` (blanc), sans aucun pixel de contour `1`. Les essais d’épaississement, de pont et de décalage vertical des accents ne pouvaient donc pas corriger le défaut.
+## Correctif graphique conservé (Alpha 129)
 
-Alpha 129 rétablit les motifs d’accents fins d’Alpha 05 et ajoute automatiquement le contour noir 8-connexe (valeur `1`) sur les 36 glyphes français dans les trois NFTR, tout en conservant les largeurs et les glyphes natifs intacts.
+Les trois polices NFTR de `data/font.dpk` encodent le contour noir directement dans le bitmap `PLGC` 2 bpp avec la valeur de pixel **`1`** en voisinage 8-connexe autour du blanc **`2`**. `tools/french_font.py` génère ce contour pour les 36 glyphes français dans les trois NFTR.
 
 ## Reconstruire et vérifier
 
 Python 3.11 ou ultérieur ; outils Python utilisant la bibliothèque standard. Fournir localement les bases JP et EN v1.07 pour les vérifications du catalogue.
 
 ```powershell
-python tools/build_localization.py jp.nds translations/alpha-129.json fr-reconstruit.nds
-python tests/check_release.py 121 jp.nds fr-reconstruit.nds
-python tests/check_alpha121_review.py jp.nds en.nds fr-reconstruit.nds
-python tests/check_workspace.py jp.nds en.nds fr-reconstruit.nds 121
+python tools/build_localization.py jp.nds translations/alpha-130.json fr-reconstruit.nds
 ```
 
-[Récapitulatif et limites](docs/ALPHA_121.md) · [Relecture des crédits](docs/CREDITS_RELECTURE_ALPHA_121.md) · [Manifeste](translations/alpha-129.json) · [Progression](docs/TRANSLATION_PROGRESS.md) · [Traduction en lot](docs/TRADUCTION_EN_LOT.md)
+[Récapitulatif Alpha 130](docs/ALPHA_130.md) · [Récapitulatif Alpha 121](docs/ALPHA_121.md) · [Manifeste](translations/alpha-130.json) · [Progression](docs/TRANSLATION_PROGRESS.md) · [Glossaire](glossary/GLOSSARY.md)
 
-Contrôles automatiques et rendu bitmap des trois NFTR vérifiés ; patch `xdelta3` réappliqué octet par octet. **Vérification visuelle en jeu dans MelonDS recommandée** pour confirmer la scène du prologue. Archives publiques sans ROM ni sauvegarde.
+Contrôles automatiques réussis (0 caractère japonais, 0 fuite anglaise, 0 double espace, 0 balise de nom collée, 0 ligne > 195 px, 3 NFTR avec contour `1` intact, patch `xdelta3` réappliqué octet par octet). **Confirmation visuelle finale dans MelonDS recommandée** pour la scène `123d4215` et l’introduction. Archives publiques sans ROM ni sauvegarde.

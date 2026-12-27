@@ -1,0 +1,314 @@
+[
+  {
+    "id": "data/text/txt_menu.dtx/182492c2/0",
+    "raison": "correction_explicite",
+    "ancien": "Chercher des alliés (multijoueur)",
+    "nouveau": "Chercher des alliés (multi)"
+  },
+  {
+    "id": "data/event/event_txt.dpk/11f0e92a/43/1",
+    "raison": "correction_explicite",
+    "ancien": "<FF16><FF54><FF30><FF30><FF30><FF30><FF30><FF30><FF1F><FF11>...<FF1F>\n<FF16><FF55><FF30><FF30><FF30><FF30><FF30><FF30><FF1F><FF11>... Un ami en qui\non a confiance\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30>pour\nsoutenir et reconquérir\nensemble la patrie.<FF1F>",
+    "nouveau": "<FF16><FF54><FF30><FF30><FF30><FF30><FF30><FF30><FF1F><FF11>…<FF1F>\n<FF16><FF55><FF30><FF30><FF30><FF30><FF30><FF30><FF1F><FF11>…\nSoutenir leur ami\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30>\net reconquérir ensemble\nleur patrie.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/11f0e92a/45/1",
+    "raison": "correction_explicite",
+    "ancien": "<FF16><FF58><FF30><FF30><FF30><FF30><FF30><FF30>Vieil<FF1F><FF11>... Pour mettre fin\nà cette guerre\nmillénaire.<FF1F>",
+    "nouveau": "<FF16>Le sage <FF58><FF30><FF30><FF30><FF30><FF30><FF30><FF1F><FF11>…\nPour mettre fin à cette\nguerre millénaire.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/11f0f0f9/73/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "Si on traîne,\n<FF56><FF30><FF30><FF30><FF30><FF30><FF30>on se fera devancer !",
+    "nouveau": "Si on traîne,\n<FF56><FF30><FF30><FF30><FF30><FF30><FF30> on se fera devancer !"
+  },
+  {
+    "id": "data/event/event_txt.dpk/11f0f0f9/78/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30>Il est excité, il n’écoute pas.",
+    "nouveau": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30> Il est excité, il n’écoute pas."
+  },
+  {
+    "id": "data/event/event_txt.dpk/11f0f8ca/125/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "Alors, <FF53><FF30><FF30><FF30><FF30><FF30><FF30>Tu devrais pouvoir y arriver. Toi, avec<FF12>l’invocation<FF1F>aussi.",
+    "nouveau": "Alors, <FF53><FF30><FF30><FF30><FF30><FF30><FF30> Tu devrais pouvoir y arriver. Toi, avec<FF12>l’invocation<FF1F>aussi."
+  },
+  {
+    "id": "data/event/event_txt.dpk/12002b6a/36/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "Calme-toi.\n<FF56><FF30><FF30><FF30><FF30><FF30><FF30>Il est habitué au combat. Pas de souci.",
+    "nouveau": "Calme-toi.\n<FF56><FF30><FF30><FF30><FF30><FF30><FF30> Il est habitué au combat. Pas de souci."
+  },
+  {
+    "id": "data/event/event_txt.dpk/12002f51/41/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "<FF58><FF30><FF30><FF30><FF30><FF30><FF30>Pauvre de vous...",
+    "nouveau": "<FF58><FF30><FF30><FF30><FF30><FF30><FF30> Pauvre de vous..."
+  },
+  {
+    "id": "data/event/event_txt.dpk/12003339/62/1",
+    "raison": "correction_explicite",
+    "ancien": "Moi, je... <FF53><FF30><FF30><FF30><FF30><FF30><FF30>Eh\n<FF54><FF30><FF30><FF30><FF30><FF30><FF30>J’ai quitté le Gigant pour être avec lui.<FF20>La paix du monde, les héros... En réalité, je m’en fichais pas mal.",
+    "nouveau": "Tu sais, j’ai quitté Gigant\njuste pour rester avec\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30> et\n<FF54><FF30><FF30><FF30><FF30><FF30><FF30>.<FF20>La paix du monde, les héros…\nÀ vrai dire, je m’en fichais."
+  },
+  {
+    "id": "data/event/event_txt.dpk/120f69c1/9/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "<FF56><FF30><FF30><FF30><FF30><FF30><FF30>Général ! Les civils qui ont survécu refusent d’être évacués !",
+    "nouveau": "<FF56><FF30><FF30><FF30><FF30><FF30><FF30> Général ! Les civils qui ont survécu refusent d’être évacués !"
+  },
+  {
+    "id": "data/event/event_txt.dpk/120f6da9/22/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "Toi, tu étais le général\nd’Ifrit, non ?\n<FF56><FF30><FF30><FF30><FF30><FF30><FF30>C’est bien ça, Ouga ? Je l’ai compris d’un coup d’œil.",
+    "nouveau": "Toi, tu étais le général\nd’Ifrit, non ?\n<FF56><FF30><FF30><FF30><FF30><FF30><FF30> C’est bien ça, Ouga ? Je l’ai compris d’un coup d’œil."
+  },
+  {
+    "id": "data/event/event_txt.dpk/120f7192/57/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "......<FF56><FF30><FF30><FF30><FF30><FF30><FF30>Général. Avoir pu combattre sous vos ordres est notre fierté.",
+    "nouveau": "......<FF56><FF30><FF30><FF30><FF30><FF30><FF30> Général. Avoir pu combattre sous vos ordres est notre fierté."
+  },
+  {
+    "id": "data/event/event_txt.dpk/120f757a/76/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "......<FF54><FF30><FF30><FF30><FF30><FF30><FF30>Pour l’instant, il n’y a qu’à attendre.",
+    "nouveau": "......<FF54><FF30><FF30><FF30><FF30><FF30><FF30> Pour l’instant, il n’y a qu’à attendre."
+  },
+  {
+    "id": "data/event/event_txt.dpk/120f7961/82/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>Prête-moi ta force.",
+    "nouveau": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30> Prête-moi ta force."
+  },
+  {
+    "id": "data/event/event_txt.dpk/120f7961/88/1",
+    "raison": "correction_explicite",
+    "ancien": "Moi, je <FF53><FF30><FF30><FF30><FF30><FF30><FF30>J’ai juré de faire de lui un héros ! Pour ça, je suis capable de tout !<FF20>Pour vaincre le géant, il me faut l’aide d’un Ifrit... de toi ! Je te le demande... !",
+    "nouveau": "J’ai juré de faire de\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30> un héros !\nPour ça, je ferai tout !<FF20>Pour vaincre le géant,\nil me faut ton aide,\nà toi, un Ifrit !\nJe t’en prie… !"
+  },
+  {
+    "id": "data/event/event_txt.dpk/120f7961/93/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "......<FF55><FF30><FF30><FF30><FF30><FF30><FF30>Quoi !?",
+    "nouveau": "......<FF55><FF30><FF30><FF30><FF30><FF30><FF30> Quoi !?"
+  },
+  {
+    "id": "data/event/event_txt.dpk/120f7961/105/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "<FF56><FF30><FF30><FF30><FF30><FF30><FF30>Je ne pense pas que ce soit inutile. Nous aussi, visons cet endroit.",
+    "nouveau": "<FF56><FF30><FF30><FF30><FF30><FF30><FF30> Je ne pense pas que ce soit inutile. Nous aussi, visons cet endroit."
+  },
+  {
+    "id": "data/event/event_txt.dpk/120f7d4a/139/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "<FF56><FF30><FF30><FF30><FF30><FF30><FF30>Si je ne parviens pas à survivre, c’est une défaite pour la tribu Ifrit.",
+    "nouveau": "<FF56><FF30><FF30><FF30><FF30><FF30><FF30> Si je ne parviens pas à survivre, c’est une défaite pour la tribu Ifrit."
+  },
+  {
+    "id": "data/event/event_txt.dpk/121eafe9/15/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "Attends ! <FF54><FF30><FF30><FF30><FF30><FF30><FF30>Il y a peut-être une raison à tout ça...",
+    "nouveau": "Attends ! <FF54><FF30><FF30><FF30><FF30><FF30><FF30> Il y a peut-être une raison à tout ça..."
+  },
+  {
+    "id": "data/event/event_txt.dpk/121eafe9/17/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30>Aslan est un allié.",
+    "nouveau": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30> Aslan est un allié."
+  },
+  {
+    "id": "data/event/event_txt.dpk/121eb3d1/38/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>Pas le temps de secourir Aslan. Attaque générale, tout de suite !",
+    "nouveau": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30> Pas le temps de secourir Aslan. Attaque générale, tout de suite !"
+  },
+  {
+    "id": "data/event/event_txt.dpk/121eb81d/57/1",
+    "raison": "correction_explicite",
+    "ancien": "Mais grâce à ce pouvoir,\n<FF54><FF30><FF30><FF30><FF30><FF30><FF30>j’ai<FF55><FF30><FF30><FF30><FF30><FF30><FF30>pu rencontrer des compagnons précieux.",
+    "nouveau": "Mais grâce à ce pouvoir,\nj’ai rencontré des alliés\nprécieux :\n<FF54><FF30><FF30><FF30><FF30><FF30><FF30> et\n<FF55><FF30><FF30><FF30><FF30><FF30><FF30>."
+  },
+  {
+    "id": "data/event/event_txt.dpk/121eb81d/59/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "<FF11><FF53><FF30><FF30><FF30><FF30><FF30><FF30>Je n’ai pas de pouvoir comme le tien.<FF1F>",
+    "nouveau": "<FF11><FF53><FF30><FF30><FF30><FF30><FF30><FF30> Je n’ai pas de pouvoir comme le tien.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/121ebf89/97/1",
+    "raison": "correction_explicite",
+    "ancien": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>et le même...... Pourquoi...... ?",
+    "nouveau": "Comme <FF53><FF30><FF30><FF30><FF30><FF30><FF30>…\nPourquoi… ?"
+  },
+  {
+    "id": "data/event/event_txt.dpk/121ebf8a/106/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "Mais ça ne les excuse pas !<FF20>Et ... l’art de l’invocation<FF53><FF30><FF30><FF30><FF30><FF30><FF30>n’est qu’une simple force.",
+    "nouveau": "Mais ça ne les excuse pas !<FF20>Et ... l’art de l’invocation <FF53><FF30><FF30><FF30><FF30><FF30><FF30> n’est qu’une simple force."
+  },
+  {
+    "id": "data/event/event_txt.dpk/121ebf8a/119/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "Shiva est <FF57><FF30><FF30><FF30><FF30><FF30><FF30>son pays natal, n’est-ce pas ?",
+    "nouveau": "Shiva est <FF57><FF30><FF30><FF30><FF30><FF30><FF30> son pays natal, n’est-ce pas ?"
+  },
+  {
+    "id": "data/event/event_txt.dpk/122df22a/28/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "Pourquoi ne m’avez-vous pas\ndit quelque chose d’aussi\nimportant ?\n<FF57><FF30><FF30><FF30><FF30><FF30><FF30>Ce sont des amis de mon pays d’origine !",
+    "nouveau": "Pourquoi ne m’avez-vous pas\ndit quelque chose d’aussi\nimportant ?\n<FF57><FF30><FF30><FF30><FF30><FF30><FF30> Ce sont des amis de mon pays d’origine !"
+  },
+  {
+    "id": "data/event/event_txt.dpk/122df9f9/55/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "Moi,<FF53><FF30><FF30><FF30><FF30><FF30><FF30>je crois en lui.",
+    "nouveau": "Moi,<FF53><FF30><FF30><FF30><FF30><FF30><FF30> je crois en lui."
+  },
+  {
+    "id": "data/event/event_txt.dpk/122dfa5d/64/1",
+    "raison": "correction_explicite",
+    "ancien": "Je vous aimerai toujours.\nAdieu, <FF57><FF30><FF30><FF30><FF30><FF30><FF30>sama...",
+    "nouveau": "Je vous aimerai toujours.\nAdieu, seigneur <FF57><FF30><FF30><FF30><FF30><FF30><FF30>…"
+  },
+  {
+    "id": "data/event/event_txt.dpk/122dfde1/92/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>Il faut que je combatte !",
+    "nouveau": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30> Il faut que je combatte !"
+  },
+  {
+    "id": "data/event/event_txt.dpk/122dfde4/97/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "Peu importe à quel point on\nrésiste\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30>On ne peut pas défier le destin qu’on porte.",
+    "nouveau": "Peu importe à quel point on\nrésiste\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30> On ne peut pas défier le destin qu’on porte."
+  },
+  {
+    "id": "data/event/event_txt.dpk/122dfde4/100/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "Aslan...... !\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30>Je tente aussi de te sauver, pourtant...... !",
+    "nouveau": "Aslan...... !\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30> Je tente aussi de te sauver, pourtant...... !"
+  },
+  {
+    "id": "data/event/event_txt.dpk/122dfde4/103/1",
+    "raison": "correction_explicite",
+    "ancien": "C’est peut-être le cas......\nmais moi, je<FF53><FF30><FF30><FF30><FF30><FF30><FF30>parie sur\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30>crois en",
+    "nouveau": "Peut-être… mais moi,\nje mise sur <FF53><FF30><FF30><FF30><FF30><FF30><FF30>.\nJe crois en <FF53><FF30><FF30><FF30><FF30><FF30><FF30>."
+  },
+  {
+    "id": "data/event/event_txt.dpk/122e01c9/113/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "La fin d’une puissance\nmaudite.\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30>Nous aussi, nous suivrons le même chemin.<FF20>Il est impossible de sauver les gens par la puissance de l’invocation.",
+    "nouveau": "La fin d’une puissance\nmaudite.\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30> Nous aussi, nous suivrons le même chemin.<FF20>Il est impossible de sauver les gens par la puissance de l’invocation."
+  },
+  {
+    "id": "data/event/event_txt.dpk/122e01ca/126/1",
+    "raison": "correction_explicite",
+    "ancien": "Que faire\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30>G...... !",
+    "nouveau": "Que faire…\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30>… !"
+  },
+  {
+    "id": "data/event/event_txt.dpk/122e01ca/141/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "L’invocation n’est pas une\npuissance maudite.<FF20><FF53><FF30><FF30><FF30><FF30><FF30><FF30>Même si vous n’y croyez pas, nous y croyons.",
+    "nouveau": "L’invocation n’est pas une\npuissance maudite.<FF20><FF53><FF30><FF30><FF30><FF30><FF30><FF30> Même si vous n’y croyez pas, nous y croyons."
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d3081/3/1",
+    "raison": "correction_explicite",
+    "ancien": "<FF11>Cherche la vérité qui mène à\nBahamut, et prends la voie\nde l’invocation pour te guider\nà travers la brume. <FF53><FF30><FF30><FF30><FF30><FF30><FF30>ici.<FF1F>",
+    "nouveau": "<FF11>Cherchant la vérité vers\nBahamut, guidés par\nl’invocation à travers\nla brume : <FF53><FF30><FF30><FF30><FF30><FF30><FF30>\net ses compagnons.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d3469/16/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "<FF11>Pourquoi... ?<FF1F><FF20><FF11><FF53><FF30><FF30><FF30><FF30><FF30><FF30>J’ai eu l’impression... que tout le monde s’éloignait. J’ai eu un pressentiment.<FF1F>",
+    "nouveau": "<FF11>Pourquoi... ?<FF1F><FF20><FF11><FF53><FF30><FF30><FF30><FF30><FF30><FF30> J’ai eu l’impression... que tout le monde s’éloignait. J’ai eu un pressentiment.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d4022/80/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "<FF11>Mais sûrement ..., même dans\nl’obscurité, <FF53><FF30><FF30><FF30><FF30><FF30><FF30>on ne s’arrête pas.<FF1F>",
+    "nouveau": "<FF11>Mais sûrement ..., même dans\nl’obscurité, <FF53><FF30><FF30><FF30><FF30><FF30><FF30> on ne s’arrête pas.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d4215/83/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "Non. <FF53><FF30><FF30><FF30><FF30><FF30><FF30>Nous avons juré de devenir des héros et de rentrer au pays !",
+    "nouveau": "Non. <FF53><FF30><FF30><FF30><FF30><FF30><FF30> Nous avons juré de devenir des héros et de rentrer au pays !"
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d4215/97/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>Devenir un géant, non, c’est absolument hors de question !",
+    "nouveau": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30> Devenir un géant, non, c’est absolument hors de question !"
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d4215/103/1",
+    "raison": "correction_explicite",
+    "ancien": "<FF58><FF30><FF30><FF30><FF30><FF30><FF30>et\n<FF56><FF30><FF30><FF30><FF30><FF30><FF30>and <FF57><FF30><FF30><FF30><FF30><FF30><FF30>and everyone has overcome their sorrow.<FF20>......I’m not good enough. I’m so selfish.",
+    "nouveau": "Même <FF58><FF30><FF30><FF30><FF30><FF30><FF30>,\n<FF56><FF30><FF30><FF30><FF30><FF30><FF30> et <FF57><FF30><FF30><FF30><FF30><FF30><FF30>\nont tous surmonté leur peine.<FF20>… Je suis nulle, moi.\nJe fais rien que des caprices."
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d4215/104/1",
+    "raison": "correction_explicite",
+    "ancien": "But I can’t do it...... I can’t\ncarry such sorrow......<FF20><FF53><FF30><FF30><FF30><FF30><FF30><FF30>It’s okay...... You don’t have to be a hero.",
+    "nouveau": "Mais je n’y arrive pas…\nJe ne peux pas porter\nautant de peine…<FF20><FF53><FF30><FF30><FF30><FF30><FF30><FF30>…\nTu n’as pas besoin\nd’être un héros."
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d4215/105/1",
+    "raison": "correction_explicite",
+    "ancien": "I am <FF53><FF30><FF30><FF30><FF30><FF30><FF30>and......<FF20>More than the peace of the world, above all else\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30>and I want to be with you forever......",
+    "nouveau": "Moi, avec <FF53><FF30><FF30><FF30><FF30><FF30><FF30>…<FF20>Plus que la paix du monde,\nplus que tout,\nje veux rester avec\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30> pour toujours…"
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d4215/106/1",
+    "raison": "correction_explicite",
+    "ancien": "<FF55><FF30><FF30><FF30><FF30><FF30><FF30>......? Please listen to my selfishness too.",
+    "nouveau": "<FF55><FF30><FF30><FF30><FF30><FF30><FF30>… ?\nÉcoute aussi mon caprice."
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d4215/108/1",
+    "raison": "correction_explicite",
+    "ancien": "Une fois la bataille terminée,\nà ce moment-là, moi, je <FF55><FF30><FF30><FF30><FF30><FF30><FF30>suis celui qui est le plus proche de toi.<FF20>Alors, souris-moi, <FF55><FF30><FF30><FF30><FF30><FF30><FF30>Souris à mes côtés.",
+    "nouveau": "Quand ce combat sera fini,\nje serai tout près de\n<FF55><FF30><FF30><FF30><FF30><FF30><FF30>.<FF20>Alors souris,\n<FF55><FF30><FF30><FF30><FF30><FF30><FF30>.\nSouris à mes côtés."
+  },
+  {
+    "id": "data/event/event_txt.dpk/123d4215/110/1",
+    "raison": "correction_explicite",
+    "ancien": "<FF11>I am <FF53><FF30><FF30><FF30><FF30><FF30><FF30>Devenir un espoir.<FF1F>",
+    "nouveau": "<FF11>Je deviendrai l’espoir\nde <FF53><FF30><FF30><FF30><FF30><FF30><FF30>.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c76a9/2/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "<FF11>« Celui qui porte le sang du\ndragon » ... invocateur.<FF20><FF11>Pour relever l’épreuve accordée par les dieux,\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30>il s’envola seul.<FF1F>",
+    "nouveau": "<FF11>« Celui qui porte le sang du\ndragon » ... invocateur.<FF20><FF11>Pour relever l’épreuve accordée par les dieux,\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30> il s’envola seul.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c76a9/6/1",
+    "raison": "correction_explicite",
+    "ancien": "<FF11><FF58><FF30><FF30><FF30><FF30><FF30><FF30>Vieillard... Il a guidé à travers mille ans. Je te demande de voir le soleil de l’aube avec ceux qui t’attendent.<FF1F>",
+    "nouveau": "<FF11>Le sage <FF58><FF30><FF30><FF30><FF30><FF30><FF30>…\nIl nous a guidés durant\nmille ans. Contemple l’aube\navec ceux qui t’attendent.<FF1F>"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c770d/19/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "S’il n’y a pas de chemin, on\nouvre la voie. Il suffit de\nsuivre le portail.<FF20><FF53><FF30><FF30><FF30><FF30><FF30><FF30>La solidité du lien qui nous unit, je ne l’ai pas oubliée.",
+    "nouveau": "S’il n’y a pas de chemin, on\nouvre la voie. Il suffit de\nsuivre le portail.<FF20><FF53><FF30><FF30><FF30><FF30><FF30><FF30> La solidité du lien qui nous unit, je ne l’ai pas oubliée."
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c789d/22/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "Nous, on est <FF51><FF30><FF30><FF30><FF30><FF30><FF30>!\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30>On ne peut pas tomber avant de l’avoir aidé !",
+    "nouveau": "Nous, on est <FF51><FF30><FF30><FF30><FF30><FF30><FF30>!\n<FF53><FF30><FF30><FF30><FF30><FF30><FF30> On ne peut pas tomber avant de l’avoir aidé !"
+  },
+  {
+    "id": "data/event/event_txt.dpk/124c789e/30/1",
+    "raison": "espace_autour_balise_nom",
+    "ancien": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>Toi, tu es puissant. Nous n’avons pas ce genre de force. Mais ...",
+    "nouveau": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30> Toi, tu es puissant. Nous n’avons pas ce genre de force. Mais ..."
+  }
+]
