@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 106
+
+22 textes pour matériaux de fenrir ultime, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 105
 
 18 textes pour matériaux de gigant ultime, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
