@@ -1,19 +1,19 @@
-# Blood of Bahamut FR · Alpha 106
+# Blood of Bahamut FR · Alpha 107
 
-Projet de localisation française pour Nintendo DS. Alpha 106 ajoute 22 textes pour matériaux de fenrir ultime. Le manifeste cumulatif compte 2544 champs DTX, 39 champs événementiels et 76 champs de crédits, soit 2659 entrées. Contrôles automatiques vérifiés, essais en émulateur à effectuer par le mainteneur.
+Projet de localisation française pour Nintendo DS. Alpha 107 ajoute 28 textes pour matériaux d’ifrit ultime. Le manifeste cumulatif compte 2572 champs DTX, 39 champs événementiels et 76 champs de crédits, soit 2687 entrées. Contrôles automatiques vérifiés, essais en émulateur à effectuer par le mainteneur.
 
 ## Appliquer le patch
 
 Décompresser l’image japonaise de 64 Mio, **CYJJ, révision 00**, CRC32 **1306A2ED**, puis utiliser xdelta3. Les commandes ci-dessous partent de la racine du dossier.
 
 ```powershell
-xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-106.xdelta build/fr-alpha-106.nds
-Get-FileHash -Algorithm SHA256 build/fr-alpha-106.nds
+xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-107.xdelta build/fr-alpha-107.nds
+Get-FileHash -Algorithm SHA256 build/fr-alpha-107.nds
 ```
 
 - SHA-256 JP attendu `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`
-- CRC32 FR attendu `949E1577`
-- SHA-256 FR attendu `a82c9342f79f185546ec5694772ef4623c8b3826e5f835877c14b13608c77775`
+- CRC32 FR attendu `C08A3B8F`
+- SHA-256 FR attendu `c461febe87ad741ca20decde5525c65ce588343338c46d200a8f55b685b4f417`
 
 Ouvrir la ROM de test et lancer **NEW GAME**, puis confirmer les noms par défaut. Les invites et la première réplique en français sont observées dans melonDS pour Alpha 05. Les nouveaux écrans restent à parcourir. Voir la [fiche de tests manuels Alpha 101–110](docs/TEST_MANUEL_ALPHA_101_110.md).
 
@@ -23,14 +23,14 @@ Python 3.11 ou ultérieur. Les outils Python utilisent la bibliothèque standard
 
 ```powershell
 python tools/bahamut.py survey jp.nds en.nds extracted/local
-python tools/build_localization.py jp.nds translations/alpha-106.json build/fr-reconstruit.nds
-python tests/check_release.py 106 jp.nds build/fr-reconstruit.nds
+python tools/build_localization.py jp.nds translations/alpha-107.json build/fr-reconstruit.nds
+python tests/check_release.py 107 jp.nds build/fr-reconstruit.nds
 python tools/build_patch.py jp.nds build/fr-reconstruit.nds patches/fr-reconstruit.xdelta
 ```
 
 `build_patch.py` accepte `--xdelta` pour indiquer le chemin de l’exécutable xdelta3. L’option `extract` de `bahamut.py` extrait individuellement les fichiers NitroFS. Les catalogues complets sont générés avec les images locales.
 
-[Manifeste Alpha 106](translations/alpha-106.json) · [Rapport Alpha 106](docs/ALPHA_106.md) · [Rapports précédents](docs/ALPHA_08.md) · [Feuille de route](ROADMAP.md)
+[Manifeste Alpha 107](translations/alpha-107.json) · [Rapport Alpha 107](docs/ALPHA_107.md) · [Rapports précédents](docs/ALPHA_08.md) · [Feuille de route](ROADMAP.md)
 
 [Traduction en un lot et audit de couverture](docs/TRADUCTION_EN_LOT.md)
 

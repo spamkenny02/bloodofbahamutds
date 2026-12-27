@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 107
+
+28 textes pour matériaux d’ifrit ultime, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 106
 
 22 textes pour matériaux de fenrir ultime, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
