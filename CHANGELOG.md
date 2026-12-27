@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 65
+
+10 textes pour bestiaire et suivi du corpus, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 64
 
 11 textes pour menus et bestiaire du guide, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.

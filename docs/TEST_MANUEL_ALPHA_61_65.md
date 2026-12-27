@@ -4,15 +4,8 @@ Fiche à renseigner par le mainteneur. Les tests automatiques ne valident pas la
 
 | Version | Parcours | Résultat |
 | --- | --- | --- |
-
-
 | Alpha 61 | Bâtons avancés I : vérifier lisibilité, accents, largeur des onglets et boutons, retours à la ligne, validation et annulation | À renseigner |
-
-
 | Alpha 62 | Bâtons avancés et premières haches : vérifier lisibilité, accents, largeur des onglets et boutons, retours à la ligne, validation et annulation | À renseigner |
-
-
 | Alpha 63 | Chroniques et systèmes du guide : vérifier lisibilité, accents, largeur des onglets et boutons, retours à la ligne, validation et annulation | À renseigner |
-
-
 | Alpha 64 | Menus et bestiaire du guide : vérifier lisibilité, accents, largeur des onglets et boutons, retours à la ligne, validation et annulation | À renseigner |
+| Alpha 65 | Bestiaire et suivi du corpus : vérifier lisibilité, accents, largeur des onglets et boutons, retours à la ligne, validation et annulation | À renseigner |

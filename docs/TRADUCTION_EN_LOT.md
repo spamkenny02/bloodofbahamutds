@@ -60,3 +60,15 @@ Exporter avec translations/alpha-50.json pour préremplir 1 360 entrées. Resten
 ## Mise à jour Alpha 60
 
 Exporter avec translations/alpha-60.json pour préremplir 1 609 entrées. Restent 3 551 entrées à traduire et 192 crédits à revoir. Test du catalogue : python tests/check_workspace.py jp.nds en.nds build/fr-alpha-60.nds 60.
+
+## Mise à jour Alpha 65
+
+Le catalogue contient 1 711 traductions (1 596 champs DTX, 39 événements et 76 crédits), 3 449 entrées à traduire et 192 crédits à revoir. Il conserve aussi 835 champs vides, 725 contrôles seuls et 730 cellules du clavier japonais.
+
+```powershell
+python tools/translation_workspace.py export jp.nds en.nds translations/alpha-65.json extracted/catalogue-complet-alpha65.json
+python tests/check_release.py 65 jp.nds build/fr-alpha-65.nds
+python tests/check_workspace.py jp.nds en.nds build/fr-alpha-65.nds 65
+```
+
+L’aller-retour du catalogue complet vers le manifeste puis la ROM Alpha 65 est vérifié. Les nouvelles pages du guide ont un budget de six lignes dérivé des sources, contre quatre pour les objets. Le plafond prudent de 195 pixels ne représente pas une mesure des fenêtres réelles ; les expansions de contrôles inconnues restent sans largeur validée. Les essais en émulateur sont confiés au mainteneur.
