@@ -487,3 +487,7 @@ Inventaire des images JP et EN v1.07, carte NitroFS, lecture des DTX et échanti
 ## Correctif Xdelta — Alpha 121
 
 Patch régénéré au format VCDIFF sans compression secondaire (`-S none`) et sans en-tête applicatif (`-A`) pour corriger « unknown secondary compressor ID ». Aucune modification de la ROM cible. Le générateur utilise désormais ces options et vérifie l’en-tête du patch avant publication.
+
+## Alpha 128
+
+Accents minuscules abaissés et reliés au corps du glyphe pour conserver le contour noir dans MelonDS. Reconstruction, patch xdelta et réapplication vérifiés ; test visuel effectué dans MelonDS.

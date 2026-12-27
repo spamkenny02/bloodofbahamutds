@@ -90,7 +90,10 @@ def draw(char, width, height, size):
             rows[10 + shift_y:12 + shift_y] = ["..##", ".##."]
         else:
             top = start if base.isupper() else start + 2
-            rows[top - 3:top - 1] = ["." + row for row in MARKS[marks[0]]]
+            # Keep lowercase marks inside the renderer's outlined vertical
+            # band; the two leading rows are not outlined by melonDS.
+            mark_start = top - 2 if not base.isupper() else top - 3
+            rows[mark_start:mark_start + 2] = ["." + row for row in MARKS[marks[0]]]
             # The renderer outlines connected components. Lowercase accents
             # otherwise float one empty row above the body and stay unoutlined.
             if not base.isupper():
