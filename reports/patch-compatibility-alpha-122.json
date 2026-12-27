@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "correctif": "Reflow des dialogues visibles dans la vidéo",
+  "patch_octets": 200536,
+  "patch_sha256": "e4cc65562cd0ed45debaf16c1b6137177e72f4c96165f95a3587b2c65fb36c33",
+  "base_jp_crc32": "1306A2ED",
+  "cible_crc32": "4453B46B",
+  "cible_sha256": "6737fb4f82f3a352ed02770bdf1e6ed26418b33a091988038b86c489ecd615a0",
+  "entete_hex": "d6c3c40000",
+  "compresseur_secondaire": null,
+  "sortie_identique_au_build": true,
+  "decodeur_teste": "xdelta3 3.0.11"
+}
