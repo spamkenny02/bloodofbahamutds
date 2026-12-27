@@ -23,3 +23,6 @@ Alpha 12 porte le manifeste à 94 entrées avec la boutique et la synthèse. Les
 
 
 Alpha 20 atteint 231 entrées cumulées. Les huit lots Alpha 13 à 20 ont des patches et tags distincts. La prochaine étape est l’intégration des retours de jeu, puis la traduction des missions et du récit au-delà du bloc initial. Aucun statut de première version entièrement jouable n’est acquis sans parcours réel.
+
+
+Alpha 30 atteint 349 traductions et fournit un catalogue unifié de 7 642 entrées indexées. Les dix lots Alpha 21–30 ont des patches et tags. Prochaines étapes : revue des candidats bruts, audit visuel des images, puis traduction en lot et tests de jeu.

@@ -21,3 +21,6 @@ Alpha 12 traduit 16 textes de boutique et synthèse. Les textes d’aide multipa
 
 
 Alpha 13 à 20 ajoute 137 champs DTX. Les écrans de menu, équipement, compétences, sauvegardes, connexion, bilans et consultation restent à vérifier par le mainteneur. Les abréviations et titres peuvent nécessiter une adaptation après retour visuel. Les erreurs de sauvegarde sont seulement traduites, leur gestion n’est pas modifiée. Alpha 20 n’est pas une validation de jouabilité complète.
+
+
+Alpha 21 à 30 ajoute 137 champs DTX. Les écrans de menu, équipement, compétences, sauvegardes, connexion, bilans et consultation restent à vérifier par le mainteneur. Les abréviations et titres peuvent nécessiter une adaptation après retour visuel. Les erreurs de sauvegarde sont seulement traduites, leur gestion n’est pas modifiée. Alpha 20 n’est pas une validation de jouabilité complète.

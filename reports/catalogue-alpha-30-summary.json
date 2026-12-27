@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "entrees": 7642,
+  "familles": {
+    "dtx": 4364,
+    "evenement": 2490,
+    "credit": 788
+  },
+  "statuts": {
+    "à traduire": 6458,
+    "vide_ou_espace": 835,
+    "traduit": 349
+  },
+  "traduits": 349,
+  "couverture_complete": false,
+  "source_jp": "9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319",
+  "source_en": "ff5c9f1e02ad7da3b8ba7b320e28edd267c761ff073c60b39c0269851d5ceda5"
+}

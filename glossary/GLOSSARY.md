@@ -112,3 +112,8 @@ Alpha 28 — Crédits techniques
 Alpha 29 — Crédits de soutien et production
 
 <FF17>Service client ; <FF17>Centre d’information ; <FF17>Équipe de soutien ; <FF17>Conseil en classification ; <FF17>Responsable classification ; <FF17>Équipe juridique ; <FF17>Vice-présidence principale ; <FF17>Direction générale ; <FF17>Responsable principal ; <FF17>Responsables ; <FF17>Équipe ; <FF17>Coproduction ; <FF17>Production ; <FF17>Direction de production. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 30 — Crédits de communication et catalogue unifié
+
+<FF17>Vice-présidence principale ; <FF17>Promotion principale ; <FF17>Promotion ; <FF17>Assistance à la promotion ; <FF17>Coordination artistique ; <FF17>Coordination Web ; <FF17>Marketing international ; <FF17>Coordination internationale ; <FF17>Assistance internationale ; <FF17>Coordination marketing ; <FF17>Équipe de promotion ; <FF17>Noms des armes ; <FF17>Équipe de gestion du projet ; <FF17>Joueurs légendaires. Choix provisoires à valider en contexte visuel.
