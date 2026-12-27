@@ -42,3 +42,8 @@ Détails 1 ; Détails 2 ; Détails 3 ; Détails 4 ; min ; Prochain niveau ; Niv.
 Alpha 15 — Équipement et catégories
 
 Aucun ; Épée à deux mains ; Katana ; Bâton ; Marteau ; Fusil ; Lance ; Armure standard ; Armure défensive ; Armure élémentaire ; Accessoire ; Remède ; Fragment de compétence ; Matériau ; Matériau mystérieux ; Choisis l’équipement / à modifier. ; Choisis un objet à équiper. ; Ne rien équiper. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 16 — Gestion des compétences
+
+Compétence 1 ; Compétence 2 ; Compétence 3 ; Apprendre / Améliorer ; Choisis la compétence / à modifier. ; Apprends ou améliore / une compétence. ; Choisis la compétence / à assigner. ; Apprendre la compétence ? / Confirmer ? ; Améliorer la compétence ? / Confirmer ? ; Choisis la compétence / à apprendre ou à améliorer. ; <FF17>Objets insuffisants !<FF1F> ; <FF17>Compétence maîtrisée !<FF1F>. Choix provisoires à valider en contexte visuel.
