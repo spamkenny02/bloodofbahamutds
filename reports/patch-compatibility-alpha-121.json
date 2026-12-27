@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "erreur_corrigee": "unknown secondary compressor ID: XD3_INVALID_INPUT",
+  "ancien_compresseur_secondaire": "lzma",
+  "compresseur_secondaire": null,
+  "entete_applicatif": false,
+  "entete_hex": "d6c3c40000",
+  "patch_octets": 200534,
+  "patch_sha256": "0471f790347ef12aff0a77299509a4e92a2eca8a91213cd76ed7dbf5312994ac",
+  "base_jp_crc32": "1306A2ED",
+  "cible_crc32": "72037C81",
+  "cible_sha256": "1508a54d2daac3843edb8f71d80ea53d7389bfa53d38f94fb39df81b4a98ca6f",
+  "decodeur_teste": "xdelta3 3.0.11",
+  "sortie_identique_octet_pour_octet": true,
+  "interface_utilisateur_testee": false
+}

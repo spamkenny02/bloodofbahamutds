@@ -40,7 +40,7 @@ Tests réussis : comparaison des textes attendus et champs non modifiés avec le
 
 - Base JP CYJJ révision 00 : CRC32 `1306A2ED`.
 - Résultat Alpha 121 : CRC32 `72037C81` ; SHA-256 `1508a54d2daac3843edb8f71d80ea53d7389bfa53d38f94fb39df81b4a98ca6f`.
-- Patch : 160695 octets ; SHA-256 `1d7180ba60e391e6c0a7096292d23d80e45a09f713a6772ca6f3c4cae54b9950`.
+- Patch : 200534 octets ; SHA-256 `0471f790347ef12aff0a77299509a4e92a2eca8a91213cd76ed7dbf5312994ac`.
 
 ```powershell
 xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-121.xdelta fr-alpha-121.nds
@@ -50,3 +50,7 @@ python tests/check_workspace.py jp.nds en.nds fr-alpha-121.nds 121
 ```
 
 [Détail des 192 crédits](CREDITS_RELECTURE_ALPHA_121.md) · [Corrections](../reports/corrections-alpha-121.json) · [Reste à faire](../reports/reste-a-faire-alpha-121.json) · [Manifeste](../translations/alpha-121.json)
+
+## Correctif du conteneur Xdelta
+
+Le patch initial utilisait le compresseur secondaire LZMA, refusé par certaines interfaces Xdelta avec « unknown secondary compressor ID ». Le fichier courant est régénéré sans compression secondaire et sans en-tête applicatif (`-S none -A`). Il contient les mêmes modifications et reconstruit exactement la même ROM, SHA-256 inchangé. Le tag historique alpha-121 conserve le paquet initial ; utiliser le patch de main ou du tag alpha-121-compatible. Le nouveau conteneur a été décodé avec xdelta3 3.0.11 ; aucun essai direct dans l’interface ayant affiché l’erreur n’a été effectué.
