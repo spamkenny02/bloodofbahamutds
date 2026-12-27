@@ -7,3 +7,6 @@ Fiche à renseigner par le mainteneur. Les tests automatiques ne valident pas la
 
 
 | Alpha 71 | Dernières armes à feu : vérifier lisibilité, accents, largeur des onglets et boutons, retours à la ligne, validation et annulation | À renseigner |
+
+
+| Alpha 72 | Lances de chasse et tridents : vérifier lisibilité, accents, largeur des onglets et boutons, retours à la ligne, validation et annulation | À renseigner |
