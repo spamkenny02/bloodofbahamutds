@@ -56,3 +56,7 @@ Le test du catalogue Alpha 40 est : python tests/check_workspace.py jp.nds en.nd
 ## Mise à jour Alpha 50
 
 Exporter avec translations/alpha-50.json pour préremplir 1 360 entrées. Restent 3 800 entrées à traduire et 192 crédits à revoir, en plus des contrôles et caractères conservés. Test du catalogue : python tests/check_workspace.py jp.nds en.nds build/fr-alpha-50.nds 50.
+
+## Mise à jour Alpha 60
+
+Exporter avec translations/alpha-60.json pour préremplir 1 609 entrées. Restent 3 551 entrées à traduire et 192 crédits à revoir. Test du catalogue : python tests/check_workspace.py jp.nds en.nds build/fr-alpha-60.nds 60.
