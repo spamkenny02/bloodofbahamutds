@@ -1,0 +1,6990 @@
+{
+  "schema": 1,
+  "threshold_px": 160,
+  "source": "video melonDS : intro dialogue box",
+  "candidate_lines": 978,
+  "unknown_lines": 222,
+  "candidates": [
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/3/1",
+      "line": 2,
+      "width": 186,
+      "text": "où ils bâtirent des royaumes.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/6/1",
+      "line": 0,
+      "width": 185,
+      "text": "<FF11>La guerre embrasa le monde."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/7/1",
+      "line": 0,
+      "width": 179,
+      "text": "<FF11>Certains défièrent le destin"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/152/1",
+      "line": 0,
+      "width": 177,
+      "text": "<FF16>Croix directionnelle<FF11> : bouge."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/152/1",
+      "line": 2,
+      "width": 166,
+      "text": "sur l’écran, <FF16>sans le lever<FF1F>,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/154/1",
+      "line": 1,
+      "width": 183,
+      "text": "s’effectuent avec le <FF16>stylet<FF11>.<FF21>Touche le point voulu<FF21>pour l’attaquer."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/155/1",
+      "line": 0,
+      "width": 179,
+      "text": "<FF11>Selon la distance à la cible,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/155/1",
+      "line": 2,
+      "width": 183,
+      "text": "au corps à corps est choisie"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/161/1",
+      "line": 0,
+      "width": 167,
+      "text": "<FF11>Plus tu es près du géant,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/161/1",
+      "line": 1,
+      "width": 168,
+      "text": "plus tu lui fais de dégâts."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e92a/28/1",
+      "line": 2,
+      "width": 164,
+      "text": "Ma force égale la vôtre."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e92b/144/1",
+      "line": 1,
+      "width": 186,
+      "text": "<FF11>Monte sur la main du Gigant"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0ed11/56/1",
+      "line": 0,
+      "width": 195,
+      "text": "D’accord ! On se retrouve au"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0ed11/58/1",
+      "line": 0,
+      "width": 163,
+      "text": "Je vais en avant. On se"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0ed12/60/1",
+      "line": 0,
+      "width": 179,
+      "text": "C’est ça, le portail ? C’est"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0ed12/61/1",
+      "line": 1,
+      "width": 190,
+      "text": "ancienne qui relie des chemins"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0ed12/62/1",
+      "line": 0,
+      "width": 179,
+      "text": "C’est le point de départ de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0ed12/64/1",
+      "line": 0,
+      "width": 174,
+      "text": "Un voyage vers l’héroïsme"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0ed13/145/1",
+      "line": 1,
+      "width": 195,
+      "text": "<FF17>Portail<FF11>Avance jusqu’au bout !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0f9/68/1",
+      "line": 0,
+      "width": 171,
+      "text": "Le Géant réveillé ... notre"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0f9/71/1",
+      "line": 0,
+      "width": 187,
+      "text": "La source de la puissance du"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0f9/71/1",
+      "line": 1,
+      "width": 184,
+      "text": "géant...... c’est sa faiblesse."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0f9/72/1",
+      "line": 0,
+      "width": 183,
+      "text": "Regarde bien. Il y a un truc"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0f9/72/1",
+      "line": 1,
+      "width": 183,
+      "text": "gros qui se cache autour de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0f9/75/1",
+      "line": 0,
+      "width": 169,
+      "text": "...... C’est quoi, « les amis"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0f9/76/1",
+      "line": 0,
+      "width": 174,
+      "text": "Des types qui manquent de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0f9/76/1",
+      "line": 1,
+      "width": 161,
+      "text": "considération. ...... On se"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0f9/77/1",
+      "line": 0,
+      "width": 186,
+      "text": "Pas de panique ! Je m’y suis"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0f9/79/1",
+      "line": 0,
+      "width": 168,
+      "text": "Oui oui ! On l’a rattrapé,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0fa/84/1",
+      "line": 0,
+      "width": 185,
+      "text": "C’est mauvais ! On se replie"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0fb/146/1",
+      "line": 1,
+      "width": 188,
+      "text": "<FF11>le Gigant <FF17>le cœur du visage<FF11>à"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/86/1",
+      "line": 0,
+      "width": 162,
+      "text": "Encore un peu et c’était"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/87/1",
+      "line": 1,
+      "width": 168,
+      "text": "géant. La bataille ne fait"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/88/1",
+      "line": 0,
+      "width": 189,
+      "text": "On me rend la monnaie, je la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/88/1",
+      "line": 1,
+      "width": 182,
+      "text": "rends ! Il y a bien un moyen"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/88/1",
+      "line": 2,
+      "width": 185,
+      "text": "de mettre Gigant au silence,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/89/1",
+      "line": 0,
+      "width": 166,
+      "text": "Il faut briser son soutien."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/89/1",
+      "line": 1,
+      "width": 169,
+      "text": "Attaquez ses jambes pour"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/90/1",
+      "line": 0,
+      "width": 190,
+      "text": "Si on ne fait que se reposer,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/90/1",
+      "line": 1,
+      "width": 188,
+      "text": "on finit par s’ennuyer, non ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/91/1",
+      "line": 0,
+      "width": 172,
+      "text": "Profitez du confort quand"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/91/1",
+      "line": 1,
+      "width": 184,
+      "text": "c’est possible. C’est l’astuce"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/92/1",
+      "line": 1,
+      "width": 194,
+      "text": "ancien, mais bien utilisé, il est"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/94/1",
+      "line": 1,
+      "width": 190,
+      "text": "monnaie de la dernière dette."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/95/1",
+      "line": 0,
+      "width": 173,
+      "text": "Vous allez payer cent fois"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/97/1",
+      "line": 1,
+      "width": 187,
+      "text": "<FF11>Approchez-vous du canon et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/97/1",
+      "line": 2,
+      "width": 178,
+      "text": "touchez-le pour le charger."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/97/1",
+      "line": 3,
+      "width": 185,
+      "text": "Visez et touchez pour tirer.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/98/1",
+      "line": 2,
+      "width": 169,
+      "text": "épuisées, l’arme se met en"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/98/1",
+      "line": 3,
+      "width": 162,
+      "text": "recharge et ne peut plus"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/99/1",
+      "line": 1,
+      "width": 185,
+      "text": "<FF11>Les tourelles ne servent pas"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/99/1",
+      "line": 3,
+      "width": 182,
+      "text": "dégâts : certaines émettent"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/99/1",
+      "line": 5,
+      "width": 181,
+      "text": "l’attention des géants, et il"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/99/1",
+      "line": 6,
+      "width": 188,
+      "text": "en existe de nombreux types.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e3/147/1",
+      "line": 1,
+      "width": 175,
+      "text": "<FF11>de Gigant<FF17>genou<FF11>Attaquez-le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8c9/106/1",
+      "line": 0,
+      "width": 180,
+      "text": "Je ne te laisserai pas faire"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8c9/106/1",
+      "line": 1,
+      "width": 176,
+      "text": "ce que tu veux au-delà de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8c9/107/1",
+      "line": 0,
+      "width": 178,
+      "text": "Bon sang, à qui est-ce que"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/111/1",
+      "line": 0,
+      "width": 172,
+      "text": "On a reconquis notre pays"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/112/1",
+      "line": 1,
+      "width": 184,
+      "text": "vert éclatant. Un spectacle"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/112/1",
+      "line": 3,
+      "width": 167,
+      "text": "appelé héritage des dieux."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/113/1",
+      "line": 0,
+      "width": 162,
+      "text": "C’est vrai... ! C’est très"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/114/1",
+      "line": 0,
+      "width": 173,
+      "text": "Mais c’est la première fois"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/118/1",
+      "line": 1,
+      "width": 180,
+      "text": "endormis et la paix revenue"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/118/1",
+      "line": 2,
+      "width": 193,
+      "text": "dans ce monde, tout le monde"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/119/1",
+      "line": 0,
+      "width": 172,
+      "text": "Et nous, on est des héros."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/121/1",
+      "line": 0,
+      "width": 185,
+      "text": "Dis... Si le Gigant se réveille"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/121/1",
+      "line": 1,
+      "width": 177,
+      "text": "vraiment, que va-t-il nous"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/122/1",
+      "line": 1,
+      "width": 185,
+      "text": "géants déchaînent leur rage"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/123/1",
+      "line": 0,
+      "width": 193,
+      "text": "Je m’entraîne pour être prêt"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/124/1",
+      "line": 1,
+      "width": 193,
+      "text": "protégeant le monde. C’est la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/124/1",
+      "line": 2,
+      "width": 191,
+      "text": "fierté de ce pouvoir ... C’est"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/126/1",
+      "line": 0,
+      "width": 189,
+      "text": "Mais je n’accepterai pas que"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/126/1",
+      "line": 1,
+      "width": 195,
+      "text": "tu te gorges seul sur un rêve"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/127/1",
+      "line": 0,
+      "width": 183,
+      "text": "Je te suivrai jusqu’au bout."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/128/1",
+      "line": 0,
+      "width": 185,
+      "text": "Oui. Ce n’est plus seul. Nous"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/130/1",
+      "line": 0,
+      "width": 183,
+      "text": "Jurons-le sur ce drapeau ..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/130/1",
+      "line": 1,
+      "width": 193,
+      "text": "De combattre jusqu’à la mort"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/131/1",
+      "line": 0,
+      "width": 173,
+      "text": "Haa~. ...Tu dis encore des"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/131/1",
+      "line": 1,
+      "width": 181,
+      "text": "choses qui donnent envie de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/132/1",
+      "line": 0,
+      "width": 169,
+      "text": "Qu’est-ce que tu dises !?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/135/1",
+      "line": 0,
+      "width": 179,
+      "text": "Si nous unissons nos forces,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/135/1",
+      "line": 2,
+      "width": 177,
+      "text": "géant plus vite. Et le pays"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/138/1",
+      "line": 0,
+      "width": 193,
+      "text": "Je me suis réveillée ici. Je ne"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/138/1",
+      "line": 1,
+      "width": 186,
+      "text": "me souviens de rien, sauf de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/140/1",
+      "line": 1,
+      "width": 176,
+      "text": "souvenirs, je les reprendrai"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/141/1",
+      "line": 0,
+      "width": 191,
+      "text": "Allons-y, nous aussi ! Vers le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/141/1",
+      "line": 1,
+      "width": 182,
+      "text": "prochain champ de bataille !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8cb/150/1",
+      "line": 2,
+      "width": 181,
+      "text": "<FF16>Foudre<FF1F><FF11>et ralenti par l’effet"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8cb/150/1",
+      "line": 3,
+      "width": 171,
+      "text": "Slow. Utilisez les attaques"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8cb/150/1",
+      "line": 4,
+      "width": 185,
+      "text": "élémentaires pour abattre le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002781/3/1",
+      "line": 0,
+      "width": 193,
+      "text": "<FF11>Récupérer la patrie perdue ..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002781/3/1",
+      "line": 1,
+      "width": 174,
+      "text": "La guerre désespérée n’est"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002781/4/1",
+      "line": 0,
+      "width": 190,
+      "text": "<FF11>De petits humains qui défient"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002781/4/1",
+      "line": 1,
+      "width": 186,
+      "text": "le géant. Croyant en l’espoir"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002781/4/1",
+      "line": 2,
+      "width": 182,
+      "text": "et fidèles à leur volonté, ils"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002781/4/1",
+      "line": 3,
+      "width": 168,
+      "text": "continuent de brandir leur"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002781/5/1",
+      "line": 0,
+      "width": 184,
+      "text": "<FF11>Qu’attend-on à l’issue de la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002781/5/1",
+      "line": 1,
+      "width": 167,
+      "text": "bataille ? Il ne reste qu’à"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/7/1",
+      "line": 0,
+      "width": 187,
+      "text": "Fenrir. Nous nous retrouvons"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/8/1",
+      "line": 0,
+      "width": 180,
+      "text": "Mille ans ? Fenrir n’est pas"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/10/1",
+      "line": 0,
+      "width": 195,
+      "text": "J’ai attendu depuis ce jour, il"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/12/1",
+      "line": 0,
+      "width": 163,
+      "text": "Haa... Haa... Tu as enfin"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/13/1",
+      "line": 0,
+      "width": 165,
+      "text": "Fenrir... C’est notre pays"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/13/1",
+      "line": 1,
+      "width": 178,
+      "text": "maintenant, n’est-ce pas ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/14/1",
+      "line": 0,
+      "width": 189,
+      "text": "Oui. C’est la patrie de notre"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/18/1",
+      "line": 0,
+      "width": 181,
+      "text": "Fenrir l’a-t-il emmené avec"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/22/1",
+      "line": 0,
+      "width": 182,
+      "text": "Le « dieu » ... Bahamut, qui"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/22/1",
+      "line": 1,
+      "width": 190,
+      "text": "a invoqué les géants dans ce"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/23/1",
+      "line": 0,
+      "width": 188,
+      "text": "C’est la fin de la guerre des"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/25/1",
+      "line": 0,
+      "width": 176,
+      "text": "La guerre des géants n’est"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/25/1",
+      "line": 1,
+      "width": 167,
+      "text": "pas une légende ! Elle est"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/25/1",
+      "line": 2,
+      "width": 178,
+      "text": "devenue réalité une fois de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/26/1",
+      "line": 0,
+      "width": 193,
+      "text": "Si défier Bahamut met fin au"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/26/1",
+      "line": 1,
+      "width": 175,
+      "text": "combat, où se trouve ce «"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/27/1",
+      "line": 0,
+      "width": 194,
+      "text": "On l’appelle « dieu » car il ne"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/28/1",
+      "line": 0,
+      "width": 166,
+      "text": "Je m’en fiche plus que de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/29/1",
+      "line": 0,
+      "width": 170,
+      "text": "Vengeance qui a traversé"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/29/1",
+      "line": 1,
+      "width": 161,
+      "text": "mille ans, il est temps de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b6a/31/1",
+      "line": 0,
+      "width": 174,
+      "text": "Bon sang ! Quel agilité, ce"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b6a/32/1",
+      "line": 0,
+      "width": 166,
+      "text": "Ce n’est pas comme avec"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b6a/33/1",
+      "line": 1,
+      "width": 184,
+      "text": "Combats prudemment jusqu’à"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b6a/34/1",
+      "line": 0,
+      "width": 189,
+      "text": "Pense bien avant d’agir pour"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b6a/34/1",
+      "line": 1,
+      "width": 194,
+      "text": "ne pas regretter d’être mort."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f51/38/1",
+      "line": 0,
+      "width": 167,
+      "text": "Fenrir était donc un pays"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f51/40/1",
+      "line": 1,
+      "width": 179,
+      "text": "vraiment, c’était un lieu où"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f51/40/1",
+      "line": 2,
+      "width": 166,
+      "text": "vivre en paix avec l’être"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f51/42/1",
+      "line": 0,
+      "width": 190,
+      "text": "Ne soyez pas si sombre. Nous"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f51/42/1",
+      "line": 2,
+      "width": 163,
+      "text": "récupérer la moitié de ce"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f51/43/1",
+      "line": 0,
+      "width": 178,
+      "text": "L’accord avec Musca, je le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f52/45/1",
+      "line": 0,
+      "width": 182,
+      "text": "Se battre à deux contre un"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f52/45/1",
+      "line": 1,
+      "width": 186,
+      "text": "tel adversaire, vous êtes un"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f52/46/1",
+      "line": 0,
+      "width": 193,
+      "text": "C’est parce que nous voulions"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f52/46/1",
+      "line": 2,
+      "width": 165,
+      "text": "soutenir mutuellement que"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f52/46/1",
+      "line": 3,
+      "width": 179,
+      "text": "nous sommes devenus forts."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f52/47/1",
+      "line": 0,
+      "width": 177,
+      "text": "Moi, je me suis juste laissé"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f52/48/1",
+      "line": 0,
+      "width": 185,
+      "text": "Il ne s’agit pas seulement de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f52/48/1",
+      "line": 1,
+      "width": 178,
+      "text": "protéger le corps. Soutenir,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f52/49/1",
+      "line": 1,
+      "width": 167,
+      "text": "quelqu’un que vous voulez"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f52/51/1",
+      "line": 0,
+      "width": 190,
+      "text": "Les gens deviennent forts en"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f52/51/1",
+      "line": 1,
+      "width": 169,
+      "text": "protégeant. Même si c’est"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f52/51/1",
+      "line": 2,
+      "width": 167,
+      "text": "douloureux, il ne faut pas"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f53/131/1",
+      "line": 1,
+      "width": 174,
+      "text": "<FF11>En poursuivant Fenrir, plus"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f53/131/1",
+      "line": 2,
+      "width": 169,
+      "text": "loin<FF17>Portail<FF11>Avance jusqu’au"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003339/55/1",
+      "line": 0,
+      "width": 181,
+      "text": "On va se battre ensemble !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003339/55/1",
+      "line": 1,
+      "width": 191,
+      "text": "Si on combine nos forces, nos"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003339/58/1",
+      "line": 1,
+      "width": 178,
+      "text": "oublier aussi, tout de suite."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003339/61/1",
+      "line": 0,
+      "width": 170,
+      "text": "Je suis toujours protégée,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003339/61/1",
+      "line": 1,
+      "width": 161,
+      "text": "mais en échange, je vais"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003339/63/1",
+      "line": 0,
+      "width": 166,
+      "text": "Mais maintenant, je veux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003339/63/1",
+      "line": 2,
+      "width": 171,
+      "text": "deux-là. C’est sûrement le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003339/64/1",
+      "line": 0,
+      "width": 185,
+      "text": "Alors, Aslan, souviens-toi de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003339/64/1",
+      "line": 1,
+      "width": 186,
+      "text": "ton rêve ! Je te soutiendrai"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003339/64/1",
+      "line": 2,
+      "width": 167,
+      "text": "jusqu’à ce qu’il se réalise."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003339/66/1",
+      "line": 0,
+      "width": 168,
+      "text": "...Rêve... patrie... géant..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003339/69/1",
+      "line": 0,
+      "width": 174,
+      "text": "Il faut d’abord entamer sa"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003339/69/1",
+      "line": 2,
+      "width": 184,
+      "text": "sortira pas. Vise ses pattes"
+    },
+    {
+      "id": "data/event/event_txt.dpk/1200333a/72/1",
+      "line": 2,
+      "width": 186,
+      "text": "contre nous, c’est ça ? Que"
+    },
+    {
+      "id": "data/event/event_txt.dpk/1200333a/73/1",
+      "line": 0,
+      "width": 184,
+      "text": "Il se déchaîne, nous ignore..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/1200333a/73/1",
+      "line": 1,
+      "width": 181,
+      "text": "A-t-il un but en particulier"
+    },
+    {
+      "id": "data/event/event_txt.dpk/1200333a/74/1",
+      "line": 0,
+      "width": 179,
+      "text": "Réfléchir est inutile. Inutile."
+    },
+    {
+      "id": "data/event/event_txt.dpk/1200333a/74/1",
+      "line": 1,
+      "width": 189,
+      "text": "Les affaires de ces types ne"
+    },
+    {
+      "id": "data/event/event_txt.dpk/1200333a/75/1",
+      "line": 0,
+      "width": 176,
+      "text": "L’existence du géant a une"
+    },
+    {
+      "id": "data/event/event_txt.dpk/1200333a/76/1",
+      "line": 0,
+      "width": 191,
+      "text": "« L’purgatoire » ? Qu’est-ce"
+    },
+    {
+      "id": "data/event/event_txt.dpk/1200333b/132/1",
+      "line": 1,
+      "width": 185,
+      "text": "<FF11>de Fenrir <FF17>Armure des pattes"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003721/80/1",
+      "line": 0,
+      "width": 195,
+      "text": "Tu veux traverser le voyage,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003721/81/1",
+      "line": 0,
+      "width": 162,
+      "text": "Je n’ai pas l’intention de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003722/86/1",
+      "line": 0,
+      "width": 170,
+      "text": "Fenrir, encore une fois... !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003722/90/1",
+      "line": 0,
+      "width": 182,
+      "text": "Maintenant, nous sommes là."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003723/133/1",
+      "line": 2,
+      "width": 184,
+      "text": "l’arrière-train<FF11>et détruis-le !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b09/94/1",
+      "line": 0,
+      "width": 177,
+      "text": "Fenrir...... C’est bien assez."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/99/1",
+      "line": 0,
+      "width": 177,
+      "text": "Pardon, Musca. Tu ne peux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/100/1",
+      "line": 0,
+      "width": 195,
+      "text": "J’ai eu envie de voir ce qu’ils"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/102/1",
+      "line": 0,
+      "width": 188,
+      "text": "Ce rêve est le tien. Ce sont"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/102/1",
+      "line": 1,
+      "width": 178,
+      "text": "des compagnons qui pensent"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/103/1",
+      "line": 0,
+      "width": 193,
+      "text": "C’est parce qu’on souhaite se"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/103/1",
+      "line": 2,
+      "width": 173,
+      "text": "mutuellement qu’on devient"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/104/1",
+      "line": 0,
+      "width": 183,
+      "text": "......Je l’avais pourtant juré"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/105/1",
+      "line": 0,
+      "width": 190,
+      "text": "J’ai l’habitude d’attendre. Je"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/105/1",
+      "line": 1,
+      "width": 184,
+      "text": "compte sur toi pour que ton"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/105/1",
+      "line": 2,
+      "width": 164,
+      "text": "vœu se réalise et que tu"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/107/1",
+      "line": 0,
+      "width": 187,
+      "text": "Ce n’est pas une vengeance."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/107/1",
+      "line": 1,
+      "width": 193,
+      "text": "Le véritable rêve que j’avais"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/107/1",
+      "line": 2,
+      "width": 192,
+      "text": "caressé il y a mille ans ..., je"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/108/1",
+      "line": 0,
+      "width": 166,
+      "text": "Je vous montrerai que je"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/108/1",
+      "line": 1,
+      "width": 175,
+      "text": "mènerai le combat jusqu’au"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/110/1",
+      "line": 0,
+      "width": 191,
+      "text": "Fais attention. C’est la règle"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/110/1",
+      "line": 1,
+      "width": 192,
+      "text": "du jeu que les humains comme"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/110/1",
+      "line": 2,
+      "width": 185,
+      "text": "toi finissent par en payer le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/112/1",
+      "line": 0,
+      "width": 181,
+      "text": "Pour accomplir mon vœu, je"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/116/1",
+      "line": 0,
+      "width": 177,
+      "text": "Tu allais dire quelque chose"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/116/1",
+      "line": 2,
+      "width": 173,
+      "text": "Bahamut, ou quelque chose"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/118/1",
+      "line": 0,
+      "width": 184,
+      "text": "Dans le monde où vivent les"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/118/1",
+      "line": 1,
+      "width": 194,
+      "text": "géants divins, le passé est un"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/120/1",
+      "line": 0,
+      "width": 184,
+      "text": "Une légende liée au « dieu »"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/124/1",
+      "line": 0,
+      "width": 189,
+      "text": "(... Quel type. Finalement, je"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/124/1",
+      "line": 1,
+      "width": 170,
+      "text": "ne lui fais pas confiance.)"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/126/1",
+      "line": 0,
+      "width": 176,
+      "text": "Donc, il n’y a qu’à abattre"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/3/1",
+      "line": 2,
+      "width": 175,
+      "text": "vivaient un peuple guerrier"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/4/1",
+      "line": 0,
+      "width": 181,
+      "text": "<FF11>Le peuple d’Ifrit a relevé le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/4/1",
+      "line": 1,
+      "width": 176,
+      "text": "défi du géant réveillé et a"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/4/1",
+      "line": 2,
+      "width": 190,
+      "text": "consumé la flamme de sa vie."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/4/1",
+      "line": 3,
+      "width": 194,
+      "text": "Les braises restantes ont été"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/4/1",
+      "line": 4,
+      "width": 184,
+      "text": "confiées au chef de la tribu"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/6/1",
+      "line": 0,
+      "width": 181,
+      "text": "Le sauvetage des habitants"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/6/1",
+      "line": 1,
+      "width": 188,
+      "text": "de la zone inférieure n’a pas"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/6/1",
+      "line": 3,
+      "width": 163,
+      "text": "Malheureusement, ils sont"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/7/1",
+      "line": 0,
+      "width": 169,
+      "text": "Je vois. Merci pour votre"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/10/1",
+      "line": 0,
+      "width": 169,
+      "text": "Qu’est-ce que tu dises !?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/11/1",
+      "line": 0,
+      "width": 185,
+      "text": "Le peuple fier d’Ifrit ne fuit"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/14/1",
+      "line": 1,
+      "width": 185,
+      "text": "pouvons pas reculer, même à"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/15/1",
+      "line": 0,
+      "width": 181,
+      "text": "Toutes les troupes ! Prenez"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/15/1",
+      "line": 1,
+      "width": 178,
+      "text": "la tête des civils et lancez"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/16/1",
+      "line": 0,
+      "width": 168,
+      "text": "Bien ! On va gagner ! Ne"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/16/1",
+      "line": 1,
+      "width": 193,
+      "text": "vous découragez pas, même si"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6da9/21/1",
+      "line": 0,
+      "width": 174,
+      "text": "Salut, général des vaincus."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6da9/23/1",
+      "line": 0,
+      "width": 189,
+      "text": "Alors, qu’est-ce que tu veux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6da9/28/1",
+      "line": 0,
+      "width": 175,
+      "text": "Regarde. La chaleur arrive"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6da9/29/1",
+      "line": 0,
+      "width": 183,
+      "text": "C’est trop chaud. Il faut se"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6da9/29/1",
+      "line": 1,
+      "width": 176,
+      "text": "calmer un peu, sinon ça va"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6da9/31/1",
+      "line": 0,
+      "width": 192,
+      "text": "Si on va jusqu’à là, on verra"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6daa/34/1",
+      "line": 1,
+      "width": 194,
+      "text": "d’Ifrit vivaient dans une telle"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6daa/35/1",
+      "line": 0,
+      "width": 186,
+      "text": "Vivre sur une terre calcinée"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6daa/36/1",
+      "line": 0,
+      "width": 188,
+      "text": "Je vais sûrement être grillée"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6daa/36/1",
+      "line": 1,
+      "width": 188,
+      "text": "avant d’atteindre le géant..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6daa/37/1",
+      "line": 0,
+      "width": 187,
+      "text": "Les ressources sont rares et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6daa/38/1",
+      "line": 0,
+      "width": 167,
+      "text": "Et toi, qu’en penses-tu ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6daa/39/1",
+      "line": 0,
+      "width": 189,
+      "text": "Mais le peuple d’Ifrit, fier et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6daa/39/1",
+      "line": 1,
+      "width": 162,
+      "text": "courageux, n’a pas fui le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6daa/41/1",
+      "line": 0,
+      "width": 166,
+      "text": "......Ah, non. Il semble qu’il"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6daa/41/1",
+      "line": 1,
+      "width": 185,
+      "text": "soit resté seul. L’un de ceux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6dab/163/1",
+      "line": 1,
+      "width": 174,
+      "text": "<FF11>Face à Ifrit <FF17>Portail<FF11>Avance"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7191/43/1",
+      "line": 0,
+      "width": 192,
+      "text": "...... Qu’est-ce qui t’arrive ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7191/44/1",
+      "line": 0,
+      "width": 183,
+      "text": "...... Être le seul à survivre,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7191/44/1",
+      "line": 1,
+      "width": 191,
+      "text": "quelle sensation doit-ce être."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7191/45/1",
+      "line": 2,
+      "width": 177,
+      "text": "cette personne reste seule."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7191/46/1",
+      "line": 0,
+      "width": 177,
+      "text": "Au moins, si on était morts"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7191/46/1",
+      "line": 1,
+      "width": 183,
+      "text": "ensemble, ça aurait été plus"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7191/47/1",
+      "line": 0,
+      "width": 176,
+      "text": "Comment peux-tu dire ça !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7191/48/1",
+      "line": 0,
+      "width": 172,
+      "text": "Sois réaliste. Que peut-on"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7191/49/1",
+      "line": 0,
+      "width": 178,
+      "text": "Eh, qu’est-ce que tu fais !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7191/50/1",
+      "line": 0,
+      "width": 193,
+      "text": "Impossible de contre-attaquer"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7191/50/1",
+      "line": 1,
+      "width": 179,
+      "text": "d’ici ! Tenez jusqu’à ce que"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7192/52/1",
+      "line": 0,
+      "width": 190,
+      "text": "Hah ! Pas question ! Fuir, tu"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7192/52/1",
+      "line": 1,
+      "width": 181,
+      "text": "dis ? Et la fierté du peuple"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7192/53/1",
+      "line": 0,
+      "width": 190,
+      "text": "Mourir comme un chien est la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7192/53/1",
+      "line": 1,
+      "width": 174,
+      "text": "plus grande honte ! Il faut"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7192/55/1",
+      "line": 0,
+      "width": 193,
+      "text": "Vous tous !! Vous voulez que"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7192/55/1",
+      "line": 1,
+      "width": 167,
+      "text": "je sois le seul à survivre,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7192/56/1",
+      "line": 0,
+      "width": 179,
+      "text": "Tenez bon ici ! Tant que le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7192/58/1",
+      "line": 0,
+      "width": 178,
+      "text": "L’assaut est à mort ! Ifrit,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7579/62/1",
+      "line": 0,
+      "width": 171,
+      "text": "Je vais tout brûler. Tout,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7579/63/1",
+      "line": 0,
+      "width": 188,
+      "text": "Ce type-là... c’est possible ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7579/64/1",
+      "line": 0,
+      "width": 163,
+      "text": "Alors, où est son cœur ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7579/65/1",
+      "line": 0,
+      "width": 193,
+      "text": "L’armure de la poitrine semble"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7579/65/1",
+      "line": 1,
+      "width": 186,
+      "text": "épaisse. Ce n’est pas là, non"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7579/66/1",
+      "line": 0,
+      "width": 187,
+      "text": "Je n’y comprends rien... Mais"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7579/67/1",
+      "line": 0,
+      "width": 188,
+      "text": "Il n’y a personne qui connaît"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7579/68/1",
+      "line": 0,
+      "width": 190,
+      "text": "Même ainsi, il faut tenter de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f757a/70/1",
+      "line": 0,
+      "width": 173,
+      "text": "Mais qu’est-ce que c’est !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f757a/70/1",
+      "line": 1,
+      "width": 194,
+      "text": "De plus, il n’y a pas de cœur,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f757a/70/1",
+      "line": 2,
+      "width": 189,
+      "text": "on a juste fini par le fâcher"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f757a/71/1",
+      "line": 0,
+      "width": 166,
+      "text": "C’est un type corse ! Eh,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f757a/71/1",
+      "line": 1,
+      "width": 172,
+      "text": "vieux, que doit-on faire ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f757a/72/1",
+      "line": 0,
+      "width": 178,
+      "text": "Calme-toi. Si on s’approche"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f757a/72/1",
+      "line": 1,
+      "width": 189,
+      "text": "sans précaution, on risque de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f757a/74/1",
+      "line": 0,
+      "width": 181,
+      "text": "Tu abandonnes ? Laisse-moi"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f757a/75/1",
+      "line": 0,
+      "width": 183,
+      "text": "Si tu traînes, les dégâts ne"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f757a/75/1",
+      "line": 1,
+      "width": 189,
+      "text": "feront que s’étendre ! Tu ne"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f757a/75/1",
+      "line": 2,
+      "width": 171,
+      "text": "peux rien faire, c’est ça !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f757a/77/1",
+      "line": 0,
+      "width": 186,
+      "text": "Merde... ! Est-ce qu’on peut"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f757b/165/1",
+      "line": 1,
+      "width": 164,
+      "text": "<FF11>Ifrit <FF17>Armure thoracique<FF11>et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/79/1",
+      "line": 0,
+      "width": 163,
+      "text": "Espèce, qu’est-ce que tu"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/80/1",
+      "line": 0,
+      "width": 174,
+      "text": "Tu es un survivant d’Ifrit,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/84/1",
+      "line": 1,
+      "width": 173,
+      "text": "compagnons, prêt à mourir,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/85/1",
+      "line": 0,
+      "width": 180,
+      "text": "Ce n’est pas une discussion."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/89/1",
+      "line": 0,
+      "width": 161,
+      "text": "Hahahaha ! C’est drôle !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/90/1",
+      "line": 0,
+      "width": 182,
+      "text": "D’accord, je te prêterai ma"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/90/1",
+      "line": 1,
+      "width": 195,
+      "text": "force. Mais j’ai une condition."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/94/1",
+      "line": 0,
+      "width": 186,
+      "text": "« Je suis capable de tout »,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/96/1",
+      "line": 0,
+      "width": 182,
+      "text": "Hé ! Juste des paroles, hein"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/97/1",
+      "line": 0,
+      "width": 193,
+      "text": "Dans ce cas, c’est annulé. Je"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/100/1",
+      "line": 0,
+      "width": 182,
+      "text": "Tu flânes, toi ! Tu as de la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/104/1",
+      "line": 0,
+      "width": 182,
+      "text": "C’est vraiment désespérant,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/104/1",
+      "line": 2,
+      "width": 161,
+      "text": "peut-être le point faible"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7962/109/1",
+      "line": 2,
+      "width": 183,
+      "text": "d’habitation, n’est-ce pas ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7962/110/1",
+      "line": 0,
+      "width": 162,
+      "text": "Si personne n’y retourne,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7962/110/1",
+      "line": 2,
+      "width": 189,
+      "text": "dorment que les souvenirs. Ils"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7962/110/1",
+      "line": 3,
+      "width": 184,
+      "text": "veulent probablement couper"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7962/112/1",
+      "line": 0,
+      "width": 187,
+      "text": "...Attends ! Ce jeune homme,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7962/112/1",
+      "line": 1,
+      "width": 183,
+      "text": "Aslan, ne semble pas être là"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7962/113/1",
+      "line": 0,
+      "width": 171,
+      "text": "...Il n’est pas là ! Il a filé,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7962/114/1",
+      "line": 0,
+      "width": 195,
+      "text": "Il n’était pas de la partie dès"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7962/114/1",
+      "line": 1,
+      "width": 187,
+      "text": "le départ. Ne t’en préoccupe"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7962/115/1",
+      "line": 0,
+      "width": 177,
+      "text": "Ils cherchaient peut-être à"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7963/166/1",
+      "line": 1,
+      "width": 181,
+      "text": "<FF11>Ifrit <FF17>Boucle du dos<FF11>Vise ça !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d49/118/1",
+      "line": 0,
+      "width": 169,
+      "text": "Tch... Finalement, on a dû"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d49/118/1",
+      "line": 1,
+      "width": 162,
+      "text": "recourir à leur puissance."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d49/120/1",
+      "line": 0,
+      "width": 193,
+      "text": "Cette vie... n’a aucun sens si"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d49/123/1",
+      "line": 0,
+      "width": 194,
+      "text": "On a transpiré jusqu’au bout,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d49/125/1",
+      "line": 0,
+      "width": 174,
+      "text": "Il faut viser là-bas, non ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d49/126/1",
+      "line": 1,
+      "width": 180,
+      "text": "force. Pas avant, ni après."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/132/1",
+      "line": 0,
+      "width": 193,
+      "text": "Arrête, idiot ! Tu ne vas pas"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/133/1",
+      "line": 0,
+      "width": 168,
+      "text": "Ce sont les flammes de la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/133/1",
+      "line": 1,
+      "width": 174,
+      "text": "vengeance, n’est-ce pas ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/134/1",
+      "line": 0,
+      "width": 185,
+      "text": "La victoire du peuple d’Ifrit."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/135/1",
+      "line": 0,
+      "width": 173,
+      "text": "Ne dis pas n’importe quoi !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/135/1",
+      "line": 1,
+      "width": 184,
+      "text": "Tu n’as pas gagné tout seul"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/137/1",
+      "line": 0,
+      "width": 163,
+      "text": "Si je meurs ici, c’est une"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/140/1",
+      "line": 1,
+      "width": 191,
+      "text": "est-ce que je peux continuer"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/140/1",
+      "line": 2,
+      "width": 176,
+      "text": "à vivre, moi qui ai survécu"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/140/1",
+      "line": 3,
+      "width": 191,
+      "text": "en sacrifiant mes compagnons"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/141/1",
+      "line": 0,
+      "width": 189,
+      "text": "Si tu considères que c’est un"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/142/1",
+      "line": 0,
+      "width": 180,
+      "text": "Qu’est-ce que tu peux bien"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/143/1",
+      "line": 0,
+      "width": 194,
+      "text": "Moi, je continue à combattre."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/143/1",
+      "line": 1,
+      "width": 171,
+      "text": "Peu importe ce qui arrive."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/144/1",
+      "line": 0,
+      "width": 194,
+      "text": "En sacrifiant tes compagnons,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/148/1",
+      "line": 0,
+      "width": 172,
+      "text": "...Tch ! Si je me fais tuer"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/148/1",
+      "line": 1,
+      "width": 164,
+      "text": "ici, je serais vraiment un"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/150/1",
+      "line": 0,
+      "width": 166,
+      "text": "...Je te le confie. Ma vie"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/154/1",
+      "line": 0,
+      "width": 187,
+      "text": "Pardon... C’est bon, tout va"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/155/1",
+      "line": 0,
+      "width": 183,
+      "text": "Arrête tes bêtises ! Tu vas"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/156/1",
+      "line": 0,
+      "width": 175,
+      "text": "Je ne peux pas perdre mes"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/157/1",
+      "line": 0,
+      "width": 192,
+      "text": "...Alors cherchons aussi Aslan."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/158/1",
+      "line": 0,
+      "width": 169,
+      "text": "Qu’est-ce que tu dises !?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/159/1",
+      "line": 1,
+      "width": 189,
+      "text": "complotes, je ne peux pas te"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eac01/3/1",
+      "line": 0,
+      "width": 166,
+      "text": "<FF11>« purgatoire » Le gardien"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eac01/3/1",
+      "line": 1,
+      "width": 174,
+      "text": "Gilgamesh ... Celui qui brise"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eac01/3/1",
+      "line": 2,
+      "width": 192,
+      "text": "les règles ne peut échapper à"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eac01/4/1",
+      "line": 0,
+      "width": 189,
+      "text": "<FF11>La folie qui hante la lame du"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eac01/4/1",
+      "line": 1,
+      "width": 171,
+      "text": "jugement fait trembler les"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eac01/4/1",
+      "line": 2,
+      "width": 182,
+      "text": "gens ; même pendant le long"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eafe9/10/1",
+      "line": 0,
+      "width": 191,
+      "text": "Là-bas ! Sur le dos du géant"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eafe9/11/1",
+      "line": 0,
+      "width": 194,
+      "text": "Ne me dites pas que ce jeune"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eafe9/11/1",
+      "line": 1,
+      "width": 195,
+      "text": "homme a affronté Gilgamesh..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eafe9/12/1",
+      "line": 0,
+      "width": 190,
+      "text": "Espèce de lâche ! Tu nous as"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eafe9/13/1",
+      "line": 0,
+      "width": 186,
+      "text": "Ne sois pas trop curieux. Un"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eafe9/13/1",
+      "line": 1,
+      "width": 189,
+      "text": "humain ne peut pas contrôler"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eafe9/14/1",
+      "line": 0,
+      "width": 192,
+      "text": "Tais-toi ! Je vais te balayer"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eafe9/16/1",
+      "line": 0,
+      "width": 179,
+      "text": "Tu veux prêter l’oreille aux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eafe9/20/1",
+      "line": 0,
+      "width": 189,
+      "text": "Il suffit de vaincre le géant,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eafe9/20/1",
+      "line": 1,
+      "width": 165,
+      "text": "non ? De toute façon, le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eafe9/20/1",
+      "line": 2,
+      "width": 172,
+      "text": "cœur est dans sa poitrine."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eafea/24/1",
+      "line": 0,
+      "width": 164,
+      "text": "Comment ? Son cœur est"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eafea/26/1",
+      "line": 0,
+      "width": 171,
+      "text": "Merde... Qu’est-ce que tu"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eafeb/123/1",
+      "line": 1,
+      "width": 188,
+      "text": "<FF11>Le cœur de Gilgamesh<FF17>dans sa"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/29/1",
+      "line": 0,
+      "width": 182,
+      "text": "Qu’est-ce que ça veut dire"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/31/1",
+      "line": 0,
+      "width": 169,
+      "text": "Un géant... possédant une"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/31/1",
+      "line": 1,
+      "width": 195,
+      "text": "puissance trop grande pour se"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/31/1",
+      "line": 2,
+      "width": 193,
+      "text": "maîtriser. C’est le gardien du"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/32/1",
+      "line": 0,
+      "width": 190,
+      "text": "... Et cet »purgatoire», c’est"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/33/1",
+      "line": 0,
+      "width": 167,
+      "text": "« L’purgatoire », c’est ce"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/33/1",
+      "line": 1,
+      "width": 189,
+      "text": "monde. Vivre ou mourir, tout"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/33/1",
+      "line": 2,
+      "width": 192,
+      "text": "est soumis au jugement des «"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/34/1",
+      "line": 1,
+      "width": 170,
+      "text": "géant. Il n’a d’autre choix"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/34/1",
+      "line": 2,
+      "width": 167,
+      "text": "que de vivre sur son dos,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/35/1",
+      "line": 0,
+      "width": 195,
+      "text": "C’est-à-dire... Fuir est inutile"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/35/1",
+      "line": 1,
+      "width": 177,
+      "text": "? Et tous ceux qui se sont"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/36/1",
+      "line": 1,
+      "width": 181,
+      "text": "continue, l’humanité ne peut"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/39/1",
+      "line": 0,
+      "width": 164,
+      "text": "Peut-on sauver le monde"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/39/1",
+      "line": 1,
+      "width": 180,
+      "text": "sans secourir un seul allié ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d2/42/1",
+      "line": 0,
+      "width": 177,
+      "text": "Il n’y a aucun moyen de les"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d2/44/1",
+      "line": 0,
+      "width": 183,
+      "text": "Mais sans cette volonté, on"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d2/44/1",
+      "line": 1,
+      "width": 187,
+      "text": "ne peut pas bouger non plus."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d2/47/1",
+      "line": 0,
+      "width": 185,
+      "text": "Hm. Un simple géant, est-ce"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d2/47/1",
+      "line": 1,
+      "width": 162,
+      "text": "que je peux le vaincre ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d2/48/1",
+      "line": 0,
+      "width": 166,
+      "text": "...C’est vrai. Personne ne"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d2/49/1",
+      "line": 1,
+      "width": 169,
+      "text": "compagnons. Prête-moi ta"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d3/124/1",
+      "line": 1,
+      "width": 164,
+      "text": "<FF11>L’attaque de Gilgamesh <FF17>5"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb81d/55/1",
+      "line": 0,
+      "width": 184,
+      "text": "Qu’est-ce que c’est, tout à"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb81d/56/1",
+      "line": 0,
+      "width": 191,
+      "text": "Certains disent que c’est une"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb81d/56/1",
+      "line": 1,
+      "width": 161,
+      "text": "force maudie, capable de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb81d/57/1",
+      "line": 0,
+      "width": 161,
+      "text": "Mais grâce à ce pouvoir,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb81d/58/1",
+      "line": 0,
+      "width": 187,
+      "text": "Je veux rendre ce pouvoir à"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb81d/60/1",
+      "line": 0,
+      "width": 187,
+      "text": "<FF11>Mais je peux faire de toi un"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb9ad/63/1",
+      "line": 2,
+      "width": 192,
+      "text": "l’occasion où il recule pour te"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb9ad/66/1",
+      "line": 0,
+      "width": 164,
+      "text": "Ça va. Laisse-moi faire !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eba13/125/1",
+      "line": 1,
+      "width": 174,
+      "text": "<FF11>Gilgamesh<FF17>le Float<FF11>jusqu’à ce"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eba77/126/1",
+      "line": 1,
+      "width": 190,
+      "text": "<FF11>Le cœur de Gilgamesh<FF17>le dos<FF11>et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebad9/72/1",
+      "line": 0,
+      "width": 171,
+      "text": "Pourquoi as-tu agi de ton"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebad9/73/1",
+      "line": 0,
+      "width": 183,
+      "text": "Peu importe le danger, si tu"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebad9/73/1",
+      "line": 1,
+      "width": 165,
+      "text": "veux aider Aslan, il n’y a"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebad9/74/1",
+      "line": 0,
+      "width": 186,
+      "text": "Face au géant, douter d’une"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebad9/77/1",
+      "line": 0,
+      "width": 192,
+      "text": "Tes souvenirs sont revenus ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebad9/78/1",
+      "line": 0,
+      "width": 195,
+      "text": "Tu as du mal face au gardien"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebad9/79/1",
+      "line": 0,
+      "width": 173,
+      "text": "C’est normal... Avec cette"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebad9/79/1",
+      "line": 1,
+      "width": 183,
+      "text": "arme, impossible de briser sa"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebba1/85/1",
+      "line": 0,
+      "width": 182,
+      "text": "......Gênants. Ce n’est pas à"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebba1/87/1",
+      "line": 1,
+      "width": 163,
+      "text": "blessez pas Aslan ! Visez"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebba2/89/1",
+      "line": 0,
+      "width": 185,
+      "text": "Arrête, Aslan ! Renvoye ton"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebba2/90/1",
+      "line": 0,
+      "width": 189,
+      "text": "Pourquoi hésites-tu ? Comme"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebba2/90/1",
+      "line": 1,
+      "width": 184,
+      "text": "le géant, si tu ne le bats, il"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebba2/91/1",
+      "line": 0,
+      "width": 179,
+      "text": "...... Nous sommes des alliés."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebba2/91/1",
+      "line": 1,
+      "width": 182,
+      "text": "Combattons ensemble contre"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebba2/94/1",
+      "line": 0,
+      "width": 180,
+      "text": "Ce n’est pas toi qui hérites"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebba3/127/1",
+      "line": 1,
+      "width": 193,
+      "text": "<FF11>Sans vaincre Aslan, Gilgamesh"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf89/96/1",
+      "line": 0,
+      "width": 182,
+      "text": "L’art de l’invocation, hein ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf89/98/1",
+      "line": 0,
+      "width": 179,
+      "text": "Misérable...... Tu commandes"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/103/1",
+      "line": 0,
+      "width": 176,
+      "text": "......Pourquoi est-ce que ce"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/103/1",
+      "line": 1,
+      "width": 163,
+      "text": "type-là maîtrise l’art de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/104/1",
+      "line": 2,
+      "width": 191,
+      "text": "s’associer à un simple géant !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/104/1",
+      "line": 3,
+      "width": 167,
+      "text": "Ce type, qui est-il donc !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/105/1",
+      "line": 0,
+      "width": 162,
+      "text": "Le conflit transforme les"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/105/1",
+      "line": 1,
+      "width": 163,
+      "text": "hommes. La peur peut les"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/107/1",
+      "line": 0,
+      "width": 192,
+      "text": "Est-ce que crier va résoudre"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/108/1",
+      "line": 1,
+      "width": 162,
+      "text": "existaient autrefois dans"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/110/1",
+      "line": 0,
+      "width": 194,
+      "text": "Lâche tes illusions. Deviens un"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/111/1",
+      "line": 0,
+      "width": 182,
+      "text": "...... Je le sais. Mais moi, je"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/112/1",
+      "line": 0,
+      "width": 194,
+      "text": "...... prisonnier du destin de la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/113/1",
+      "line": 0,
+      "width": 171,
+      "text": "Maintenant que le Gardien"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/114/1",
+      "line": 0,
+      "width": 161,
+      "text": "Il faut abattre Bahamut"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/114/1",
+      "line": 1,
+      "width": 163,
+      "text": "avant que tout le monde"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/115/1",
+      "line": 0,
+      "width": 164,
+      "text": "Maudit soit ! Tout est si"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/116/1",
+      "line": 0,
+      "width": 175,
+      "text": "...... La prêtresse de Shiva"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/116/1",
+      "line": 1,
+      "width": 192,
+      "text": "sait peut-être quelque chose."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/117/1",
+      "line": 0,
+      "width": 186,
+      "text": "La prêtresse de Shiva, c’est"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/118/1",
+      "line": 1,
+      "width": 194,
+      "text": "C’est à toi de décider si tu y"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/120/1",
+      "line": 0,
+      "width": 183,
+      "text": "Le pays natal ... Un endroit"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/120/1",
+      "line": 1,
+      "width": 184,
+      "text": "où l’on ne veut pas revenir."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dee41/3/1",
+      "line": 0,
+      "width": 190,
+      "text": "<FF11>La Reine des Glaces Shiva ..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dee41/3/1",
+      "line": 2,
+      "width": 191,
+      "text": "envoûtantes, elle enivre ceux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dee41/4/1",
+      "line": 0,
+      "width": 187,
+      "text": "<FF11>Lentement, on se laisse geler"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dee41/4/1",
+      "line": 2,
+      "width": 173,
+      "text": "rendre compte, et les gens"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dee41/4/1",
+      "line": 3,
+      "width": 167,
+      "text": "ont continué à vénérer le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/7/1",
+      "line": 0,
+      "width": 179,
+      "text": "Un géant drapé de mystère"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/7/1",
+      "line": 1,
+      "width": 179,
+      "text": "argenté... C’est encore plus"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/7/1",
+      "line": 2,
+      "width": 167,
+      "text": "impressionnant qu’on ne le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/8/1",
+      "line": 0,
+      "width": 195,
+      "text": "Mais un peu effrayant, non ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/8/1",
+      "line": 1,
+      "width": 164,
+      "text": "On a l’air d’être aspiré..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/9/1",
+      "line": 0,
+      "width": 163,
+      "text": "Gamin, fais attention. Le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/9/1",
+      "line": 1,
+      "width": 190,
+      "text": "géant pourrait te posséder ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/13/1",
+      "line": 0,
+      "width": 168,
+      "text": "Qu’est-ce que c’est ? La"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/13/1",
+      "line": 1,
+      "width": 194,
+      "text": "parole du géant ? Shiva peut"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/14/1",
+      "line": 0,
+      "width": 188,
+      "text": "Des êtres dotés d’un pouvoir"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/14/1",
+      "line": 1,
+      "width": 181,
+      "text": "spécial prêtent leur voix au"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/15/1",
+      "line": 2,
+      "width": 194,
+      "text": "avec Shiva ! Il faut les aider"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/16/1",
+      "line": 2,
+      "width": 182,
+      "text": "maudit, tout comme l’art de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/16/1",
+      "line": 3,
+      "width": 161,
+      "text": "l’invocation du capitaine."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/17/1",
+      "line": 1,
+      "width": 173,
+      "text": "pouvoir maudit ! C’est pas"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df22a/24/1",
+      "line": 0,
+      "width": 171,
+      "text": "Tch ! Le cœur n’était pas"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df22a/25/1",
+      "line": 0,
+      "width": 165,
+      "text": "Les mouvements de Shiva"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df22a/25/1",
+      "line": 1,
+      "width": 193,
+      "text": "sont lents. La bénédiction des"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df22a/26/1",
+      "line": 0,
+      "width": 175,
+      "text": "Si c’est la même force que"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df22a/26/1",
+      "line": 1,
+      "width": 171,
+      "text": "l’invocation, les prêtresses"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df22a/26/1",
+      "line": 2,
+      "width": 168,
+      "text": "doivent épuiser leur force"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df22a/26/1",
+      "line": 3,
+      "width": 162,
+      "text": "vitale et leur endurance."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df22a/27/1",
+      "line": 0,
+      "width": 164,
+      "text": "Elles brûlent les dernières"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df22a/28/1",
+      "line": 0,
+      "width": 191,
+      "text": "Pourquoi ne m’avez-vous pas"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df22a/30/1",
+      "line": 0,
+      "width": 168,
+      "text": "S’ils acceptent celui qui a"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df611/33/1",
+      "line": 0,
+      "width": 180,
+      "text": "Qu’est-ce que c’est que de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df611/33/1",
+      "line": 1,
+      "width": 190,
+      "text": "jeter sa patrie à la poubelle."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df611/34/1",
+      "line": 0,
+      "width": 163,
+      "text": "Je voulais juste voyager"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df611/34/1",
+      "line": 1,
+      "width": 195,
+      "text": "librement. Une patrie asservie"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df611/34/1",
+      "line": 2,
+      "width": 177,
+      "text": "par des coutumes absurdes,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df611/35/1",
+      "line": 0,
+      "width": 187,
+      "text": "Attends, arrête ! Ne dis pas"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df611/36/1",
+      "line": 0,
+      "width": 190,
+      "text": "N’attends pas d’être accueilli"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df611/36/1",
+      "line": 1,
+      "width": 174,
+      "text": "à bras ouverts ? Même en"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df611/36/1",
+      "line": 2,
+      "width": 177,
+      "text": "sauvant la prêtresse, si tu"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df611/36/1",
+      "line": 3,
+      "width": 189,
+      "text": "bats Shiva, tu seras l’ennemi"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df611/37/1",
+      "line": 0,
+      "width": 181,
+      "text": "C’est désagréable. Le géant"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df611/39/1",
+      "line": 0,
+      "width": 182,
+      "text": "L’homme se laisse facilement"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df611/39/1",
+      "line": 1,
+      "width": 181,
+      "text": "captiver et perd de vue ce"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df611/41/1",
+      "line": 0,
+      "width": 166,
+      "text": "Alors, nous les sauverons."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df611/43/1",
+      "line": 1,
+      "width": 190,
+      "text": "attaques, abats l’éventail de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df612/45/1",
+      "line": 0,
+      "width": 193,
+      "text": "Même une force maudite peut"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df612/45/1",
+      "line": 1,
+      "width": 195,
+      "text": "sauver quelqu’un, peu importe."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df612/46/1",
+      "line": 0,
+      "width": 167,
+      "text": "Les prêtresses doivent en"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df612/46/1",
+      "line": 1,
+      "width": 179,
+      "text": "être fières aussi. Elles sont"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df612/49/1",
+      "line": 0,
+      "width": 168,
+      "text": "On ne change pas... C’est"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df613/155/1",
+      "line": 1,
+      "width": 190,
+      "text": "<FF11>L’éventail de Shiva<FF17>éventail<FF11>et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df9f9/52/1",
+      "line": 0,
+      "width": 171,
+      "text": "Ton acolyte est comme ça"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df9f9/53/1",
+      "line": 0,
+      "width": 173,
+      "text": "J’ai vu plein de pays, mais"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df9f9/53/1",
+      "line": 1,
+      "width": 174,
+      "text": "jamais un type aussi droit."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df9f9/54/1",
+      "line": 0,
+      "width": 163,
+      "text": "Depuis gosse, il vise tout"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df9f9/56/1",
+      "line": 0,
+      "width": 175,
+      "text": "Mais je ne peux pas croire"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df9f9/57/1",
+      "line": 0,
+      "width": 180,
+      "text": "Tu hésites, hein. Toi aussi..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfa5d/60/1",
+      "line": 0,
+      "width": 161,
+      "text": "Si ma force peut sauver"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfa5d/61/1",
+      "line": 0,
+      "width": 167,
+      "text": "Je déteste ça ! Le géant"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfa5d/62/1",
+      "line": 0,
+      "width": 188,
+      "text": "Partons ensemble, Shikine. Je"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfa5d/62/1",
+      "line": 1,
+      "width": 163,
+      "text": "veux te rendre heureuse."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfa5d/63/1",
+      "line": 0,
+      "width": 168,
+      "text": "......Merci. Avec ces mots,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfa5d/64/1",
+      "line": 0,
+      "width": 166,
+      "text": "Je vous aimerai toujours."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfbed/68/1",
+      "line": 0,
+      "width": 184,
+      "text": "Moi, j’ai fui. J’ai décidé que"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfbed/68/1",
+      "line": 1,
+      "width": 195,
+      "text": "je ne pouvais pas changer les"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfbed/69/1",
+      "line": 0,
+      "width": 172,
+      "text": "......C’est important, non ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfbed/71/1",
+      "line": 0,
+      "width": 188,
+      "text": "Il faut détruire le cœur pour"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfbed/71/1",
+      "line": 1,
+      "width": 185,
+      "text": "avoir une chance de gagner,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfbed/72/1",
+      "line": 0,
+      "width": 163,
+      "text": "Alors, c’est simple. On lui"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfbed/72/1",
+      "line": 1,
+      "width": 184,
+      "text": "arrache sa protection et on"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfbee/76/1",
+      "line": 0,
+      "width": 182,
+      "text": "Garde à tes côtés ceux que"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfbee/76/1",
+      "line": 1,
+      "width": 178,
+      "text": "tu veux protéger. Même un"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfbee/77/1",
+      "line": 0,
+      "width": 175,
+      "text": "L’amour n’a pas de délai. Il"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfbee/78/1",
+      "line": 0,
+      "width": 175,
+      "text": "......Un gamin qui donne des"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfbee/79/1",
+      "line": 0,
+      "width": 178,
+      "text": "Tu as plus d’expérience que"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfbee/80/1",
+      "line": 0,
+      "width": 190,
+      "text": "On va changer le monde, non"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde1/84/1",
+      "line": 0,
+      "width": 162,
+      "text": "Laisse passer, Aslan. J’ai"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde1/85/1",
+      "line": 0,
+      "width": 194,
+      "text": "...... Repliez-vous. Je ne peux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde1/85/1",
+      "line": 1,
+      "width": 166,
+      "text": "pas vous livrer la vérité."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde1/86/1",
+      "line": 0,
+      "width": 195,
+      "text": "Arrête de dire des choses que"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde1/90/1",
+      "line": 0,
+      "width": 172,
+      "text": "Bon œil. Tu me ressembles."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde1/90/1",
+      "line": 1,
+      "width": 190,
+      "text": "Mais...... je n’ai aucun doute."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde1/91/1",
+      "line": 0,
+      "width": 165,
+      "text": "Arrêtez ! Tous les deux !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde1/93/1",
+      "line": 0,
+      "width": 164,
+      "text": "C’est pareil pour toi. Il a"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde1/94/1",
+      "line": 1,
+      "width": 170,
+      "text": "compagnons, arrête-les de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde4/97/1",
+      "line": 0,
+      "width": 180,
+      "text": "Peu importe à quel point on"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde4/98/1",
+      "line": 0,
+      "width": 182,
+      "text": "Il n’y a pas de destin. Je le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde4/99/1",
+      "line": 0,
+      "width": 179,
+      "text": "Peut-on te faire confiance"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde4/101/1",
+      "line": 0,
+      "width": 162,
+      "text": "Ah, d’accord. Mais ça ne"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde4/101/1",
+      "line": 1,
+      "width": 164,
+      "text": "nous arrêtera pas, non ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde4/102/1",
+      "line": 1,
+      "width": 164,
+      "text": "suivre ce qu’on appelle le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde4/102/1",
+      "line": 2,
+      "width": 191,
+      "text": "destin, on n’aurait pas besoin"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde4/102/1",
+      "line": 3,
+      "width": 178,
+      "text": "de faire autant de bêtises."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde4/103/1",
+      "line": 0,
+      "width": 173,
+      "text": "C’est peut-être le cas......"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde4/104/1",
+      "line": 1,
+      "width": 195,
+      "text": "Accepte la vérité qui ne peut"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01c9/109/1",
+      "line": 0,
+      "width": 194,
+      "text": "Qu’est-ce que...... c’est...... ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01c9/109/1",
+      "line": 1,
+      "width": 168,
+      "text": "Tant de gens pris dans la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01c9/111/1",
+      "line": 0,
+      "width": 177,
+      "text": "Un pilier humain... ! Non... !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01c9/112/1",
+      "line": 1,
+      "width": 168,
+      "text": "prêtresse .... Le destin de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01c9/112/1",
+      "line": 2,
+      "width": 161,
+      "text": "ceux qui s’accrochent au"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01c9/115/1",
+      "line": 0,
+      "width": 162,
+      "text": "Quelle sottise... et quelle"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01c9/115/1",
+      "line": 1,
+      "width": 182,
+      "text": "pitié. Même en résistant, ce"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01c9/115/1",
+      "line": 2,
+      "width": 190,
+      "text": "ne serait que gaspiller sa vie"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01c9/116/1",
+      "line": 0,
+      "width": 161,
+      "text": "Non ! Les prêtresses ont"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01c9/116/1",
+      "line": 1,
+      "width": 177,
+      "text": "protégé le peuple de Shiva."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01c9/117/1",
+      "line": 0,
+      "width": 194,
+      "text": "Vous ne pouvez pas accepter"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01c9/119/1",
+      "line": 0,
+      "width": 166,
+      "text": "Périr avec Shiva. Je suis"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01c9/119/1",
+      "line": 1,
+      "width": 162,
+      "text": "seul à pouvoir poursuivre"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01c9/121/1",
+      "line": 0,
+      "width": 194,
+      "text": "Si tu utilises l’invocation pour"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01c9/121/1",
+      "line": 1,
+      "width": 193,
+      "text": "blesser quelqu’un...... Aslan, je"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/131/1",
+      "line": 0,
+      "width": 176,
+      "text": "<FF11>Je l’ai rêvé maintes fois....<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/132/1",
+      "line": 0,
+      "width": 190,
+      "text": "<FF11>La couleur du crépuscule d’un"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/132/1",
+      "line": 1,
+      "width": 167,
+      "text": "pays lointain. Au-delà des"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/132/1",
+      "line": 2,
+      "width": 173,
+      "text": "nuages, pour l’éternité. Un"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/133/1",
+      "line": 0,
+      "width": 181,
+      "text": "<FF11>Avec vous, qui avez réalisé"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/133/1",
+      "line": 1,
+      "width": 171,
+      "text": "ce rêve, je passe le même"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/134/1",
+      "line": 0,
+      "width": 188,
+      "text": "<FF11>S’il vous plaît, n’oubliez pas."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/134/1",
+      "line": 1,
+      "width": 185,
+      "text": "J’étais à vos côtés. ...Et je"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/135/1",
+      "line": 0,
+      "width": 174,
+      "text": "<FF11>Je vous ai toujours aimée."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/137/1",
+      "line": 0,
+      "width": 177,
+      "text": "Je n’ai pas pu sauver... Je"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/141/1",
+      "line": 0,
+      "width": 170,
+      "text": "L’invocation n’est pas une"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/144/1",
+      "line": 0,
+      "width": 179,
+      "text": "Le pouvoir de l’invocation..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/145/1",
+      "line": 0,
+      "width": 195,
+      "text": "La vérité de l’invocation sera"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/145/1",
+      "line": 1,
+      "width": 185,
+      "text": "la voie vers Bahamut. C’est"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/145/1",
+      "line": 2,
+      "width": 161,
+      "text": "maintenant le moment de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/146/1",
+      "line": 1,
+      "width": 183,
+      "text": "L’art de l’invocation d’Aslan"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/148/1",
+      "line": 0,
+      "width": 162,
+      "text": "Il n’y a qu’un seul chemin"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/148/1",
+      "line": 2,
+      "width": 184,
+      "text": "Avançons, en nous appuyant"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/149/1",
+      "line": 0,
+      "width": 178,
+      "text": "<FF11>Le couloir scellé... Le destin"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/149/1",
+      "line": 2,
+      "width": 162,
+      "text": "prisonnier est le souvenir"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/149/1",
+      "line": 3,
+      "width": 181,
+      "text": "éternel .... La voie du salut"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/149/1",
+      "line": 4,
+      "width": 170,
+      "text": "est la lumière que le cœur"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3081/3/1",
+      "line": 0,
+      "width": 189,
+      "text": "<FF11>Cherche la vérité qui mène à"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3081/3/1",
+      "line": 1,
+      "width": 178,
+      "text": "Bahamut, et prends la voie"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3081/3/1",
+      "line": 2,
+      "width": 192,
+      "text": "de l’invocation pour te guider"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3081/4/1",
+      "line": 0,
+      "width": 185,
+      "text": "<FF11>Au bout de la voie sans fin,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3081/4/1",
+      "line": 1,
+      "width": 190,
+      "text": "attend la fin du mythe ... ou"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3469/7/1",
+      "line": 0,
+      "width": 178,
+      "text": "La vérité sommeille à la fin"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3469/7/1",
+      "line": 1,
+      "width": 194,
+      "text": "des temps. Si tu veux la voie"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3469/7/1",
+      "line": 3,
+      "width": 186,
+      "text": "cette épreuve et montre-le."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3469/11/1",
+      "line": 0,
+      "width": 195,
+      "text": "Un espace où l’histoire passée"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3469/11/1",
+      "line": 1,
+      "width": 176,
+      "text": "défile. ... Les fantômes des"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3469/12/1",
+      "line": 1,
+      "width": 166,
+      "text": "compte-t-il montrer dans"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3469/13/1",
+      "line": 0,
+      "width": 183,
+      "text": "La douleur... C’est bien réel,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3469/14/1",
+      "line": 0,
+      "width": 176,
+      "text": "Gigant... Nous avançons en"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3469/14/1",
+      "line": 1,
+      "width": 168,
+      "text": "nous confiant au guide de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3469/15/1",
+      "line": 0,
+      "width": 182,
+      "text": "À la fin des temps, quoi que"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3469/15/1",
+      "line": 1,
+      "width": 163,
+      "text": "ce soit qui nous attende,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3469/15/1",
+      "line": 2,
+      "width": 171,
+      "text": "nous combattrons jusqu’au"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3469/15/1",
+      "line": 3,
+      "width": 190,
+      "text": "bout sur la voie de la vérité"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d346a/22/1",
+      "line": 0,
+      "width": 186,
+      "text": "Mais... maintenant. Ensemble,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d346a/23/1",
+      "line": 0,
+      "width": 169,
+      "text": "Peu importe la douleur, je"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d346a/23/1",
+      "line": 1,
+      "width": 189,
+      "text": "peux penser à recommencer à"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d346a/23/1",
+      "line": 2,
+      "width": 184,
+      "text": "combattre. C’est pour ça ..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d346a/25/1",
+      "line": 1,
+      "width": 174,
+      "text": "dimension ? C’est vraiment"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d346a/26/1",
+      "line": 0,
+      "width": 194,
+      "text": "<FF11>Je veux rester avec toi pour"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d346a/26/1",
+      "line": 1,
+      "width": 174,
+      "text": "toujours. Juste être à tes"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d346a/27/1",
+      "line": 0,
+      "width": 186,
+      "text": "<FF11>Comme un soleil couchant qui"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d346a/27/1",
+      "line": 2,
+      "width": 179,
+      "text": "moment chaleureux et doux."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d346a/27/1",
+      "line": 3,
+      "width": 183,
+      "text": "...On finira par rentrer, non"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d346b/114/1",
+      "line": 1,
+      "width": 180,
+      "text": "<FF11>Abatte le Gigant des temps"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3851/29/1",
+      "line": 0,
+      "width": 195,
+      "text": "Depuis le commencement de ce"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3851/29/1",
+      "line": 1,
+      "width": 193,
+      "text": "monde, les combats contre les"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3851/29/1",
+      "line": 2,
+      "width": 164,
+      "text": "géants se sont répétés à"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3851/30/1",
+      "line": 0,
+      "width": 177,
+      "text": "Chaque fois, il y a eu ceux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3851/30/1",
+      "line": 1,
+      "width": 166,
+      "text": "qui ont relevé le défi des"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3851/31/1",
+      "line": 0,
+      "width": 180,
+      "text": "...Qu’est-ce qu’ils pensaient"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3851/32/1",
+      "line": 0,
+      "width": 162,
+      "text": "C’est sûr. Ils sont comme"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3851/33/1",
+      "line": 0,
+      "width": 162,
+      "text": "L’âme de la tribu Ifrit ..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3851/33/1",
+      "line": 2,
+      "width": 189,
+      "text": "brûlé maintes fois, l’esprit de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3851/33/1",
+      "line": 3,
+      "width": 176,
+      "text": "la guerre n’a jamais fléchi."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3851/34/1",
+      "line": 0,
+      "width": 164,
+      "text": "Fenrir, Ifrit ! Peu que tu"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3851/34/1",
+      "line": 1,
+      "width": 164,
+      "text": "sois, je te ferai dormir à"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3852/36/1",
+      "line": 0,
+      "width": 166,
+      "text": "Le cœur de ceux qui sont"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3852/36/1",
+      "line": 1,
+      "width": 188,
+      "text": "tombés ... Leur volonté, nous"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3852/37/1",
+      "line": 2,
+      "width": 182,
+      "text": "poursuivons, c’est la preuve"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3852/37/1",
+      "line": 3,
+      "width": 185,
+      "text": "de la vie. Le ...« sang » des"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3852/40/1",
+      "line": 0,
+      "width": 180,
+      "text": "<FF11>Devenir un héros et sauver"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3852/40/1",
+      "line": 1,
+      "width": 186,
+      "text": "les gens. La volonté que j’ai"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3852/41/1",
+      "line": 0,
+      "width": 182,
+      "text": "Je ne voulais pas changer..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3852/43/1",
+      "line": 0,
+      "width": 186,
+      "text": "Gigant, le sang des guerriers"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3852/43/1",
+      "line": 2,
+      "width": 172,
+      "text": "gravé dans un bras unique"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3852/44/1",
+      "line": 1,
+      "width": 184,
+      "text": "purgation close. La tristesse"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c39/47/1",
+      "line": 0,
+      "width": 179,
+      "text": "Après tout, c’est une fable"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c39/47/1",
+      "line": 1,
+      "width": 190,
+      "text": "vaine. La route vers l’avenir"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c39/47/1",
+      "line": 2,
+      "width": 192,
+      "text": "est un faux chemin. Avancer,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c39/47/1",
+      "line": 3,
+      "width": 194,
+      "text": "c’est revenir et recommencer."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c39/48/1",
+      "line": 1,
+      "width": 169,
+      "text": "Détourner le regard et se"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c39/51/1",
+      "line": 0,
+      "width": 177,
+      "text": "Je n’ai aucune intention de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c39/51/1",
+      "line": 1,
+      "width": 185,
+      "text": "me prêter aux caprices du «"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c39/53/1",
+      "line": 0,
+      "width": 169,
+      "text": "C’est une illusion du passé"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c39/53/1",
+      "line": 1,
+      "width": 181,
+      "text": "d’Aslan. Un écho appelé par"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c39/54/1",
+      "line": 0,
+      "width": 188,
+      "text": "Attends, attends. Le passé..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c39/54/1",
+      "line": 1,
+      "width": 190,
+      "text": "On parle de combien d’années"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c39/55/1",
+      "line": 0,
+      "width": 195,
+      "text": "Ils arrivent ! Le géant est en"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c3a/57/1",
+      "line": 0,
+      "width": 170,
+      "text": "Shiva... la prêtresse qui a"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c3a/57/1",
+      "line": 1,
+      "width": 175,
+      "text": "offert son corps aux dieux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c3a/58/1",
+      "line": 0,
+      "width": 177,
+      "text": "C’est quoi... ? Shiva serait"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c3a/59/1",
+      "line": 0,
+      "width": 190,
+      "text": "Il ne reste plus rien d’humain."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c3a/59/1",
+      "line": 1,
+      "width": 163,
+      "text": "Les mots ne peuvent pas"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c3a/59/1",
+      "line": 2,
+      "width": 169,
+      "text": "atteindre un cœur devenu"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c3a/60/1",
+      "line": 0,
+      "width": 195,
+      "text": "Attends ! Hé ! Qu’est-ce que"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c3a/61/1",
+      "line": 0,
+      "width": 171,
+      "text": "Le géant était humain... ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c3b/116/1",
+      "line": 1,
+      "width": 165,
+      "text": "<FF11>Abattez l’antique Shiva !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/63/1",
+      "line": 0,
+      "width": 170,
+      "text": "Ne sois pas ridicule ! Nous"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/63/1",
+      "line": 1,
+      "width": 194,
+      "text": "avons combattu des êtres qui"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/63/1",
+      "line": 2,
+      "width": 169,
+      "text": "étaient autrefois humains,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/64/1",
+      "line": 0,
+      "width": 190,
+      "text": "La légende racontée était un"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/64/1",
+      "line": 1,
+      "width": 192,
+      "text": "mensonge. Les géants ne sont"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/65/1",
+      "line": 0,
+      "width": 189,
+      "text": "C’est juste pratique pour les"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/65/1",
+      "line": 1,
+      "width": 191,
+      "text": "dieux, c’est pour ça qu’on les"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/67/1",
+      "line": 0,
+      "width": 175,
+      "text": "Des humains qui deviennent"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/67/1",
+      "line": 1,
+      "width": 170,
+      "text": "des géants ! Je refuse de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/68/1",
+      "line": 0,
+      "width": 194,
+      "text": "<FF11>En réalité, tout le monde s’en"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/68/1",
+      "line": 1,
+      "width": 182,
+      "text": "doutait. C’est qu’on n’avait"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/68/1",
+      "line": 2,
+      "width": 172,
+      "text": "pas envie d’y croire, qu’on"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/68/1",
+      "line": 4,
+      "width": 171,
+      "text": "l’admettre, et qu’on avait"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/69/1",
+      "line": 0,
+      "width": 175,
+      "text": "Des humains qui deviennent"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/71/1",
+      "line": 1,
+      "width": 179,
+      "text": "n’existe pas ..., un fantôme"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/73/1",
+      "line": 0,
+      "width": 171,
+      "text": "Les légendes transmises de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/73/1",
+      "line": 1,
+      "width": 182,
+      "text": "bouche à oreille ne sont que"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/73/1",
+      "line": 2,
+      "width": 178,
+      "text": "des rêves stupides auxquels"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/74/1",
+      "line": 1,
+      "width": 195,
+      "text": "indomptable. Si un cœur faible"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/75/1",
+      "line": 0,
+      "width": 175,
+      "text": "Gilgamesh .... Celui-ci n’est"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4022/77/1",
+      "line": 1,
+      "width": 164,
+      "text": "dragon »... À l’issue de la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4022/77/1",
+      "line": 2,
+      "width": 194,
+      "text": "bataille, c’est l’invocateur qui"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4022/77/1",
+      "line": 3,
+      "width": 194,
+      "text": "change de forme pour devenir"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4022/79/1",
+      "line": 0,
+      "width": 184,
+      "text": "<FF11>C’est une prière modeste ...."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4022/79/1",
+      "line": 1,
+      "width": 178,
+      "text": "Si le temps s’arrêtait ainsi,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4022/79/1",
+      "line": 2,
+      "width": 190,
+      "text": "la tristesse ne viendrait pas,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4022/80/1",
+      "line": 0,
+      "width": 188,
+      "text": "<FF11>Mais sûrement ..., même dans"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4023/117/1",
+      "line": 1,
+      "width": 189,
+      "text": "<FF11>Abattez l’antique Gilgamesh !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/81/1",
+      "line": 0,
+      "width": 170,
+      "text": "Face à la vérité reconnue"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/81/1",
+      "line": 1,
+      "width": 161,
+      "text": "par le cœur, le temps ne"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/81/1",
+      "line": 2,
+      "width": 165,
+      "text": "reviendra pas à la fin du"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/84/1",
+      "line": 0,
+      "width": 184,
+      "text": "Abattre Bahamut et mettre"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/84/1",
+      "line": 1,
+      "width": 189,
+      "text": "fin à la guerre, n’est-ce pas"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/86/1",
+      "line": 0,
+      "width": 195,
+      "text": "Un répit éphémère s’approche."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/91/1",
+      "line": 0,
+      "width": 188,
+      "text": "Le lieu de toute genèse... ma"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/93/1",
+      "line": 0,
+      "width": 164,
+      "text": "Tu oses le défier ? Si tu"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/93/1",
+      "line": 1,
+      "width": 178,
+      "text": "combats Bahamut, tu seras"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/96/1",
+      "line": 0,
+      "width": 172,
+      "text": "Même en récupérant notre"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/96/1",
+      "line": 1,
+      "width": 185,
+      "text": "patrie, même si le monde est"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/101/1",
+      "line": 0,
+      "width": 192,
+      "text": "Quand j’ai dit que je partais"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/101/1",
+      "line": 1,
+      "width": 178,
+      "text": "avec vous deux pour sortir"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/102/1",
+      "line": 0,
+      "width": 161,
+      "text": "Désolée. Je t’ai mis dans"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/102/1",
+      "line": 1,
+      "width": 172,
+      "text": "l’embarras, n’est-ce pas ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/104/1",
+      "line": 0,
+      "width": 185,
+      "text": "But I can’t do it...... I can’t"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/108/1",
+      "line": 0,
+      "width": 189,
+      "text": "Une fois la bataille terminée,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/109/1",
+      "line": 0,
+      "width": 187,
+      "text": "Nous, nous rentrons ensemble"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/111/1",
+      "line": 1,
+      "width": 187,
+      "text": "assurément un futur invisible"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c76a9/2/1",
+      "line": 0,
+      "width": 181,
+      "text": "<FF11>« Celui qui porte le sang du"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c76a9/3/1",
+      "line": 0,
+      "width": 173,
+      "text": "<FF11>Compagnons du long chemin"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c76a9/3/1",
+      "line": 1,
+      "width": 180,
+      "text": "parcouru ..., je consigne ici,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c76a9/3/1",
+      "line": 2,
+      "width": 177,
+      "text": "comme ordre, l’espoir qui se"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c76a9/3/1",
+      "line": 3,
+      "width": 174,
+      "text": "transmet vers le lendemain"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c76a9/9/1",
+      "line": 0,
+      "width": 188,
+      "text": "<FF11>L’attente de Bahamut est le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c76a9/9/1",
+      "line": 2,
+      "width": 192,
+      "text": "C’est à moi seul de le porter.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c76a9/10/1",
+      "line": 0,
+      "width": 171,
+      "text": "<FF11>Il n’y a pas de nuit qui ne"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c76a9/10/1",
+      "line": 3,
+      "width": 170,
+      "text": "lumière que je verserai un"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c76a9/10/1",
+      "line": 4,
+      "width": 178,
+      "text": "jour, même pour ma part....<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c770d/12/1",
+      "line": 0,
+      "width": 185,
+      "text": "Ne sois pas idiot... ! Je... ne"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c770d/13/1",
+      "line": 0,
+      "width": 169,
+      "text": "...Bon sang, quel capitaine"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c770d/14/1",
+      "line": 0,
+      "width": 171,
+      "text": "Oui. Je ne peux pas obéir."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c770d/15/1",
+      "line": 0,
+      "width": 187,
+      "text": "Les ordres et le destin n’ont"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c770d/15/1",
+      "line": 2,
+      "width": 195,
+      "text": "volonté de combattre est une"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c770d/16/1",
+      "line": 0,
+      "width": 183,
+      "text": "La vie que je lui ai confiée."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c770d/16/1",
+      "line": 1,
+      "width": 183,
+      "text": "Si je la rends maintenant, il"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c770d/16/1",
+      "line": 2,
+      "width": 193,
+      "text": "faudra la rendre directement."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c770d/19/1",
+      "line": 0,
+      "width": 179,
+      "text": "S’il n’y a pas de chemin, on"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c770d/19/1",
+      "line": 1,
+      "width": 169,
+      "text": "ouvre la voie. Il suffit de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c770d/20/1",
+      "line": 0,
+      "width": 163,
+      "text": "Allons-y, vers Bahamut !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789d/23/1",
+      "line": 1,
+      "width": 174,
+      "text": "montré, un géant, c’est du"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789d/24/1",
+      "line": 0,
+      "width": 178,
+      "text": "Peu importe s’il est un dieu"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789d/24/1",
+      "line": 1,
+      "width": 173,
+      "text": "ou autre, on ne le laissera"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789d/25/1",
+      "line": 0,
+      "width": 182,
+      "text": "On ne laissera pas disperser"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789d/25/1",
+      "line": 1,
+      "width": 185,
+      "text": "ces jeunes. Luttons jusqu’au"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789d/25/1",
+      "line": 2,
+      "width": 190,
+      "text": "bout sur le chemin qui éclaire"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789d/26/1",
+      "line": 0,
+      "width": 183,
+      "text": "Même si on est séparés, nos"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789d/26/1",
+      "line": 1,
+      "width": 172,
+      "text": "sentiments sont les mêmes."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789d/26/1",
+      "line": 2,
+      "width": 190,
+      "text": "On est liés à nos compagnons"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789d/27/1",
+      "line": 0,
+      "width": 178,
+      "text": "Le destin des invocateurs..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789e/31/1",
+      "line": 0,
+      "width": 183,
+      "text": "La fierté de se battre pour"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789e/31/1",
+      "line": 1,
+      "width": 189,
+      "text": "ses compagnons. Tu crois que"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789e/31/1",
+      "line": 2,
+      "width": 192,
+      "text": "c’est si facile à abandonner !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789e/32/1",
+      "line": 0,
+      "width": 161,
+      "text": "Moi, je ne suis pas fort."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789e/33/1",
+      "line": 0,
+      "width": 167,
+      "text": "Quand j’ai perdu face au"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789e/33/1",
+      "line": 2,
+      "width": 182,
+      "text": "perdre ce qui compte, de ne"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789e/35/1",
+      "line": 0,
+      "width": 170,
+      "text": "Nous, nous sommes faibles."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789e/35/1",
+      "line": 1,
+      "width": 186,
+      "text": "Nous avons peur de l’avenir,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789e/36/1",
+      "line": 0,
+      "width": 184,
+      "text": "Nous n’arrivons pas à croire"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789e/39/1",
+      "line": 0,
+      "width": 175,
+      "text": "<FF11>Les mains qui se rejoignent"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789f/129/1",
+      "line": 1,
+      "width": 191,
+      "text": "<FF11>Bahamut<FF17>Cornes<FF11>et détruis-le !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/41/1",
+      "line": 0,
+      "width": 189,
+      "text": "Sacrifier sa vie pour la fête"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/41/1",
+      "line": 1,
+      "width": 194,
+      "text": "divine. Les victimes sont-elles"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/42/1",
+      "line": 0,
+      "width": 179,
+      "text": "Le géant n’est pas un dieu."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/42/1",
+      "line": 1,
+      "width": 182,
+      "text": "Nous abattrons Bahamut et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/43/1",
+      "line": 1,
+      "width": 189,
+      "text": "l’invocateur... Sa fin est une"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/44/1",
+      "line": 0,
+      "width": 172,
+      "text": "Non ! Combattre le géant,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/45/1",
+      "line": 0,
+      "width": 170,
+      "text": "Une foi à croire, n’est-ce"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/46/1",
+      "line": 0,
+      "width": 174,
+      "text": "C’est nostalgique, n’est-ce"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/48/1",
+      "line": 0,
+      "width": 174,
+      "text": "Autrefois, les invocants se"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/48/1",
+      "line": 1,
+      "width": 167,
+      "text": "transformèrent en géants"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/50/1",
+      "line": 1,
+      "width": 194,
+      "text": "Bahamut .... L’ombre qui guide"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/50/1",
+      "line": 2,
+      "width": 194,
+      "text": "« ceux qui portent le sang du"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/51/1",
+      "line": 0,
+      "width": 179,
+      "text": "Est-ce le destin d’un autre"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/51/1",
+      "line": 1,
+      "width": 174,
+      "text": "invocant qui persiste même"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/52/1",
+      "line": 0,
+      "width": 191,
+      "text": "Pour devenir la lumière de l’«"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/53/1",
+      "line": 1,
+      "width": 190,
+      "text": "Renverrons-nous Bahamut et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/54/1",
+      "line": 1,
+      "width": 173,
+      "text": "épreuve soit nécessaire. Si"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/54/1",
+      "line": 2,
+      "width": 193,
+      "text": "c’est une âme faible vacillant"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/54/1",
+      "line": 3,
+      "width": 187,
+      "text": "sous le poids du destin, je la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/56/1",
+      "line": 0,
+      "width": 180,
+      "text": "Ce que nous ouvrons est ..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a92/60/1",
+      "line": 2,
+      "width": 193,
+      "text": "combattrai jusqu’à ce que ma"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a92/61/1",
+      "line": 0,
+      "width": 186,
+      "text": "......L’orgueil d’un invocateur."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a92/61/1",
+      "line": 1,
+      "width": 192,
+      "text": "La détermination de porter le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a92/62/1",
+      "line": 0,
+      "width": 193,
+      "text": "Ce que tu portes sur ton dos"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a92/62/1",
+      "line": 1,
+      "width": 191,
+      "text": "est la lumière de l’invocation."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a92/62/1",
+      "line": 2,
+      "width": 192,
+      "text": "Alors je deviens les ténèbres."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a92/63/1",
+      "line": 0,
+      "width": 185,
+      "text": "La guidance de Bahamut est"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a92/64/1",
+      "line": 0,
+      "width": 175,
+      "text": "Toi qui suis le chemin de la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a92/64/1",
+      "line": 1,
+      "width": 184,
+      "text": "lumière. Brise les chaînes de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a92/64/1",
+      "line": 2,
+      "width": 191,
+      "text": "tristesse que ce corps tisse !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7e79/67/1",
+      "line": 0,
+      "width": 182,
+      "text": "Misérable. Tu te faisais une"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7e79/67/1",
+      "line": 2,
+      "width": 170,
+      "text": "invocateurs, et tu oses le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7e79/68/1",
+      "line": 0,
+      "width": 193,
+      "text": "Les fantômes des invocateurs"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7e79/68/1",
+      "line": 1,
+      "width": 178,
+      "text": "... Des âmes tristes dont le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7e79/69/1",
+      "line": 0,
+      "width": 175,
+      "text": "Mais les sentiments d’Aslan"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7e79/70/1",
+      "line": 2,
+      "width": 171,
+      "text": "laisserons pas leur volonté"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7e79/71/1",
+      "line": 2,
+      "width": 181,
+      "text": "engendrée, nous la mettrons"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8261/76/1",
+      "line": 0,
+      "width": 193,
+      "text": "On a réveillé un dieu endormi."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8261/77/1",
+      "line": 0,
+      "width": 167,
+      "text": "Le dieu qui règne sur le «"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8261/78/1",
+      "line": 0,
+      "width": 193,
+      "text": "Nous n’avons pas peur ! Nous"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8262/80/1",
+      "line": 0,
+      "width": 168,
+      "text": "Pas encore... Bahamut... !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8262/82/1",
+      "line": 0,
+      "width": 164,
+      "text": "On ne te laissera pas... !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8649/94/1",
+      "line": 0,
+      "width": 187,
+      "text": "<FF11>Dans le long sommeil qui nous"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8649/94/1",
+      "line": 1,
+      "width": 173,
+      "text": "attend, le chemin parcouru"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8649/95/1",
+      "line": 0,
+      "width": 173,
+      "text": "<FF11>Mais jamais oublié ... : nos"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8649/96/1",
+      "line": 0,
+      "width": 167,
+      "text": "<FF11>Un jour viendra le réveil.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8649/97/1",
+      "line": 0,
+      "width": 177,
+      "text": "<FF11>Porte le vœu de l’humanité"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8649/97/1",
+      "line": 1,
+      "width": 178,
+      "text": "sur ton dos et va jusqu’au"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8649/98/1",
+      "line": 0,
+      "width": 173,
+      "text": "<FF11>Tant que c’est le cœur de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8649/98/1",
+      "line": 1,
+      "width": 189,
+      "text": "l’homme, la flamme de l’espoir"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8649/100/1",
+      "line": 0,
+      "width": 179,
+      "text": "<FF11>Les invocateurs tombés par"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8649/100/1",
+      "line": 1,
+      "width": 190,
+      "text": "destin ont confié leur dernier"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8649/104/1",
+      "line": 0,
+      "width": 166,
+      "text": "J’entends... les cœurs des"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8649/105/1",
+      "line": 0,
+      "width": 169,
+      "text": "Nous ne sommes pas seuls."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8649/106/1",
+      "line": 0,
+      "width": 177,
+      "text": "L’espoir... ce sang que nous"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8649/106/1",
+      "line": 1,
+      "width": 191,
+      "text": "avons hérité dans nos cœurs."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/110/1",
+      "line": 0,
+      "width": 161,
+      "text": "Ce n’est pas encore fini."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/112/1",
+      "line": 0,
+      "width": 195,
+      "text": "Tch... ! Bahamut est encore..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/114/1",
+      "line": 0,
+      "width": 189,
+      "text": "L’esprit du dieu perdu... erre,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/115/1",
+      "line": 0,
+      "width": 185,
+      "text": "......Ce n’est pas un dieu. Ce"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/116/1",
+      "line": 0,
+      "width": 182,
+      "text": "Bahamut est tombé, la roue"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/117/1",
+      "line": 0,
+      "width": 186,
+      "text": "Notre rêve n’est pas encore"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/118/1",
+      "line": 1,
+      "width": 177,
+      "text": "Renversons tous les géants"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/118/1",
+      "line": 2,
+      "width": 194,
+      "text": "et ouvrons un nouveau monde"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/119/1",
+      "line": 0,
+      "width": 162,
+      "text": "Brisons les chaînes de la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/119/1",
+      "line": 1,
+      "width": 167,
+      "text": "tristesse et bâtissons une"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/119/1",
+      "line": 2,
+      "width": 167,
+      "text": "terre nouvelle éternelle...."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/119/1",
+      "line": 3,
+      "width": 173,
+      "text": "Restons ensemble mille ans."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/121/1",
+      "line": 0,
+      "width": 167,
+      "text": "Le rêve...... est-il devenu"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/122/1",
+      "line": 0,
+      "width": 181,
+      "text": "Moi aussi, je deviendrai une"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/123/1",
+      "line": 0,
+      "width": 186,
+      "text": "Chassons le monde ! Allons-y"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/124/1",
+      "line": 0,
+      "width": 167,
+      "text": "<FF11>Au cœur de la Purgatoire"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/124/1",
+      "line": 1,
+      "width": 177,
+      "text": "scellée, le passé et l’avenir"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/125/1",
+      "line": 0,
+      "width": 167,
+      "text": "<FF11>Maintenant, le chemin est"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/125/1",
+      "line": 1,
+      "width": 194,
+      "text": "tracé. Les gens, le rêve qu’ils"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/125/1",
+      "line": 2,
+      "width": 181,
+      "text": "croient au cœur, continuent"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/125/1",
+      "line": 3,
+      "width": 164,
+      "text": "de marcher vers l’avenir.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/126/1",
+      "line": 0,
+      "width": 176,
+      "text": "<FF11>La volonté des perdus. Son"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/2/1",
+      "line": 0,
+      "width": 182,
+      "text": "<FF11>La quête du sang des dieux,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/2/1",
+      "line": 1,
+      "width": 181,
+      "text": "le rideau tombe sur la lutte"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/3/1",
+      "line": 1,
+      "width": 181,
+      "text": "racontée par les mythes, se"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/4/1",
+      "line": 0,
+      "width": 187,
+      "text": "<FF11>La lune qui se noie éclaire la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/4/1",
+      "line": 1,
+      "width": 172,
+      "text": "nouvelle voie des guerriers"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/6/1",
+      "line": 0,
+      "width": 177,
+      "text": "<FF11>L’être aimé et le rêve qu’il"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/6/1",
+      "line": 2,
+      "width": 175,
+      "text": "après un long temps, cette"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/6/1",
+      "line": 3,
+      "width": 194,
+      "text": "espérance a perdu sa couleur,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/7/1",
+      "line": 0,
+      "width": 182,
+      "text": "<FF11>Le paysage à nouveau peint"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/7/1",
+      "line": 1,
+      "width": 180,
+      "text": "dans sa poitrine, le guerrier"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/7/1",
+      "line": 2,
+      "width": 191,
+      "text": "se tient sur la terre promise.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/9/1",
+      "line": 0,
+      "width": 185,
+      "text": "Ami, c’est l’heure du départ."
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/11/1",
+      "line": 0,
+      "width": 175,
+      "text": "Ceux qui connaissent la fin"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/11/1",
+      "line": 2,
+      "width": 176,
+      "text": "couche, ..., pour se lever à"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/12/1",
+      "line": 0,
+      "width": 181,
+      "text": "La terre que nous reflétons"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/12/1",
+      "line": 1,
+      "width": 178,
+      "text": "dans la lumière du soleil. Je"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/13/1",
+      "line": 0,
+      "width": 174,
+      "text": "Quelle est l’éclat de cette"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/15/1",
+      "line": 0,
+      "width": 192,
+      "text": "...Il n’est pas besoin d’essuyer"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/15/1",
+      "line": 1,
+      "width": 190,
+      "text": "ces sentiments qui débordent."
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/16/1",
+      "line": 0,
+      "width": 190,
+      "text": "Regarde, Musca. Le rêve que"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/16/1",
+      "line": 1,
+      "width": 173,
+      "text": "nous avons tracé ensemble"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/18/1",
+      "line": 1,
+      "width": 185,
+      "text": "l’éternité unique dans la mer"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/18/1",
+      "line": 2,
+      "width": 179,
+      "text": "de nuages qui a obtenu une"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb565/20/1",
+      "line": 0,
+      "width": 194,
+      "text": "<FF11>Le recul est la mort. Portant"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb565/20/1",
+      "line": 2,
+      "width": 183,
+      "text": "guerriers, les vies dispersées"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb565/21/1",
+      "line": 0,
+      "width": 187,
+      "text": "<FF11>Portant ce sang sur son dos"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb565/21/1",
+      "line": 1,
+      "width": 184,
+      "text": "ardent, le général qui survit"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb565/21/1",
+      "line": 2,
+      "width": 188,
+      "text": "seul ouvre une nouvelle voie.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb565/22/1",
+      "line": 0,
+      "width": 172,
+      "text": "Fenrir, Ifrit ! Les vies que"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb565/22/1",
+      "line": 1,
+      "width": 185,
+      "text": "vous avez laissées sont bien"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb565/23/1",
+      "line": 0,
+      "width": 172,
+      "text": "Notre combat est terminé."
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb565/25/1",
+      "line": 0,
+      "width": 169,
+      "text": "Ifrit n’est plus nécessaire."
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb565/26/1",
+      "line": 0,
+      "width": 190,
+      "text": "Pour poursuivre leur vœu, ce"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb565/27/1",
+      "line": 0,
+      "width": 190,
+      "text": "La quête des Ifrit, c’est quoi"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb565/28/1",
+      "line": 1,
+      "width": 184,
+      "text": "guerre ..., c’est la fierté de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb565/30/1",
+      "line": 0,
+      "width": 168,
+      "text": "<FF11>La graine protégée par la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb565/30/1",
+      "line": 1,
+      "width": 169,
+      "text": "flamme de la fierté germe"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb5c9/32/1",
+      "line": 0,
+      "width": 179,
+      "text": "<FF11>Un pays de silence figé par"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb5c9/32/1",
+      "line": 2,
+      "width": 188,
+      "text": "continué à souhaiter le repos"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb5c9/32/1",
+      "line": 3,
+      "width": 183,
+      "text": "du peuple qu’elle aime, en se"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb5c9/33/1",
+      "line": 2,
+      "width": 168,
+      "text": "chagrin, devient un poème"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb5c9/33/1",
+      "line": 4,
+      "width": 187,
+      "text": "tendrement le dos du regret.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb5c9/34/1",
+      "line": 1,
+      "width": 190,
+      "text": "invocateurs et les prêtresses"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb5c9/35/1",
+      "line": 0,
+      "width": 191,
+      "text": "Eh bien, même sans ça, il y a"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb5c9/35/1",
+      "line": 1,
+      "width": 171,
+      "text": "des gens qui ont besoin de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb5c9/37/1",
+      "line": 0,
+      "width": 180,
+      "text": "Un monde sans dieux, hein..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb5c9/38/1",
+      "line": 0,
+      "width": 187,
+      "text": "Il y a quelqu’un qui t’attend,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb5c9/39/1",
+      "line": 1,
+      "width": 192,
+      "text": "voulais montrer, n’est-ce pas"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb5c9/41/1",
+      "line": 0,
+      "width": 183,
+      "text": "Personne ne peut prédire où"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb5c9/41/1",
+      "line": 1,
+      "width": 178,
+      "text": "le vent qui traverse le ciel"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb5c9/43/1",
+      "line": 0,
+      "width": 193,
+      "text": "<FF11>Portant un vœu lointain vers"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb5c9/43/1",
+      "line": 1,
+      "width": 180,
+      "text": "la goutte qui tombe dans le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb62d/45/1",
+      "line": 0,
+      "width": 192,
+      "text": "<FF11>Dans le monde englouti par la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb62d/45/1",
+      "line": 3,
+      "width": 174,
+      "text": "purgatoire. Une histoire de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb62d/46/1",
+      "line": 0,
+      "width": 176,
+      "text": "<FF11>Maintenant, les chaînes du"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb62d/46/1",
+      "line": 1,
+      "width": 183,
+      "text": "destin sont brisées. Les vies"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb62d/46/1",
+      "line": 2,
+      "width": 170,
+      "text": "qui ont combattu jusqu’au"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb62d/46/1",
+      "line": 3,
+      "width": 186,
+      "text": "bout retournent vers le ciel.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb62d/47/1",
+      "line": 0,
+      "width": 171,
+      "text": "Dans un monde sans dieux,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb62d/47/1",
+      "line": 1,
+      "width": 162,
+      "text": "l’invocation ne peut être"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb62d/49/1",
+      "line": 0,
+      "width": 171,
+      "text": "Merci. Repose-toi en paix."
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb691/51/1",
+      "line": 0,
+      "width": 177,
+      "text": "<FF11>Ce qui a été perdu dans la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb691/51/1",
+      "line": 2,
+      "width": 162,
+      "text": "guerriers réunis, confiant"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb691/51/1",
+      "line": 3,
+      "width": 187,
+      "text": "l’espoir à leur épée, ont juré"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb691/51/1",
+      "line": 4,
+      "width": 172,
+      "text": "un rêve unique sur un seul"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb691/52/1",
+      "line": 0,
+      "width": 187,
+      "text": "<FF11>Maintenant, la patrie que je"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb691/52/1",
+      "line": 1,
+      "width": 179,
+      "text": "vois à la fin du voyage. Le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb691/52/1",
+      "line": 2,
+      "width": 170,
+      "text": "drapeau de ce jour flotte"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb691/53/1",
+      "line": 0,
+      "width": 192,
+      "text": "...... Tu n’as pas changé, hein"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb691/55/1",
+      "line": 0,
+      "width": 193,
+      "text": "Il n’y a rien d’héroïque. C’est"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb691/55/1",
+      "line": 1,
+      "width": 170,
+      "text": "toujours comme le jour où"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb691/57/1",
+      "line": 0,
+      "width": 189,
+      "text": "Ce que je voulais, ce n’était"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb691/59/1",
+      "line": 0,
+      "width": 168,
+      "text": "Le réconfort des gens. Le"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb691/60/1",
+      "line": 0,
+      "width": 181,
+      "text": "Retournons dans notre pays"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb6f5/63/1",
+      "line": 1,
+      "width": 185,
+      "text": "<FF11>Félicitations pour avoir tout"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb6f5/63/1",
+      "line": 2,
+      "width": 167,
+      "text": "conquis ! Et merci d’avoir"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127a60f7/1/1",
+      "line": 1,
+      "width": 166,
+      "text": "<FF11>Brisez le cœur de la main"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127a615b/2/1",
+      "line": 1,
+      "width": 181,
+      "text": "<FF11>Brisez les cœurs des genoux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127a61bf/3/1",
+      "line": 1,
+      "width": 192,
+      "text": "<FF11>Brisez le cœur de la bouche !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127a6223/4/1",
+      "line": 1,
+      "width": 167,
+      "text": "<FF11>Brisez les cœurs des yeux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127a6287/5/1",
+      "line": 1,
+      "width": 181,
+      "text": "<FF11>Brisez le cœur de la taille !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127a62eb/6/1",
+      "line": 1,
+      "width": 192,
+      "text": "<FF11>Brisez les cœurs des poitrines"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127a8807/9/1",
+      "line": 1,
+      "width": 181,
+      "text": "<FF11>Brisez les cœurs des pattes"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127a8807/9/1",
+      "line": 2,
+      "width": 169,
+      "text": "arrière gauche et droite !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127a886b/10/1",
+      "line": 1,
+      "width": 166,
+      "text": "<FF11>Brisez le cœur du front !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127a88cf/11/1",
+      "line": 1,
+      "width": 167,
+      "text": "<FF11>Brisez les cœurs des yeux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127a8997/13/1",
+      "line": 1,
+      "width": 192,
+      "text": "<FF11>Brisez le cœur de la bouche !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127a8ac3/16/1",
+      "line": 1,
+      "width": 185,
+      "text": "<FF11>Coupez les cornes gauche et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127aaf17/17/1",
+      "line": 1,
+      "width": 167,
+      "text": "<FF11>Brisez les cœurs des yeux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127aaf7b/18/1",
+      "line": 1,
+      "width": 181,
+      "text": "<FF11>Brisez les cœurs des genoux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127aafdf/19/1",
+      "line": 1,
+      "width": 174,
+      "text": "<FF11>Détruisez le cœur du cou !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127ab043/20/1",
+      "line": 1,
+      "width": 175,
+      "text": "<FF11>Faites tomber le volcan et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127ab043/20/1",
+      "line": 2,
+      "width": 171,
+      "text": "détruisez le cœur du dos !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127ab0a7/21/1",
+      "line": 1,
+      "width": 174,
+      "text": "<FF11>Détruisez le cœur du cou !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127ab10b/22/1",
+      "line": 1,
+      "width": 185,
+      "text": "<FF11>Détruisez le cœur du ventre"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127ab16f/23/1",
+      "line": 1,
+      "width": 179,
+      "text": "<FF11>Détruisez les cornes gauche"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127ab1d3/24/1",
+      "line": 1,
+      "width": 190,
+      "text": "<FF11>Faites tomber la bombe de la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127ab29b/26/1",
+      "line": 1,
+      "width": 172,
+      "text": "<FF11>Coupez les bras gauche et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127ad627/27/1",
+      "line": 1,
+      "width": 179,
+      "text": "<FF11>Détruisez les cornes gauche"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127ad6ef/29/1",
+      "line": 1,
+      "width": 177,
+      "text": "<FF11>Détruisez le cœur du flot !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127ad753/30/1",
+      "line": 1,
+      "width": 162,
+      "text": "<FF11>Détruisez tous les yeux !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127ad7b7/31/1",
+      "line": 1,
+      "width": 173,
+      "text": "<FF11>Détruisez le cœur du dos !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127ad81b/32/1",
+      "line": 2,
+      "width": 194,
+      "text": "avant-bras gauche et droit !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127afd37/35/1",
+      "line": 1,
+      "width": 166,
+      "text": "<FF11>Brisez le cœur de la main"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127afd9b/36/1",
+      "line": 1,
+      "width": 181,
+      "text": "<FF11>Brisez les cœurs des genoux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127afdff/37/1",
+      "line": 1,
+      "width": 192,
+      "text": "<FF11>Brisez le cœur de la bouche !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127afec7/39/1",
+      "line": 1,
+      "width": 167,
+      "text": "<FF11>Brisez les cœurs des yeux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127aff2b/40/1",
+      "line": 1,
+      "width": 181,
+      "text": "<FF11>Brisez le cœur de la taille !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127aff8f/41/1",
+      "line": 1,
+      "width": 192,
+      "text": "<FF11>Brisez les cœurs des poitrines"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127afff3/42/1",
+      "line": 1,
+      "width": 187,
+      "text": "<FF11>Détruisez le cœur de la main"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b00bb/44/1",
+      "line": 1,
+      "width": 172,
+      "text": "<FF11>Coupez les bras gauche et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b2447/45/1",
+      "line": 1,
+      "width": 168,
+      "text": "<FF11>Détruisez le cœur caché !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b24ab/46/1",
+      "line": 1,
+      "width": 168,
+      "text": "<FF11>Détruisez le cœur caché !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b250f/47/1",
+      "line": 1,
+      "width": 168,
+      "text": "<FF11>Détruisez le cœur caché !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b2573/48/1",
+      "line": 1,
+      "width": 168,
+      "text": "<FF11>Détruisez le cœur caché !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b25d7/49/1",
+      "line": 1,
+      "width": 168,
+      "text": "<FF11>Détruisez le cœur caché !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b263b/50/1",
+      "line": 1,
+      "width": 168,
+      "text": "<FF11>Détruisez le cœur caché !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b269f/51/1",
+      "line": 1,
+      "width": 168,
+      "text": "<FF11>Détruisez le cœur caché !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b2703/52/1",
+      "line": 1,
+      "width": 168,
+      "text": "<FF11>Détruisez le cœur caché !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b4b57/54/1",
+      "line": 1,
+      "width": 181,
+      "text": "<FF11>Brisez les cœurs des pattes"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b4b57/54/1",
+      "line": 2,
+      "width": 169,
+      "text": "arrière gauche et droite !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b4bbb/55/1",
+      "line": 1,
+      "width": 166,
+      "text": "<FF11>Brisez le cœur du front !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b4c1f/56/1",
+      "line": 1,
+      "width": 167,
+      "text": "<FF11>Brisez les cœurs des yeux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b4ce7/58/1",
+      "line": 1,
+      "width": 192,
+      "text": "<FF11>Brisez le cœur de la bouche !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b4e13/61/1",
+      "line": 1,
+      "width": 185,
+      "text": "<FF11>Coupez les cornes gauche et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b7267/62/1",
+      "line": 1,
+      "width": 167,
+      "text": "<FF11>Brisez les cœurs des yeux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b72cb/63/1",
+      "line": 1,
+      "width": 181,
+      "text": "<FF11>Brisez les cœurs des genoux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b732f/64/1",
+      "line": 1,
+      "width": 174,
+      "text": "<FF11>Détruisez le cœur du cou !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b7393/65/1",
+      "line": 1,
+      "width": 175,
+      "text": "<FF11>Faites tomber le volcan et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b7393/65/1",
+      "line": 2,
+      "width": 171,
+      "text": "détruisez le cœur du dos !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b73f7/66/1",
+      "line": 1,
+      "width": 174,
+      "text": "<FF11>Détruisez le cœur du cou !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b745b/67/1",
+      "line": 1,
+      "width": 185,
+      "text": "<FF11>Détruisez le cœur du ventre"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b74bf/68/1",
+      "line": 1,
+      "width": 179,
+      "text": "<FF11>Détruisez les cornes gauche"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b7523/69/1",
+      "line": 1,
+      "width": 190,
+      "text": "<FF11>Faites tomber la bombe de la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b75eb/71/1",
+      "line": 1,
+      "width": 172,
+      "text": "<FF11>Coupez les bras gauche et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b9977/72/1",
+      "line": 1,
+      "width": 179,
+      "text": "<FF11>Détruisez les cornes gauche"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b9a3f/74/1",
+      "line": 1,
+      "width": 177,
+      "text": "<FF11>Détruisez le cœur du flot !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b9aa3/75/1",
+      "line": 1,
+      "width": 176,
+      "text": "<FF11>Détruisez tous les canons !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b9b07/76/1",
+      "line": 1,
+      "width": 162,
+      "text": "<FF11>Détruisez tous les yeux !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b9b6b/77/1",
+      "line": 1,
+      "width": 173,
+      "text": "<FF11>Détruisez le cœur du dos !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127b9bcf/78/1",
+      "line": 2,
+      "width": 194,
+      "text": "avant-bras gauche et droit !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127bc0eb/82/1",
+      "line": 1,
+      "width": 187,
+      "text": "<FF11>Détruisez les cœurs des ailes"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127bc1b3/84/1",
+      "line": 1,
+      "width": 188,
+      "text": "<FF11>Détruisez les yeux gauche et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127bc217/85/1",
+      "line": 1,
+      "width": 173,
+      "text": "<FF11>Détruisez le cœur du dos !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127bc27b/86/1",
+      "line": 1,
+      "width": 181,
+      "text": "<FF11>Brisez les cœurs des genoux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127bc40b/90/1",
+      "line": 1,
+      "width": 172,
+      "text": "<FF11>Coupez les bras gauche et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127be7fb/92/1",
+      "line": 1,
+      "width": 187,
+      "text": "<FF11>Détruisez les cœurs des ailes"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127be8c3/94/1",
+      "line": 1,
+      "width": 188,
+      "text": "<FF11>Détruisez les yeux gauche et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127be927/95/1",
+      "line": 1,
+      "width": 173,
+      "text": "<FF11>Détruisez le cœur du dos !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127be98b/96/1",
+      "line": 1,
+      "width": 181,
+      "text": "<FF11>Brisez les cœurs des genoux"
+    },
+    {
+      "id": "data/event/event_txt.dpk/127beb1b/100/1",
+      "line": 1,
+      "width": 172,
+      "text": "<FF11>Coupez les bras gauche et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eede5/38/1",
+      "line": 0,
+      "width": 190,
+      "text": "Croiser les bras et baisser la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eede5/44/1",
+      "line": 1,
+      "width": 186,
+      "text": "défensive (résister au vent)"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eede5/45/1",
+      "line": 0,
+      "width": 180,
+      "text": "Lâcher la posture défensive"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eede5/47/1",
+      "line": 0,
+      "width": 190,
+      "text": "Se lever de la position assise"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eede5/48/1",
+      "line": 0,
+      "width": 163,
+      "text": "Gesticuler avec les mains"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eee49/93/1",
+      "line": 1,
+      "width": 186,
+      "text": "défensive (résister au vent)"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eee49/94/1",
+      "line": 0,
+      "width": 180,
+      "text": "Lâcher la posture défensive"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eee49/96/1",
+      "line": 0,
+      "width": 190,
+      "text": "Se lever de la position assise"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eee49/101/1",
+      "line": 0,
+      "width": 167,
+      "text": "Est projeté en arrière et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eee49/103/1",
+      "line": 0,
+      "width": 175,
+      "text": "Lit un ordre sous forme de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eee49/105/1",
+      "line": 0,
+      "width": 188,
+      "text": "Haut Liaison. Yui lui prend la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eee49/106/1",
+      "line": 0,
+      "width": 174,
+      "text": "Yui lie les mains de Ren et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eee49/107/1",
+      "line": 0,
+      "width": 187,
+      "text": "Se traîne en se relevant de"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eee49/108/1",
+      "line": 0,
+      "width": 192,
+      "text": "Se suspendre à la main d’Ibuki"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eee49/109/1",
+      "line": 0,
+      "width": 181,
+      "text": "Prendre des dégâts en état"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eee49/110/1",
+      "line": 0,
+      "width": 188,
+      "text": "Prendre la main d’Ibuki assise"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eee49/110/1",
+      "line": 1,
+      "width": 183,
+      "text": "pour la faire se lever (Set)"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eeead/125/1",
+      "line": 0,
+      "width": 195,
+      "text": "Croiser les bras et pencher la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eeead/131/1",
+      "line": 0,
+      "width": 188,
+      "text": "Serrer son arme et attendre"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eeead/132/1",
+      "line": 1,
+      "width": 186,
+      "text": "défensive (résister au vent)"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eeead/133/1",
+      "line": 0,
+      "width": 180,
+      "text": "Lâcher la posture défensive"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eeead/137/1",
+      "line": 0,
+      "width": 190,
+      "text": "Se lever de la position assise"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eeead/140/1",
+      "line": 0,
+      "width": 172,
+      "text": "Enfouir son visage dans la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eeead/141/1",
+      "line": 0,
+      "width": 190,
+      "text": "Yui prend Ren et Ibuki par la"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eeead/142/1",
+      "line": 0,
+      "width": 174,
+      "text": "Yui lie les mains de Ren et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eeead/143/1",
+      "line": 0,
+      "width": 166,
+      "text": "Se jette sur Ibuki qui est"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eef11/161/1",
+      "line": 0,
+      "width": 186,
+      "text": "Se détend en s’appuyant sur"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eef11/165/1",
+      "line": 1,
+      "width": 186,
+      "text": "défensive (résister au vent)"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eef11/166/1",
+      "line": 0,
+      "width": 180,
+      "text": "Lâcher la posture défensive"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eef11/167/1",
+      "line": 0,
+      "width": 185,
+      "text": "Regarde le creux de sa main"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eef11/168/1",
+      "line": 0,
+      "width": 188,
+      "text": "Écarte d’un geste de la main"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eef75/190/1",
+      "line": 1,
+      "width": 186,
+      "text": "défensive (résister au vent)"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eef75/191/1",
+      "line": 0,
+      "width": 180,
+      "text": "Lâcher la posture défensive"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eef75/193/1",
+      "line": 0,
+      "width": 190,
+      "text": "Se lever de la position assise"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eefd9/214/1",
+      "line": 0,
+      "width": 166,
+      "text": "Je m’agenouille, ha... ha..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eefd9/215/1",
+      "line": 1,
+      "width": 186,
+      "text": "défensive (résister au vent)"
+    },
+    {
+      "id": "data/event/event_txt.dpk/173eefd9/216/1",
+      "line": 0,
+      "width": 180,
+      "text": "Lâcher la posture défensive"
+    }
+  ],
+  "unknown": [
+    {
+      "id": "data/event/event_txt.dpk/11f0e929/8/1",
+      "line": 0,
+      "text": "<FF12>Gigant<FF1F>, calme-toi !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e92a/28/1",
+      "line": 1,
+      "text": "Géants défiés.<FF20>Je vous aiderai."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e92a/39/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30> !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e92a/39/1",
+      "line": 1,
+      "text": "Ils vont nous devancer !<FF20>Tu as choisi le nom"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e92a/42/1",
+      "line": 0,
+      "text": "<FF16><FF53><FF30><FF30><FF30><FF30><FF30><FF30><FF1F><FF11>... Rêver de devenir"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e92a/43/1",
+      "line": 0,
+      "text": "<FF16><FF54><FF30><FF30><FF30><FF30><FF30><FF30><FF1F><FF11>...<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e92a/43/1",
+      "line": 1,
+      "text": "<FF16><FF55><FF30><FF30><FF30><FF30><FF30><FF30><FF1F><FF11>... Un ami en qui"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e92a/43/1",
+      "line": 3,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>pour"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e92a/44/1",
+      "line": 0,
+      "text": "<FF16><FF57><FF30><FF30><FF30><FF30><FF30><FF30><FF1F><FF11>... Pour exprimer à"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e92a/45/1",
+      "line": 0,
+      "text": "<FF16><FF58><FF30><FF30><FF30><FF30><FF30><FF30>Vieil<FF1F><FF11>... Pour mettre fin"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e92a/47/1",
+      "line": 0,
+      "text": "<FF16><FF56><FF30><FF30><FF30><FF30><FF30><FF30>=Ouga<FF1F><FF11>... En portant l’orgueil"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0e92c/40/1",
+      "line": 0,
+      "text": "<FF51><FF30><FF30><FF30><FF30><FF30><FF30>! Allons-y !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0ed11/52/1",
+      "line": 0,
+      "text": "<FF12>Portail<FF1F>Avec ça, on peut se téléporter dans une zone proche de Gigant.<FF20>Tant qu’il brille d’énergie, on devrait encore pouvoir l’utiliser."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0ed11/54/1",
+      "line": 0,
+      "text": "Eh<FF12>Portail<FF1F>On se retrouve là."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0ed12/64/1",
+      "line": 1,
+      "text": "qui traverse le monde.<FF20>Je te montrerai des choses bien plus étonnantes dans le monde où nous allons. Des choses que personne n’a jamais vues."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0ed13/149/1",
+      "line": 1,
+      "text": "Pèlerinage )<FF1F><FF20><FF11>Bloquer le Chemin de Pèlerinage<FF16>Porte de Lumière<FF1F><FF11>C’est une barrière défensive créée par le Géant. Elle s’ouvre en éliminant les monstres des environs. Frayez le chemin scellé et avancez !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0f9/68/1",
+      "line": 1,
+      "text": "patrie Gigant.<FF20>Est-ce vraiment possible de le faire dormir à nouveau... ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0f9/69/1",
+      "line": 0,
+      "text": "<FF12>Cœur<FF1F>Je vise ça."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0f9/70/1",
+      "line": 0,
+      "text": "......<FF12>Cœur<FF1F>?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0f9/71/1",
+      "line": 2,
+      "text": "D’abord, <FF12>Cœur<FF1F>Sans le trouver, on n’en parle pas."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0f9/73/1",
+      "line": 1,
+      "text": "<FF56><FF30><FF30><FF30><FF30><FF30><FF30>on se fera devancer !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0f9/78/1",
+      "line": 0,
+      "text": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30>Il est excité, il n’écoute pas."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f0fa/83/1",
+      "line": 0,
+      "text": "C’est<FF12>Cœur<FF1F>ça !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f4e1/93/1",
+      "line": 0,
+      "text": "<FF12>Canon<FF1F>......peut-être ? Alors, apprenez-moi comment l’utiliser."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/114/1",
+      "line": 1,
+      "text": "que c’est si calme...<FF20>Tout le monde est vraiment parti."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/125/1",
+      "line": 0,
+      "text": "Alors, <FF53><FF30><FF30><FF30><FF30><FF30><FF30>Tu devrais pouvoir y arriver. Toi, avec<FF12>l’invocation<FF1F>aussi."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/133/1",
+      "line": 0,
+      "text": "La prochaine cible est<FF12>Fenrir<FF1F>. Si tu veux fuir, dépêche-toi. Mais ...<FF20>si tu es prêt à sacrifier ta vie, nous sommes des alliés."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8ca/140/1",
+      "line": 2,
+      "text": "de mes propres mains.<FF20>......C’est tout. Je suivrai mon chemin."
+    },
+    {
+      "id": "data/event/event_txt.dpk/11f0f8cb/150/1",
+      "line": 1,
+      "text": "contre le géant )<FF1F><FF20><FF11>Le géant est vulnérable à certains éléments. Le Gigant est<FF16>Glace<FF1F><FF11>et peut être ralenti par l’effet Stop, ou"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/16/1",
+      "line": 1,
+      "text": "s’endormit pour une longue éternité...<FF1F><FF20><FF11>J’ai perdu mon épouse, seul j ai survécu...<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/20/1",
+      "line": 0,
+      "text": "<FF12>Bahamut<FF1F>est son œuvre."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b69/22/1",
+      "line": 2,
+      "text": "monde en échange des terres perdues.<FF20>Il a reconnu la force des hommes qui se sont battus pour obtenir un foyer et a endormi les géants ...."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002b6a/36/1",
+      "line": 1,
+      "text": "<FF56><FF30><FF30><FF30><FF30><FF30><FF30>Il est habitué au combat. Pas de souci."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f51/39/1",
+      "line": 0,
+      "text": "Nous étions une tribu sans pays.<FF20>Chacun de nous rêvait de bâtir notre propre patrie."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f51/41/1",
+      "line": 0,
+      "text": "<FF58><FF30><FF30><FF30><FF30><FF30><FF30>Pauvre de vous..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12002f51/43/1",
+      "line": 1,
+      "text": "tiens de mes propres mains.<FF20>Après avoir réglé les comptes d’il y a mille ans, nous reconstruirons la patrie de notre tribu."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003339/62/1",
+      "line": 0,
+      "text": "Moi, je... <FF53><FF30><FF30><FF30><FF30><FF30><FF30>Eh"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003339/62/1",
+      "line": 1,
+      "text": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30>J’ai quitté le Gigant pour être avec lui.<FF20>La paix du monde, les héros... En réalité, je m’en fichais pas mal."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003339/69/1",
+      "line": 3,
+      "text": "arrière !<FF20>D’abord <FF12>les yeux<FF1F>Si on vise les yeux, il chancelera et révélera sa faiblesse."
+    },
+    {
+      "id": "data/event/event_txt.dpk/1200333a/75/1",
+      "line": 1,
+      "text": "signification. Ce monde est<FF12>« le purgatoire »<FF1F>en réalité."
+    },
+    {
+      "id": "data/event/event_txt.dpk/1200333b/70/1",
+      "line": 0,
+      "text": "<FF17>( Induction du géant )<FF20><FF11>Le géant peut déclencher des actions spécifiques lorsqu’on attaque certaines parties. Si tu veux viser les pattes arrière de Fenrir"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/103/1",
+      "line": 3,
+      "text": "plus fort. ......Tes mots préférés.<FF20>Après mille ans, je me suis retrouvé face à quelqu’un qui pouvait le penser."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/107/1",
+      "line": 3,
+      "text": "l’avais perdu de vue.<FF20>Aujourd’hui, ma vie renaît à la flamme. Je la confie à vous jusqu’à ce que je tienne ma promesse à mon épouse."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/114/1",
+      "line": 0,
+      "text": "Ah, un instant. <FF57><FF30><FF30><FF30><FF30><FF30><FF30>!"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/118/1",
+      "line": 2,
+      "text": "éternité tissée.<FF20>Suis la voie du sang de Bahamut. Ce chemin mène à la vérité."
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/126/1",
+      "line": 1,
+      "text": "les géants ?<FF20>Unissons nos forces et donnons le meilleur !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/12003b0a/127/1",
+      "line": 0,
+      "text": "<FF12>Ifrit<FF1F>est proche. Dépêchons-nous."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/9/1",
+      "line": 0,
+      "text": "<FF56><FF30><FF30><FF30><FF30><FF30><FF30>Général ! Les civils qui ont survécu refusent d’être évacués !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f69c1/11/1",
+      "line": 1,
+      "text": "pas devant l’ennemi !<FF20>Les civils tentent de faire face au géant jusqu’au bout, sans fuir... !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6da9/22/1",
+      "line": 2,
+      "text": "<FF56><FF30><FF30><FF30><FF30><FF30><FF30>C’est bien ça, Ouga ? Je l’ai compris d’un coup d’œil."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6daa/35/1",
+      "line": 1,
+      "text": "par les flammes n’est pas facile.<FF20>Le peuple d’Ifrit a donc développé un esprit inébranlable."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6daa/37/1",
+      "line": 1,
+      "text": "la nourriture est peu abondante.<FF20>Ceux qui ont grandi au chaud dans le Gigant ne peuvent pas imaginer cette souffrance, n’est-ce pas ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6daa/39/1",
+      "line": 2,
+      "text": "géant, personne.<FF20>Ils ont continué à combattre jusqu’au bout. Ils n’ont pas pu renoncer à la fierté du peuple de la guerre."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f6daa/40/1",
+      "line": 0,
+      "text": "Eh ? Ils n’ont pas évacué !<FF20>Alors les gens d’Ifrit sont tous... ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7192/54/1",
+      "line": 0,
+      "text": "Le général va survivre !<FF20>Jusqu’au retrait, nous pouvons les arrêter ! Mais au-delà... c’est fini !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7192/57/1",
+      "line": 0,
+      "text": "......<FF56><FF30><FF30><FF30><FF30><FF30><FF30>Général. Avoir pu combattre sous vos ordres est notre fierté."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f757a/76/1",
+      "line": 0,
+      "text": "......<FF54><FF30><FF30><FF30><FF30><FF30><FF30>Pour l’instant, il n’y a qu’à attendre."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/82/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>Prête-moi ta force."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/84/1",
+      "line": 2,
+      "text": "non ?<FF20>Si tu te joins à nous, tu ne mourras pas pour rien. Nous pourrons vaincre le géant avec certitude !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/88/1",
+      "line": 0,
+      "text": "Moi, je <FF53><FF30><FF30><FF30><FF30><FF30><FF30>J’ai juré de faire de lui un héros ! Pour ça, je suis capable de tout !<FF20>Pour vaincre le géant, il me faut l’aide d’un Ifrit... de toi ! Je te le demande... !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/93/1",
+      "line": 0,
+      "text": "......<FF55><FF30><FF30><FF30><FF30><FF30><FF30>Quoi !?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/99/1",
+      "line": 0,
+      "text": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30> Où étais-tu allé. L’Ifrit s’est calmé. C’est maintenant l’heure de l’assaut."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/101/1",
+      "line": 0,
+      "text": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30> Qu’est-ce qui t’arrive ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7961/105/1",
+      "line": 0,
+      "text": "<FF56><FF30><FF30><FF30><FF30><FF30><FF30>Je ne pense pas que ce soit inutile. Nous aussi, visons cet endroit."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7962/111/1",
+      "line": 0,
+      "text": "<FF56><FF30><FF30><FF30><FF30><FF30><FF30>...Se battre pour la vengeance des Ifrits, ... ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7962/115/1",
+      "line": 1,
+      "text": "espionner nos informations... ......<FF53><FF30><FF30><FF30><FF30><FF30><FF30> Fais attention."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d49/127/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30> Toi... ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/130/1",
+      "line": 0,
+      "text": "<FF56><FF30><FF30><FF30><FF30><FF30><FF30>! Qu’est-ce que tu fais !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/134/1",
+      "line": 1,
+      "text": "...Mon rôle est terminé.<FF20>Le dernier feu de la vie s’est éteint. Il ne reste qu’à suivre la coutume de la famille.<FF20>Nous, les Ifrit, naissons de la flamme et y retournons."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/136/1",
+      "line": 0,
+      "text": "<FF56><FF30><FF30><FF30><FF30><FF30><FF30>."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/139/1",
+      "line": 0,
+      "text": "<FF56><FF30><FF30><FF30><FF30><FF30><FF30>Si je ne parviens pas à survivre, c’est une défaite pour la tribu Ifrit."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/141/1",
+      "line": 1,
+      "text": "péché, porte-le et vis.<FF20>Continuer à combattre pour ceux qui, comme toi, ont perdu leur patrie, c’est ça, ma pénitence."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/145/1",
+      "line": 0,
+      "text": "C’est moi qui garde leur vie.<FF20>Je ne laisserai personne mourir. ......<FF56><FF30><FF30><FF30><FF30><FF30><FF30> Toi aussi."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/146/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30> Toi... ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/147/1",
+      "line": 0,
+      "text": "On y va. Nous sommes <FF51><FF30><FF30><FF30><FF30><FF30><FF30>."
+    },
+    {
+      "id": "data/event/event_txt.dpk/120f7d4a/152/1",
+      "line": 1,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>!"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eafe9/6/1",
+      "line": 0,
+      "text": "Ne me dites pas que... <FF12>Gilgamesh<FF1F>Vraiment ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eafe9/15/1",
+      "line": 0,
+      "text": "Attends ! <FF54><FF30><FF30><FF30><FF30><FF30><FF30>Il y a peut-être une raison à tout ça..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eafe9/17/1",
+      "line": 0,
+      "text": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30>Aslan est un allié."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eafe9/18/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/30/1",
+      "line": 0,
+      "text": "Donc ce n’est pas un cœur.<FF20>On a libéré la scelle qui retenait sa puissance."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/32/1",
+      "line": 1,
+      "text": "quoi ?<FF20>Tu l’as dit aussi à l’époque de Fenrir, non ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/34/1",
+      "line": 3,
+      "text": "poursuivi par lui.<FF20>Celui qui a quitté sa terre natale finira par connaître les confins du monde...<FF20>Il n’existe pas de terre où l’homme puisse vivre dans ce monde."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/36/1",
+      "line": 2,
+      "text": "que s’éteindre.<FF20>C’est le destin de ceux qui vivent dans ce monde... « L’purgatoire »."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d1/38/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>Pas le temps de secourir Aslan. Attaque générale, tout de suite !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d2/43/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30> Il faut battre en retraite. ...Les sentiments seuls ne suffisent pas."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d2/45/1",
+      "line": 0,
+      "text": "<FF56><FF30><FF30><FF30><FF30><FF30><FF30>......"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb3d2/50/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>......"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb7b9/53/1",
+      "line": 0,
+      "text": "<FF11><FF53><FF30><FF30><FF30><FF30><FF30><FF30>...Ton dos est trop grand pour toi.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb81d/54/1",
+      "line": 0,
+      "text": "...Eh <FF54><FF30><FF30><FF30><FF30><FF30><FF30>. Pourquoi cette force m’a-t-elle été transmise ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb81d/57/1",
+      "line": 1,
+      "text": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30>j’ai<FF55><FF30><FF30><FF30><FF30><FF30><FF30>pu rencontrer des compagnons précieux."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb81d/59/1",
+      "line": 0,
+      "text": "<FF11><FF53><FF30><FF30><FF30><FF30><FF30><FF30>Je n’ai pas de pouvoir comme le tien.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb9ad/62/1",
+      "line": 0,
+      "text": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30>! Qu’est-ce qui t’arrive ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb9ad/63/1",
+      "line": 3,
+      "text": "jeter sur lui.<FF20>Ainsi, tu pourras au moins secourir Aslan."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb9ad/65/1",
+      "line": 0,
+      "text": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30> Non ! C’est trop dangereux."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121eb9ad/67/1",
+      "line": 0,
+      "text": "Attends ! <FF54><FF30><FF30><FF30><FF30><FF30><FF30>!!"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebad9/70/1",
+      "line": 0,
+      "text": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30>! Ça va... ."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebad9/71/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>!"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebba1/83/1",
+      "line": 0,
+      "text": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30>..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebba1/86/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>......Je vais vous éliminer, vous et le géant."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebba2/91/1",
+      "line": 3,
+      "text": "<FF51><FF30><FF30><FF30><FF30><FF30><FF30>."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebba2/94/1",
+      "line": 1,
+      "text": "de l’invocation.<FF20>Le « Sang du dragon » ... Bahamut m’a donné la force."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf89/97/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>et le même...... Pourquoi...... ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/106/1",
+      "line": 0,
+      "text": "Mais ça ne les excuse pas !<FF20>Et ... l’art de l’invocation<FF53><FF30><FF30><FF30><FF30><FF30><FF30>n’est qu’une simple force."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/108/1",
+      "line": 2,
+      "text": "tous les pays.<FF20>Ce n’est pas surprenant qu’Aslan ait hérité de ce sang."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/110/1",
+      "line": 1,
+      "text": "démon !<FF20>De toute façon, le monde est sur le point de s’effondrer.<FF20>Cette bataille n’est pas seulement notre problème."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/113/1",
+      "line": 2,
+      "text": "géants se brise.<FF20>Le brasier de la guerre dévorera même les terres englouties. ...... Il est trop tard pour reculer."
+    },
+    {
+      "id": "data/event/event_txt.dpk/121ebf8a/119/1",
+      "line": 0,
+      "text": "Shiva est <FF57><FF30><FF30><FF30><FF30><FF30><FF30>son pays natal, n’est-ce pas ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/12/1",
+      "line": 0,
+      "text": "Ce pays a été possédé par le géant.<FF20>Ils ont fermé le pays pour protéger la foi en Shiva.<FF20>Le géant est un dieu .... Sa parole est absolue. Quelle idiotie."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/14/1",
+      "line": 2,
+      "text": "géant. Ce sont les prêtresses.<FF20>Les prêtresses de Shiva sont toujours restées avec le géant pour le maintenir sous contrôle."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/21/1",
+      "line": 0,
+      "text": "Allez ! <FF53><FF30><FF30><FF30><FF30><FF30><FF30>!"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df229/22/1",
+      "line": 1,
+      "text": "<FF51><FF30><FF30><FF30><FF30><FF30><FF30>!"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df22a/28/1",
+      "line": 3,
+      "text": "<FF57><FF30><FF30><FF30><FF30><FF30><FF30>Ce sont des amis de mon pays d’origine !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df611/39/1",
+      "line": 2,
+      "text": "qui est précieux.<FF20>Il change sans même s’apercevoir de ce qu’il a perdu. Comme ce jeune homme..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df612/48/1",
+      "line": 0,
+      "text": "Si on ne croit pas, on reste bloqué.<FF20>Nous avons défié le géant. Si on n’avait pas cru en notre victoire, on n’aurait pas avancé."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df9f9/55/1",
+      "line": 0,
+      "text": "Moi,<FF53><FF30><FF30><FF30><FF30><FF30><FF30>je crois en lui."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122df9f9/56/1",
+      "line": 1,
+      "text": "aussi droit que lui.<FF20>Croire en un type qui trahit et blesse ses amis..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfa5d/64/1",
+      "line": 1,
+      "text": "Adieu, <FF57><FF30><FF30><FF30><FF30><FF30><FF30>sama..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfbed/70/1",
+      "line": 0,
+      "text": "......<FF54><FF30><FF30><FF30><FF30><FF30><FF30>! <FF57><FF30><FF30><FF30><FF30><FF30><FF30>! Vite, vite ! L’éventail de Shiva a ressuscité !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde1/87/1",
+      "line": 0,
+      "text": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30>!"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde1/88/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>...... Tu peux me haïrir si tu veux."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde1/92/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>Il faut que je combatte !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde1/95/1",
+      "line": 0,
+      "text": "......<FF54><FF30><FF30><FF30><FF30><FF30><FF30>!"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde4/97/1",
+      "line": 2,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>On ne peut pas défier le destin qu’on porte."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde4/100/1",
+      "line": 1,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>Je tente aussi de te sauver, pourtant...... !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde4/103/1",
+      "line": 1,
+      "text": "mais moi, je<FF53><FF30><FF30><FF30><FF30><FF30><FF30>parie sur"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122dfde4/103/1",
+      "line": 2,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>crois en"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01c9/113/1",
+      "line": 2,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>Nous aussi, nous suivrons le même chemin.<FF20>Il est impossible de sauver les gens par la puissance de l’invocation."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01c9/116/1",
+      "line": 2,
+      "text": "C’est cette volonté que nous héritons.<FF20>Une volonté héritée devient une force. Même une puissance maudite peut changer si on y croit !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/123/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>!"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/126/1",
+      "line": 1,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>G...... !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/127/1",
+      "line": 0,
+      "text": "<FF57><FF30><FF30><FF30><FF30><FF30><FF30>...... Je t’appelle......"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/135/1",
+      "line": 1,
+      "text": "Merci. <FF57><FF30><FF30><FF30><FF30><FF30><FF30>....<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/139/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>...Tu as sauvé. Shikine vit pour toujours. ...Dans nos cœurs, pour l’éternité."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/140/1",
+      "line": 0,
+      "text": "<FF57><FF30><FF30><FF30><FF30><FF30><FF30>......"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/141/1",
+      "line": 1,
+      "text": "puissance maudite.<FF20><FF53><FF30><FF30><FF30><FF30><FF30><FF30>Même si vous n’y croyez pas, nous y croyons."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/142/1",
+      "line": 2,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>...Nous allons devenir des héros, n’est-ce pas ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/144/1",
+      "line": 1,
+      "text": "Le sens du lien avec le géant ....<FF20>Aslan porte la vérité que nous ignorons."
+    },
+    {
+      "id": "data/event/event_txt.dpk/122e01ca/147/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30> Attends. C’est un piège d’Aslan."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3081/3/1",
+      "line": 3,
+      "text": "à travers la brume. <FF53><FF30><FF30><FF30><FF30><FF30><FF30>ici.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3469/9/1",
+      "line": 1,
+      "text": "<FF12>dans le couloir du temps vide<FF1F>apparemment."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3469/11/1",
+      "line": 2,
+      "text": "souvenirs perdus y ressuscitent.<FF20>C’est un Gigant du passé. Nous sommes prisonniers d’un temps ancien..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3469/16/1",
+      "line": 0,
+      "text": "<FF11>Pourquoi... ?<FF1F><FF20><FF11><FF53><FF30><FF30><FF30><FF30><FF30><FF30>J’ai eu l’impression... que tout le monde s’éloignait. J’ai eu un pressentiment.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d346a/18/1",
+      "line": 0,
+      "text": "Un Gigant du passé... ?<FF20>Il y a très longtemps, quand le géant s’est réveillé et a combattu, la légende était donc vraie."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d346a/19/1",
+      "line": 0,
+      "text": "Une légende d’un passé très lointain...<FF20>Les géants invoqués par les dieux à la place des terres englouties. C’est le commencement de ce monde."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d346a/20/1",
+      "line": 3,
+      "text": "n’arriverait jamais.<FF20>C’est pourquoi, en réalité... j’avais très peur."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d346a/21/1",
+      "line": 0,
+      "text": "<FF55><FF30><FF30><FF30><FF30><FF30><FF30>......"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3852/38/1",
+      "line": 0,
+      "text": "Écoute bien <FF53><FF30><FF30><FF30><FF30><FF30><FF30>. Le sang qui s’embrase et rugit.<FF20>Tu as hérité de ce genre de chose."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3852/40/1",
+      "line": 2,
+      "text": "jurée le jour du départ.<FF20><FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3852/40/1",
+      "line": 3,
+      "text": "<FF11>Dis <FF53><FF30><FF30><FF30><FF30><FF30><FF30>. ......Peut-on rester inchangé pour toujours ?<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3852/43/1",
+      "line": 3,
+      "text": "pour un ami.<FF20>Ifrit, l’âme de la guerre sommeille en toi. L’orgueil des soldats, furieux comme le feu ardent."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3852/44/1",
+      "line": 2,
+      "text": "est sans fin.<FF20>Alors, tranchons. Mon épée est consacrée à cet effet."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c39/51/1",
+      "line": 2,
+      "text": "dieu ». ... Je vais chasser le monde.<FF20>Je crois que la voie du Shura est le destin de l’invocateur !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c3a/57/1",
+      "line": 2,
+      "text": "pour l’être aimé.<FF20>Souviens-toi maintenant ! De cet amour empreint de bonté... De la fierté d’être humain !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d3c3a/59/1",
+      "line": 3,
+      "text": "géant, n’est-ce pas ?<FF20>L’purgatoire éternel recommence en devenant géant. ...C’est la réponse ?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/70/1",
+      "line": 0,
+      "text": "Réponds, Aslan ! Qui es-tu !<FF20>Moi... Je ne veux pas connaître la vérité !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/73/1",
+      "line": 3,
+      "text": "se raccrochent les faibles.<FF20>« Le » ... Bahamut a cherché un cœur fort pour affronter la réalité véritable.<FF20>Une âme digne de surmonter les épreuves, de perpétuer son sang et de devenir un géant ...."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4021/75/1",
+      "line": 1,
+      "text": "qu’une coquille vide d’invocateur.<FF20>La foi jurée sur la lame ..., ayant oublié la fierté de l’invocateur, il est devenu un gardien du purgatoire."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4022/80/1",
+      "line": 1,
+      "text": "l’obscurité, <FF53><FF30><FF30><FF30><FF30><FF30><FF30>on ne s’arrête pas.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/83/1",
+      "line": 0,
+      "text": "Non. <FF53><FF30><FF30><FF30><FF30><FF30><FF30>Nous avons juré de devenir des héros et de rentrer au pays !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/84/1",
+      "line": 2,
+      "text": "? <FF53><FF30><FF30><FF30><FF30><FF30><FF30>!"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/88/1",
+      "line": 2,
+      "text": "porte le sang du dragon ».<FF20>Les gens sont chassés de leur patrie et errants, pour un seul invocateur."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/90/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/91/1",
+      "line": 1,
+      "text": "mère, la géante Bahamut.<FF20>Garde ta volonté inébranlable et viens. J’attends là."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/94/1",
+      "line": 0,
+      "text": "Nous, <FF51><FF30><FF30><FF30><FF30><FF30><FF30>. J’ai juré de combattre jusqu’au bout pour sauver les gens."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/97/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>Devenir un géant, non, c’est absolument hors de question !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/98/1",
+      "line": 0,
+      "text": "<FF55><FF30><FF30><FF30><FF30><FF30><FF30>...Moi, je..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/100/1",
+      "line": 0,
+      "text": "<FF55><FF30><FF30><FF30><FF30><FF30><FF30>...?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/101/1",
+      "line": 2,
+      "text": "de Gigant ...<FF20><FF53><FF30><FF30><FF30><FF30><FF30><FF30> Tu faisais la même tête qu’à ce moment-là."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/103/1",
+      "line": 0,
+      "text": "<FF58><FF30><FF30><FF30><FF30><FF30><FF30>et"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/103/1",
+      "line": 1,
+      "text": "<FF56><FF30><FF30><FF30><FF30><FF30><FF30>and <FF57><FF30><FF30><FF30><FF30><FF30><FF30>and everyone has overcome their sorrow.<FF20>......I’m not good enough. I’m so selfish."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/104/1",
+      "line": 1,
+      "text": "carry such sorrow......<FF20><FF53><FF30><FF30><FF30><FF30><FF30><FF30>It’s okay...... You don’t have to be a hero."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/105/1",
+      "line": 0,
+      "text": "I am <FF53><FF30><FF30><FF30><FF30><FF30><FF30>and......<FF20>More than the peace of the world, above all else"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/105/1",
+      "line": 1,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>and I want to be with you forever......"
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/106/1",
+      "line": 0,
+      "text": "<FF55><FF30><FF30><FF30><FF30><FF30><FF30>......? Please listen to my selfishness too."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/108/1",
+      "line": 1,
+      "text": "à ce moment-là, moi, je <FF55><FF30><FF30><FF30><FF30><FF30><FF30>suis celui qui est le plus proche de toi.<FF20>Alors, souris-moi, <FF55><FF30><FF30><FF30><FF30><FF30><FF30>Souris à mes côtés."
+    },
+    {
+      "id": "data/event/event_txt.dpk/123d4215/110/1",
+      "line": 0,
+      "text": "<FF11>I am <FF53><FF30><FF30><FF30><FF30><FF30><FF30>Devenir un espoir.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c76a9/2/1",
+      "line": 1,
+      "text": "dragon » ... invocateur.<FF20><FF11>Pour relever l’épreuve accordée par les dieux,"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c76a9/2/1",
+      "line": 2,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>il s’envola seul.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c76a9/4/1",
+      "line": 0,
+      "text": "<FF11><FF56><FF30><FF30><FF30><FF30><FF30><FF30>... En tant que général d’Ifrit, j’ai défendu avec fierté. Je rallumerai cette flamme de la fierté sur ma terre natale.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c76a9/5/1",
+      "line": 0,
+      "text": "<FF11><FF57><FF30><FF30><FF30><FF30><FF30><FF30>... Le géant n’est pas un dieu. Sème les graines de la vérité dans le monde inconnu et les nouvelles terres.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c76a9/6/1",
+      "line": 0,
+      "text": "<FF11><FF58><FF30><FF30><FF30><FF30><FF30><FF30>Vieillard... Il a guidé à travers mille ans. Je te demande de voir le soleil de l’aube avec ceux qui t’attendent.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c76a9/7/1",
+      "line": 0,
+      "text": "<FF11><FF54><FF30><FF30><FF30><FF30><FF30><FF30>... Gigant, ma terre natale... Confions le rêve que nous avons porté ensemble. L’héros, c’est toi.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c76a9/8/1",
+      "line": 0,
+      "text": "<FF11><FF55><FF30><FF30><FF30><FF30><FF30><FF30>... Souris toujours, même dans les moments difficiles. La pensée que j’ai juré ne s’éteindra jamais. Je continuerai à vivre dans ce cœur.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c770d/17/1",
+      "line": 0,
+      "text": "<FF56><FF30><FF30><FF30><FF30><FF30><FF30>......"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c770d/17/1",
+      "line": 1,
+      "text": "<FF57><FF30><FF30><FF30><FF30><FF30><FF30>......"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c770d/19/1",
+      "line": 2,
+      "text": "suivre le portail.<FF20><FF53><FF30><FF30><FF30><FF30><FF30><FF30>La solidité du lien qui nous unit, je ne l’ai pas oubliée."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789d/22/1",
+      "line": 0,
+      "text": "Nous, on est <FF51><FF30><FF30><FF30><FF30><FF30><FF30>!"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789d/22/1",
+      "line": 1,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>On ne peut pas tomber avant de l’avoir aidé !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789e/30/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>Toi, tu es puissant. Nous n’avons pas ce genre de force. Mais ..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789e/34/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30> Toi... !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789e/36/1",
+      "line": 2,
+      "text": "laissons aller...<FF20>Mais ..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c789e/39/1",
+      "line": 2,
+      "text": "fortifient les cœurs fragiles.<FF20><FF11>Nous ne sommes pas seuls. C’est en nous soutenant mutuellement que nous pouvons combattre.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/43/1",
+      "line": 2,
+      "text": "tragédie et un désespoir.<FF20>Tout est guidé par Bahamut. Le fait que tu te tiennes ici, maintenant."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/44/1",
+      "line": 2,
+      "text": "avons parcouru.<FF20>Même si le fardeau est lourd, nous avons juré de le porter et de combattre jusqu’au bout. C’est notre conviction."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/48/1",
+      "line": 2,
+      "text": "après leur combat contre Bahamut.<FF20>Les âmes des invocants ayant perdu leur corps devaient s’éteindre. Mais ...<FF20>Le sang maudit de Bahamut a enchaîné nos âmes aux liens du purgatoire."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a91/52/1",
+      "line": 3,
+      "text": "sommes devenus des géants.<FF20>Au prix d’un nouveau monde, nous portons un destin sans fin et marchons vers une éternité sans cœur."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7a92/61/1",
+      "line": 3,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c7e7a/73/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>!"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8261/77/1",
+      "line": 2,
+      "text": "<FF12>Shin-Bahamut<FF1F>......"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8262/81/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>!"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8262/84/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>... ! Réveille-toi... !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8262/85/1",
+      "line": 0,
+      "text": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30>......"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8262/87/1",
+      "line": 0,
+      "text": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30>... ! Non... mes mains..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8262/88/1",
+      "line": 0,
+      "text": "Ne me lâche pas !<FF20>N’abandonne pas... Nous deviendrons des héros ! N’est-ce pas ? <FF53><FF30><FF30><FF30><FF30><FF30><FF30>!"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8262/89/1",
+      "line": 0,
+      "text": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30>..."
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8262/90/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>...?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8649/101/1",
+      "line": 0,
+      "text": "<FF11>Souhaitez <FF53><FF30><FF30><FF30><FF30><FF30><FF30>. La fierté héritée, nos cœurs ... !<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8649/102/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>!"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c8649/107/1",
+      "line": 0,
+      "text": "Allons-y <FF51><FF30><FF30><FF30><FF30><FF30><FF30>! Remportons notre avenir !"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/109/1",
+      "line": 0,
+      "text": "<FF53><FF30><FF30><FF30><FF30><FF30><FF30>......"
+    },
+    {
+      "id": "data/event/event_txt.dpk/124c864a/123/1",
+      "line": 1,
+      "text": "! <FF51><FF30><FF30><FF30><FF30><FF30><FF30>!"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb501/17/1",
+      "line": 0,
+      "text": "<FF11><FF58><FF30><FF30><FF30><FF30><FF30><FF30>... Une fois la guidance terminée, la flamme qui s’éteint ne laisse que des sentiments confiés à l’ami.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb565/29/1",
+      "line": 0,
+      "text": "<FF11><FF56><FF30><FF30><FF30><FF30><FF30><FF30>... Le général solitaire a abandonné ses armes et brandillé l’ambition de la reconstruction.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb5c9/36/1",
+      "line": 0,
+      "text": "<FF57><FF30><FF30><FF30><FF30><FF30><FF30>!"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb5c9/42/1",
+      "line": 0,
+      "text": "<FF11><FF57><FF30><FF30><FF30><FF30><FF30><FF30>... Le sens véritable de mon cœur reste obscur, je suis emporté sur la route errante.<FF1F>"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb62d/47/1",
+      "line": 2,
+      "text": "transmise... Tout s’effacera.<FF20>Mais mon sang ne l’oubliera pas. L’âme des compagnons profondément gravée."
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb691/54/1",
+      "line": 0,
+      "text": "<FF54><FF30><FF30><FF30><FF30><FF30><FF30>?"
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb691/55/1",
+      "line": 2,
+      "text": "nous avons quitté notre foyer.<FF20>Même si on a vaincu Bahamut, peut-être que personne ne nous croira."
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb691/57/1",
+      "line": 1,
+      "text": "ni un trésor ni un titre.<FF20>Les jours ordinaires avant le début du voyage. Si on revient chez Gigant, ces jours nous attendront sûrement."
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb691/59/1",
+      "line": 1,
+      "text": "sourire de ceux qui comptent ...<FF20>Le paysage souhaité est là. ...C’est la preuve."
+    },
+    {
+      "id": "data/event/event_txt.dpk/125bb6f5/63/1",
+      "line": 0,
+      "text": "<FF16><FF59><FF30><FF30><FF30><FF30><FF30><FF30><FF1F><FF11>San"
+    }
+  ],
+  "scope": "Candidates require screen-specific review; not all event windows share the intro width."
+}
