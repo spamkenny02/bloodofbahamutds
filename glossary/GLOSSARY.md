@@ -32,3 +32,8 @@ Alpha 12 : 合成 = synthèse (libellé) ou créer (action) ; ロッタリー = 
 Alpha 13 — Menu de base
 
 Rejoindre ; Rejoins la mission / d’un autre joueur. ; Boutique ; Crée ou vends des objets. ; Équipement ; Équipe tes objets. ; Compétences ; Apprends, améliore et / assigne tes compétences. ; Sauvegarder ; Enregistre ta progression. ; Divers ; Ouvre le menu Divers. ; Inventaire ; Consulte tes objets. ; Titres ; Consulte tes titres obtenus. ; Personnage ; Change de personnage. ; Conseils ; Apprends les bases du jeu.. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 14 — Statistiques et informations
+
+Détails 1 ; Détails 2 ; Détails 3 ; Détails 4 ; min ; Prochain niveau ; Niv. requis ; Coût en PM ; Incantation ; Attente ; Puissance ; Durée de l’effet ; Quantité ; Matériaux requis ; Requis / Possédés ; Objectif ; Histoire ; Statistiques ; Statistiques ; Statistiques. Choix provisoires à valider en contexte visuel.
