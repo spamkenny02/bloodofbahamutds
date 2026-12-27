@@ -12,3 +12,4 @@ Fiche à renseigner par le mainteneur. Les tests automatiques ne valident pas la
 | Alpha 86 | Élixirs de butin et de rareté : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
 | Alpha 87 | Or et essences de synthèse : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
 | Alpha 88 | Matériaux de Gigant : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
+| Alpha 89 | Matériaux de Fenrir : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |

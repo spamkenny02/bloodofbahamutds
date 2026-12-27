@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 89
+
+30 textes pour matériaux de fenrir, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 88
 
 26 textes pour matériaux de gigant, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
