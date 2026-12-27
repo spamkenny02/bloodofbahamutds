@@ -28,3 +28,6 @@ Fiche à renseigner par le mainteneur. Les tests automatiques ne valident pas la
 
 
 | Alpha 28 | Crédits techniques : vérifier lisibilité, accents, largeur des onglets et boutons, retours à la ligne, validation et annulation | À renseigner |
+
+
+| Alpha 29 | Crédits de soutien et production : vérifier lisibilité, accents, largeur des onglets et boutons, retours à la ligne, validation et annulation | À renseigner |

@@ -1,21 +1,21 @@
-# Blood of Bahamut FR · Alpha 28
+# Blood of Bahamut FR · Alpha 29
 
-Projet de localisation française pour Nintendo DS. Alpha 28 ajoute 10 textes pour crédits techniques. Le manifeste cumulatif compte 264 champs DTX, 18 champs événementiels et 39 champs de crédits, et 39 rubriques de crédits, soit 321 entrées. Contrôles automatiques vérifiés, essais en émulateur à effectuer par le mainteneur.
+Projet de localisation française pour Nintendo DS. Alpha 29 ajoute 14 textes pour crédits de soutien et production. Le manifeste cumulatif compte 264 champs DTX, 18 champs événementiels et 53 champs de crédits, et 53 rubriques de crédits, soit 335 entrées. Contrôles automatiques vérifiés, essais en émulateur à effectuer par le mainteneur.
 
 ## Appliquer le patch
 
 Décompresser l’image japonaise de 64 Mio, **CYJJ, révision 00**, CRC32 **1306A2ED**, puis utiliser xdelta3. Les commandes ci-dessous partent de la racine du dossier.
 
 ```powershell
-xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-28.xdelta build/fr-alpha-28.nds
-Get-FileHash -Algorithm SHA256 build/fr-alpha-28.nds
+xdelta3 -d -s jp.nds patches/bahamut-fr-alpha-29.xdelta build/fr-alpha-29.nds
+Get-FileHash -Algorithm SHA256 build/fr-alpha-29.nds
 ```
 
 - SHA-256 JP attendu `9346f91a85eee01ea10e4ca807c69740b82f378692da273f27895c06ae750319`
-- CRC32 FR attendu `0C821173`
-- SHA-256 FR attendu `2a1070ba52ae50b5bfd2939a96b6f0ad0031c888cacd83ca409c510e5bb4e936`
+- CRC32 FR attendu `894BA567`
+- SHA-256 FR attendu `77b9d375e589b21814cb60c9a5f361832608005bfe3f257707e50ec46fdef1f5`
 
-Ouvrir la ROM de test et lancer **NEW GAME**, puis confirmer les noms par défaut. Les invites et la première réplique en français sont observées dans melonDS pour Alpha 05. Les nouveaux écrans restent à parcourir. Voir la fiche de tests manuels Alpha 28 dans docs/TEST_MANUEL_ALPHA_13_20.md.
+Ouvrir la ROM de test et lancer **NEW GAME**, puis confirmer les noms par défaut. Les invites et la première réplique en français sont observées dans melonDS pour Alpha 05. Les nouveaux écrans restent à parcourir. Voir la fiche de tests manuels Alpha 29 dans docs/TEST_MANUEL_ALPHA_13_20.md.
 
 ## Extraire et reconstruire
 
@@ -23,11 +23,11 @@ Python 3.11 ou ultérieur. Les outils Python utilisent la bibliothèque standard
 
 ```powershell
 python tools/bahamut.py survey jp.nds en.nds extracted/local
-python tools/build_localization.py jp.nds translations/alpha-28.json build/fr-reconstruit.nds
-python tests/check_release.py 28 jp.nds build/fr-reconstruit.nds
+python tools/build_localization.py jp.nds translations/alpha-29.json build/fr-reconstruit.nds
+python tests/check_release.py 29 jp.nds build/fr-reconstruit.nds
 python tools/build_patch.py jp.nds build/fr-reconstruit.nds patches/fr-reconstruit.xdelta
 ```
 
 `build_patch.py` accepte `--xdelta` pour indiquer le chemin de l’exécutable xdelta3. L’option `extract` de `bahamut.py` extrait individuellement les fichiers NitroFS. Les catalogues complets sont générés avec les images locales.
 
-[Manifeste Alpha 28](translations/alpha-28.json) · [Rapport Alpha 28](docs/ALPHA_28.md) · [Rapports précédents](docs/ALPHA_08.md) · [Feuille de route](ROADMAP.md)
+[Manifeste Alpha 29](translations/alpha-29.json) · [Rapport Alpha 29](docs/ALPHA_29.md) · [Rapports précédents](docs/ALPHA_08.md) · [Feuille de route](ROADMAP.md)

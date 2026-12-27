@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 29
+
+14 textes pour crédits de soutien et production, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 28
 
 10 textes pour crédits techniques, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
