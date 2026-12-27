@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 57
+
+20 textes pour titres de chasse et de combat i, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 56
 
 28 textes pour premiers bâtons ii, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
