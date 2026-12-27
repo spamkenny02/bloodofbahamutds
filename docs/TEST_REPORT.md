@@ -344,3 +344,10 @@ Le test compare les 94 champs attendus et les champs non modifiés. Les 78 entr�
 ## Alpha 69
 
 1839 textes attendus, tous les champs non modifiés et la conservation exacte des 1807 entrées précédentes sont vérifiés. Reconstruction déterministe, références de scripts, limites et patch réappliqué passent. Aucun essai en émulateur. Voir ALPHA_69.md.
+
+
+## Alpha 70
+
+1871 textes attendus, tous les champs non modifiés et la conservation exacte des 1839 entrées précédentes sont vérifiés. Reconstruction déterministe, références de scripts, limites et patch réappliqué passent. Aucun essai en émulateur. Voir ALPHA_70.md.
+
+Le test check_workspace.py pour Alpha 70 vérifie également les 7 642 sources, la compilation et la reconstruction identiques, ainsi que les refus des sources altérées, des doublons, des entrées supprimées et des débordements de crédits.

@@ -72,3 +72,15 @@ python tests/check_workspace.py jp.nds en.nds build/fr-alpha-65.nds 65
 ```
 
 L’aller-retour du catalogue complet vers le manifeste puis la ROM Alpha 65 est vérifié. Les nouvelles pages du guide ont un budget de six lignes dérivé des sources, contre quatre pour les objets. Le plafond prudent de 195 pixels ne représente pas une mesure des fenêtres réelles ; les expansions de contrôles inconnues restent sans largeur validée. Les essais en émulateur sont confiés au mainteneur.
+
+## Mise à jour Alpha 70
+
+Exporter avec translations/alpha-70.json pour préremplir 1 871 traductions. Restent 3 289 entrées à traduire et 192 crédits à revoir ; 835 champs vides, 725 contrôles seuls et 730 cellules japonaises sont conservés.
+
+```powershell
+python tools/translation_workspace.py export jp.nds en.nds translations/alpha-70.json extracted/catalogue-complet-alpha70.json
+python tests/check_release.py 70 jp.nds build/fr-alpha-70.nds
+python tests/check_workspace.py jp.nds en.nds build/fr-alpha-70.nds 70
+```
+
+L’aller-retour des 7 642 entrées vers le manifeste puis la ROM Alpha 70 est vérifié. Le catalogue complet reste local. Les limites de couverture décrites plus haut restent applicables. Aucun test en émulateur effectué.
