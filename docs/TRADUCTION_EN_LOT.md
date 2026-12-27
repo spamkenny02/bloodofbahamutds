@@ -46,3 +46,9 @@ python tests/check_workspace.py jp.nds en.nds build/fr-alpha-30.nds
 ```
 
 Le second test contrôle le catalogue complet, le cycle catalogue → manifeste → ROM, les 67 rubriques de crédits et les refus de sources altérées, entrées supprimées, doublons et crédits trop longs. Les essais en émulateur restent à effectuer par le mainteneur.
+
+## Mise à jour Alpha 40
+
+Utiliser translations/alpha-40.json à l’export pour préremplir les 942 traductions. Le statut distingue maintenant les contrôles seuls, les cellules de saisie japonaises et les crédits à revoir. Aucun de ces champs conservés n’est compté comme français traduit. Le catalogue Alpha 40 contient 4 218 entrées à traduire et 192 crédits non traduits à revoir. Les 835 champs vides, 725 contrôles seuls et 730 cellules japonaises restent intacts.
+
+Le test du catalogue Alpha 40 est : python tests/check_workspace.py jp.nds en.nds build/fr-alpha-40.nds 40.

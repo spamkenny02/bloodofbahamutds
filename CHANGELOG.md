@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 40
+
+9 textes pour services des crédits et suivi du corpus, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 39
 
 21 textes pour compagnons et début du récit, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
