@@ -1,0 +1,7 @@
+# Tests manuels · Alpha 101 à 110
+
+Fiche à renseigner par le mainteneur. Les tests automatiques ne valident pas la mise en page réelle. Utiliser une sauvegarde d’essai et vérifier la version appliquée. Les fiches Alpha 11 et 12 restent applicables.
+
+| Version | Parcours | Résultat |
+| --- | --- | --- |
+| Alpha 101 | Matériaux de Durga I : vérifier inventaire, synthèse, noms, descriptions, accents et retours à la ligne | À renseigner |
