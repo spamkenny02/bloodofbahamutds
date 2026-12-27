@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 13
+
+20 textes pour menu de base, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 12
 
 Seize textes pour la boutique, la synthèse, la loterie et la vente. Le manifeste cumulatif conserve les 78 entrées Alpha 11 sans modification. Plafonds prudents de 195 px et quatre lignes sur les ajouts. Reconstruction et patch contrôlés automatiquement.

@@ -59,3 +59,8 @@ Les 78 textes attendus et tous les champs non modifiés sont vérifiés. Les 63 
 ## Alpha 12
 
 Le test compare les 94 champs attendus et les champs non modifiés. Les 78 entrées Alpha 11 restent identiques. Le build est déterministe, les limites invalides sont rejetées, les références et les sections exécutables sont préservées. Le test Alpha 11 passe également. Le patch décodé reproduit le build. Aucun test en émulateur effectué. Voir ALPHA_12.md et TEST_MANUEL_ALPHA_12.md.
+
+
+## Alpha 13
+
+114 textes attendus, tous les champs non modifiés et la conservation exacte des 94 entrées précédentes sont vérifiés. Reconstruction déterministe, références de scripts, limites et patch réappliqué passent. Aucun essai en émulateur. Voir ALPHA_13.md.
