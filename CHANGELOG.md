@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 90
+
+16 textes pour matériaux d’ifrit i, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 89
 
 30 textes pour matériaux de fenrir, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
