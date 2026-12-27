@@ -1,5 +1,9 @@
 # Journal des versions
 
+## Alpha 81
+
+26 textes pour élixirs de vitalité, attaque et défense, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
+
 ## Alpha 80
 
 48 textes pour accessoires et protections, cumulés aux versions précédentes. Test de conservation exacte, reconstruction déterministe et patch réappliqué vérifiés. Aucun test en émulateur.
