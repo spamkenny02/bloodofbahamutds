@@ -439,3 +439,7 @@ Extraction généralisée des banques d’événements, alignement des 2 490 cha
 ## Alpha 01
 
 Inventaire des images JP et EN v1.07, carte NitroFS, lecture des DTX et échantillon d’événements. Première reconstruction sur JP avec trois glyphes français et un patch xdelta3 vérifié.
+
+## Alpha 111
+
+240 entrées provisoires ajoutées ; 3003 entrées cumulées. Brouillons à relire, hauteurs non validées. Contrôles de conservation, reconstruction déterministe et patch réappliqué vérifiés. Aucun essai en émulateur.

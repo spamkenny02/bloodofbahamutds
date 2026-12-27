@@ -1,0 +1,3341 @@
+[
+  {
+    "id": "data/text/txt_beast.dtx/18519601/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      109
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519601/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      158,
+      145,
+      145,
+      176,
+      183,
+      179,
+      184,
+      34
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519601/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      109
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519602/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      161,
+      38
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519602/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 10,
+    "pages": 1,
+    "largeurs_px": [
+      123,
+      191,
+      157,
+      145,
+      183,
+      148,
+      189,
+      187,
+      149,
+      150
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519602/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      161,
+      38
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519602/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      182,
+      191,
+      45,
+      172,
+      33,
+      170,
+      40
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519603/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      132
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519603/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 10,
+    "pages": 1,
+    "largeurs_px": [
+      191,
+      192,
+      174,
+      194,
+      193,
+      175,
+      174,
+      184,
+      165,
+      151
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519603/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      132
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519603/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      157,
+      32,
+      176,
+      26,
+      194,
+      163,
+      155
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519604/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      99
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519604/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 9,
+    "pages": 1,
+    "largeurs_px": [
+      132,
+      190,
+      181,
+      150,
+      186,
+      183,
+      188,
+      170,
+      157
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519604/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      99
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519604/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      170,
+      35,
+      191,
+      85,
+      159,
+      42,
+      195,
+      65
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519605/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      145,
+      48
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519605/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 9,
+    "pages": 1,
+    "largeurs_px": [
+      184,
+      194,
+      131,
+      153,
+      174,
+      167,
+      195,
+      195,
+      117
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519605/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      145,
+      48
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519605/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      159,
+      105,
+      193,
+      130,
+      100,
+      125,
+      152
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519606/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      188
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519606/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 9,
+    "pages": 1,
+    "largeurs_px": [
+      186,
+      167,
+      170,
+      166,
+      192,
+      193,
+      182,
+      184,
+      51
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519606/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      188
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519606/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      182,
+      176,
+      57,
+      185,
+      65,
+      185,
+      33
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519607/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      166
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519607/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 9,
+    "pages": 1,
+    "largeurs_px": [
+      108,
+      178,
+      150,
+      151,
+      141,
+      152,
+      182,
+      134,
+      58
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519607/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      166
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519607/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      158,
+      39,
+      195,
+      53,
+      186,
+      49,
+      182,
+      93
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519608/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      148,
+      54
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519608/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      192,
+      182,
+      185,
+      168,
+      190,
+      187,
+      191,
+      169
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519608/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      148,
+      54
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519608/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      157,
+      32,
+      166,
+      42,
+      174,
+      23,
+      163,
+      155
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519609/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      153,
+      42
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519609/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 10,
+    "pages": 1,
+    "largeurs_px": [
+      189,
+      162,
+      134,
+      157,
+      190,
+      153,
+      190,
+      135,
+      180,
+      72
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519609/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      153,
+      42
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519609/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      170,
+      35,
+      178,
+      47,
+      145,
+      65,
+      195,
+      65
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960a/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      178
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960a/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      165,
+      181,
+      140,
+      194,
+      159,
+      189,
+      152,
+      63
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960a/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      178
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960a/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      159,
+      105,
+      187,
+      24,
+      183,
+      125,
+      152
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960b/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      164
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960b/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 9,
+    "pages": 1,
+    "largeurs_px": [
+      181,
+      191,
+      158,
+      169,
+      174,
+      194,
+      163,
+      128,
+      69
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960b/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      164
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960b/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      192,
+      28,
+      173,
+      55,
+      153,
+      60,
+      171,
+      35
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960c/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      89
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960c/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 10,
+    "pages": 1,
+    "largeurs_px": [
+      174,
+      184,
+      158,
+      153,
+      180,
+      165,
+      169,
+      168,
+      176,
+      43
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960c/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      89
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960c/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 6,
+    "pages": 1,
+    "largeurs_px": [
+      176,
+      186,
+      55,
+      181,
+      171,
+      35
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960d/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      84
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960d/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      182,
+      163,
+      193,
+      166,
+      184,
+      177,
+      183,
+      93
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960d/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      84
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960d/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      182,
+      191,
+      45,
+      172,
+      33,
+      170,
+      40
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960e/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      80
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960e/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      182,
+      163,
+      193,
+      166,
+      184,
+      177,
+      183,
+      93
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960e/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      80
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960e/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      157,
+      32,
+      176,
+      26,
+      194,
+      163,
+      155
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960f/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      69
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960f/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      182,
+      163,
+      193,
+      166,
+      184,
+      177,
+      183,
+      93
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960f/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      69
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851960f/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      170,
+      35,
+      191,
+      85,
+      159,
+      42,
+      195,
+      65
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519610/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      102
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519610/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      182,
+      163,
+      193,
+      166,
+      184,
+      177,
+      183,
+      93
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519610/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      102
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519610/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      159,
+      105,
+      193,
+      130,
+      100,
+      125,
+      152
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519611/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      78
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519611/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      182,
+      163,
+      193,
+      166,
+      184,
+      177,
+      183,
+      93
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519611/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      78
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519611/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      158,
+      39,
+      195,
+      53,
+      186,
+      49,
+      182,
+      93
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519612/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      98
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519612/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 9,
+    "pages": 1,
+    "largeurs_px": [
+      187,
+      163,
+      155,
+      176,
+      195,
+      177,
+      164,
+      190,
+      58
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519612/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      98
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519612/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      192,
+      28,
+      173,
+      55,
+      153,
+      60,
+      171,
+      35
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519613/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      87
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519613/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 9,
+    "pages": 1,
+    "largeurs_px": [
+      162,
+      159,
+      184,
+      174,
+      159,
+      184,
+      168,
+      186,
+      82
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519613/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      87
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519613/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      182,
+      176,
+      57,
+      185,
+      65,
+      185,
+      33
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519614/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      112
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519614/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 9,
+    "pages": 1,
+    "largeurs_px": [
+      162,
+      159,
+      184,
+      174,
+      159,
+      184,
+      168,
+      186,
+      82
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519614/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      112
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519614/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      157,
+      32,
+      166,
+      42,
+      174,
+      23,
+      163,
+      155
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519615/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      104
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519615/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 9,
+    "pages": 1,
+    "largeurs_px": [
+      162,
+      159,
+      184,
+      174,
+      159,
+      184,
+      168,
+      186,
+      82
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519615/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      104
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519615/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      170,
+      35,
+      178,
+      47,
+      145,
+      65,
+      195,
+      65
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519616/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      80
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519616/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 9,
+    "pages": 1,
+    "largeurs_px": [
+      162,
+      159,
+      184,
+      174,
+      159,
+      184,
+      168,
+      186,
+      82
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519616/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      80
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519616/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      159,
+      105,
+      187,
+      24,
+      183,
+      125,
+      152
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519617/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      101
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519617/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      109
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519617/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      101
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519617/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      156,
+      36,
+      186,
+      55,
+      181,
+      171,
+      35
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519618/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      84
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519618/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 9,
+    "pages": 1,
+    "largeurs_px": [
+      177,
+      170,
+      192,
+      179,
+      178,
+      166,
+      184,
+      177,
+      87
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519618/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      84
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519618/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      159,
+      105,
+      193,
+      130,
+      100,
+      125,
+      152
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519619/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      160
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519619/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      160,
+      195,
+      132,
+      165,
+      184,
+      158,
+      188,
+      117
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519619/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      160
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519619/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      170,
+      35,
+      178,
+      47,
+      145,
+      65,
+      195,
+      65
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961a/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      147,
+      62
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961a/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 10,
+    "pages": 1,
+    "largeurs_px": [
+      152,
+      180,
+      146,
+      138,
+      167,
+      109,
+      172,
+      173,
+      183,
+      146
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961a/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      147,
+      62
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961a/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      157,
+      32,
+      166,
+      42,
+      174,
+      23,
+      163,
+      155
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961b/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      168,
+      49
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961b/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      192,
+      186,
+      181,
+      167,
+      173,
+      152,
+      185
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961b/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      168,
+      49
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961b/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      158,
+      39,
+      195,
+      53,
+      186,
+      49,
+      182,
+      93
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961c/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      180
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961c/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      180,
+      195,
+      166,
+      191,
+      148,
+      155,
+      57
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961c/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      180
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961c/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      182,
+      176,
+      57,
+      190,
+      44,
+      185,
+      33
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961d/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      159
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961d/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 9,
+    "pages": 1,
+    "largeurs_px": [
+      171,
+      189,
+      157,
+      184,
+      192,
+      178,
+      171,
+      195,
+      4
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961d/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      159
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961d/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      182,
+      191,
+      45,
+      172,
+      33,
+      170,
+      40
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961e/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      155
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961e/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 9,
+    "pages": 1,
+    "largeurs_px": [
+      171,
+      189,
+      157,
+      184,
+      192,
+      178,
+      171,
+      195,
+      4
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961e/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      155
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961e/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      157,
+      32,
+      176,
+      26,
+      194,
+      163,
+      155
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961f/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      144
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961f/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 9,
+    "pages": 1,
+    "largeurs_px": [
+      171,
+      189,
+      157,
+      184,
+      192,
+      178,
+      171,
+      195,
+      4
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961f/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      144
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/1851961f/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      170,
+      35,
+      191,
+      85,
+      159,
+      42,
+      195,
+      65
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519620/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      177
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519620/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 9,
+    "pages": 1,
+    "largeurs_px": [
+      171,
+      189,
+      157,
+      184,
+      192,
+      178,
+      171,
+      195,
+      4
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519620/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      177
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519620/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      159,
+      105,
+      193,
+      130,
+      100,
+      125,
+      152
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519621/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      153
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519621/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 9,
+    "pages": 1,
+    "largeurs_px": [
+      171,
+      189,
+      157,
+      184,
+      192,
+      178,
+      171,
+      195,
+      4
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519621/2",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      153
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_beast.dtx/18519621/3",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 8,
+    "pages": 1,
+    "largeurs_px": [
+      158,
+      39,
+      195,
+      53,
+      186,
+      49,
+      182,
+      93
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_chara.dtx/17d78465/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      31
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_general.dtx/187f5cca/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      153
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a262/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      146,
+      81
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a262/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 6,
+    "pages": 1,
+    "largeurs_px": [
+      166,
+      181,
+      168,
+      166,
+      144,
+      51
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a2b2/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      174
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a2b2/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 4,
+    "pages": 1,
+    "largeurs_px": [
+      153,
+      188,
+      190,
+      41
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a2bc/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      188
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a2bc/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 4,
+    "pages": 1,
+    "largeurs_px": [
+      161,
+      188,
+      190,
+      41
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a2c6/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      179,
+      21
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a2c6/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 4,
+    "pages": 1,
+    "largeurs_px": [
+      173,
+      188,
+      190,
+      41
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a316/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      94
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a316/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 4,
+    "pages": 1,
+    "largeurs_px": [
+      158,
+      159,
+      181,
+      76
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a320/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      125
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a320/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 4,
+    "pages": 1,
+    "largeurs_px": [
+      158,
+      159,
+      181,
+      76
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a32a/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      130
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a32a/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 4,
+    "pages": 1,
+    "largeurs_px": [
+      158,
+      159,
+      181,
+      76
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a37a/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      165
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a37a/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 6,
+    "pages": 1,
+    "largeurs_px": [
+      143,
+      130,
+      171,
+      134,
+      142,
+      48
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a384/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      110
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a384/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      183,
+      194,
+      175,
+      186,
+      153
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a38e/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      164
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a38e/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      167,
+      131,
+      172,
+      156,
+      172,
+      175,
+      76
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a3de/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      135
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a3de/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      154,
+      170,
+      179,
+      168,
+      193,
+      167,
+      89
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a3e8/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      176
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a3e8/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 6,
+    "pages": 1,
+    "largeurs_px": [
+      131,
+      166,
+      177,
+      145,
+      182,
+      117
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a3f2/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      89
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a3f2/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      138,
+      172,
+      177,
+      171,
+      70
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a442/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      118
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a442/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      144,
+      165,
+      183,
+      189,
+      152,
+      164,
+      49
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a44c/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      120
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a44c/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      144,
+      192,
+      178,
+      185,
+      164,
+      182,
+      106
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a456/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      107
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a456/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      172,
+      159,
+      178,
+      183,
+      132
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a4a6/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      100
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a4a6/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 6,
+    "pages": 1,
+    "largeurs_px": [
+      172,
+      178,
+      186,
+      155,
+      148,
+      41
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a4b0/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      120
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a4b0/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 4,
+    "pages": 1,
+    "largeurs_px": [
+      183,
+      184,
+      190,
+      63
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a4ba/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      111
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a4ba/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 4,
+    "pages": 1,
+    "largeurs_px": [
+      186,
+      191,
+      158,
+      171
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a50a/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      118
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a50a/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      184,
+      181,
+      188,
+      126,
+      175
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a514/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      139
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a514/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 6,
+    "pages": 1,
+    "largeurs_px": [
+      139,
+      149,
+      185,
+      187,
+      166,
+      62
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a51e/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      84
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a51e/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 6,
+    "pages": 1,
+    "largeurs_px": [
+      192,
+      185,
+      132,
+      188,
+      126,
+      175
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a56e/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      193
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a56e/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 6,
+    "pages": 1,
+    "largeurs_px": [
+      162,
+      165,
+      156,
+      174,
+      182,
+      52
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a578/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      174
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a578/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      192,
+      193,
+      118,
+      184,
+      138
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a582/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      133,
+      66
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a582/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      180,
+      137,
+      176,
+      137,
+      117
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a5d2/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      148
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a5d2/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      185,
+      163,
+      136,
+      181,
+      107
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a5dc/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      140
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a5dc/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      155,
+      179,
+      183,
+      177,
+      140
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a5e6/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      189,
+      42
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a5e6/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 6,
+    "pages": 1,
+    "largeurs_px": [
+      186,
+      133,
+      157,
+      156,
+      159,
+      145
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a636/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      123
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a636/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      185,
+      183,
+      168,
+      185,
+      172
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a640/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      154
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a640/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 6,
+    "pages": 1,
+    "largeurs_px": [
+      154,
+      172,
+      174,
+      138,
+      166,
+      90
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a64a/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      138
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a64a/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      139,
+      186,
+      150,
+      124,
+      180,
+      192,
+      107
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a69a/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      121
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a69a/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      186,
+      176,
+      166,
+      175,
+      171
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a6a4/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      155
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a6a4/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 6,
+    "pages": 1,
+    "largeurs_px": [
+      186,
+      176,
+      127,
+      180,
+      169,
+      98
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a6ae/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      134
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a6ae/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      186,
+      176,
+      194,
+      190,
+      171
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a6fe/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      125
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a6fe/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 6,
+    "pages": 1,
+    "largeurs_px": [
+      195,
+      144,
+      169,
+      150,
+      116,
+      75
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a708/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      166,
+      42
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a708/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      182,
+      118,
+      166,
+      174,
+      168
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a712/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      175,
+      21
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a712/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      163,
+      174,
+      172,
+      170,
+      191
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a762/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      173
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a762/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 4,
+    "pages": 1,
+    "largeurs_px": [
+      176,
+      146,
+      181,
+      89
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a76c/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      131,
+      71
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a76c/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 4,
+    "pages": 1,
+    "largeurs_px": [
+      176,
+      146,
+      181,
+      89
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a776/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      127
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a776/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 4,
+    "pages": 1,
+    "largeurs_px": [
+      176,
+      146,
+      181,
+      89
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a7c6/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      101
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a7c6/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      180,
+      144,
+      179,
+      169,
+      149
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a7d0/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      154
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a7d0/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 6,
+    "pages": 1,
+    "largeurs_px": [
+      184,
+      171,
+      160,
+      149,
+      156,
+      154
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a7da/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      147,
+      43
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a7da/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 6,
+    "pages": 1,
+    "largeurs_px": [
+      175,
+      132,
+      176,
+      166,
+      194,
+      120
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a82a/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      67
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a82a/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      167,
+      138,
+      146,
+      178,
+      102
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a834/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      118
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a834/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      185,
+      189,
+      138,
+      145,
+      51
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a83e/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      110
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a83e/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 4,
+    "pages": 1,
+    "largeurs_px": [
+      145,
+      186,
+      167,
+      59
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a88e/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 2,
+    "pages": 1,
+    "largeurs_px": [
+      154,
+      42
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a88e/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      182,
+      165,
+      191,
+      171,
+      76
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a898/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      91
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a898/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      182,
+      117,
+      183,
+      176,
+      48
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a8a2/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      190
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a8a2/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 4,
+    "pages": 1,
+    "largeurs_px": [
+      139,
+      180,
+      192,
+      69
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a8f2/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      141
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a8f2/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 5,
+    "pages": 1,
+    "largeurs_px": [
+      135,
+      164,
+      165,
+      163,
+      157
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a8fc/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      120
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a8fc/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 7,
+    "pages": 1,
+    "largeurs_px": [
+      173,
+      153,
+      171,
+      158,
+      174,
+      186,
+      4
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a906/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      132
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a906/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 6,
+    "pages": 1,
+    "largeurs_px": [
+      138,
+      178,
+      158,
+      153,
+      140,
+      121
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a956/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      148
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a956/1",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 4,
+    "pages": 1,
+    "largeurs_px": [
+      147,
+      173,
+      186,
+      158
+    ],
+    "octets_identiques_source": false
+  },
+  {
+    "id": "data/text/txt_honor.dtx/1842a960/0",
+    "statut": "brouillon_a_relire",
+    "hauteur_validee": false,
+    "lignes": 1,
+    "pages": 1,
+    "largeurs_px": [
+      87
+    ],
+    "octets_identiques_source": false
+  }
+]
