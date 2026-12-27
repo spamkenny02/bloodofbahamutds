@@ -37,3 +37,8 @@ Rejoindre ; Rejoins la mission / d’un autre joueur. ; Boutique ; Crée ou vend
 Alpha 14 — Statistiques et informations
 
 Détails 1 ; Détails 2 ; Détails 3 ; Détails 4 ; min ; Prochain niveau ; Niv. requis ; Coût en PM ; Incantation ; Attente ; Puissance ; Durée de l’effet ; Quantité ; Matériaux requis ; Requis / Possédés ; Objectif ; Histoire ; Statistiques ; Statistiques ; Statistiques. Choix provisoires à valider en contexte visuel.
+
+
+Alpha 15 — Équipement et catégories
+
+Aucun ; Épée à deux mains ; Katana ; Bâton ; Marteau ; Fusil ; Lance ; Armure standard ; Armure défensive ; Armure élémentaire ; Accessoire ; Remède ; Fragment de compétence ; Matériau ; Matériau mystérieux ; Choisis l’équipement / à modifier. ; Choisis un objet à équiper. ; Ne rien équiper. Choix provisoires à valider en contexte visuel.
